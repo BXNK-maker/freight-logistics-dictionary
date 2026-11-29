@@ -1,7 +1,7 @@
 ---
 title: "Mandalay International Airport"
 linkTitle: "曼德勒国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,31 +9,37 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Mandalay International Airport = 曼德勒国际机场
 
 ## 定义
-曼德勒国际机场（Mandalay International Airport，IATA代码：MDL，ICAO代码：VYMD）是缅甸主要的国际机场之一，也是该国中部地区的核心航空货运枢纽。它连接着中国、东南亚及其他主要贸易伙伴，在跨境空运物流中发挥着重要作用。
+
+曼德勒国际机场（Mandalay International Airport，IATA代码：MDL，ICAO代码：VYMD）位于缅甸第二大城市曼德勒以南约35公里处，是该国主要的国际航空枢纽之一。该机场具备现代化的货运处理设施，是连接中国西南地区与东南亚陆海新通道的重要空运节点。
 
 ## 详细说明
-- 使用场景：主要用于进出口缅甸中部及北部地区的普货、纺织品、农产品及机械设备等空运货物的转运。
-- 关键规则或数字：机场拥有现代化的大型跑道和配套的货运航站楼，能够起降大中型宽体货机，具备全天候运营能力。
-- 实务注意事项：由于当地海关查验和清关流程可能较慢，操作进出口货件时应预留充足的通关时间；同时需密切关注缅甸的最新贸易政策、外汇管制及安检要求。
+
+- 使用场景：主要用于进出缅甸中北部地区的空运货物集散，特别是承运中国至缅甸的跨境电商小包、纺织品原料、机械设备及缅甸本地的农副产品、海鲜等鲜活易腐货物出口。
+- 关键规则或数字：机场拥有长达4,267米的跑道，能够起降各类大型宽体货机。海关及地面代理服务支持标准的航空货运进出口清关流程，通常实行工作日及特定航班保障制。
+- 实务注意事项：缅甸空运物流受当地政治环境、外汇管制及海关政策变化影响较大，政策调整频繁。由于地面信息化水平有限，纸质单证流转较多，办理提货和转关时需预留充足时间，并密切关注当地航班延误风险。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 曼德勒国际机场 | Mandalay International Airport (MDL) |
-| 空运货运站 | Air Cargo Terminal |
-| 航空货运单 | Air Waybill (AWB) |
-| 国际航班 | International Flight |
+| 曼德勒国际机场 | Mandalay International Airport |
+| 航空货运站 | Air Cargo Terminal |
+| 航班排期 | Flight Schedule |
+| 地面代理 | Ground Handling Agent |
+| 进口清关 | Import Customs Clearance |
 
 ## 相关术语
+
 - Yangon International Airport（仰光国际机场）
-- Air Waybill（航空货运单）
-- Customs Clearance（海关清关）
+- Air Waybill (AWB)（航空运单）
+- Custom Clearance（海关清关）
 - Ground Handling（地面代理）
+- TACT (The Air Cargo Tariff and Rules)（航空货运运价及规则）
 
 ## 常见误区
-- 误以为曼德勒国际机场是缅甸唯一的国际货运枢纽，忽视了仰光机场在货运总量上的主导地位。
-- 认为缅甸内陆转运和报关效率与东南亚其他发达国家相同，未提前做好时间冗余规划。
+
+- 误认为曼德勒机场的货物处理效率与曼谷或新加坡等枢纽机场相同，忽略了当地基础设施和信息化程度相对落后的现实，导致交货期预估过乐观。
+- 混淆了曼德勒机场与缅甸最大商业城市仰光机场的空运腹地范围，导致内陆转运成本和时效计算错误。
 
 ---
 

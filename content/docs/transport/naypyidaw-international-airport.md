@@ -1,7 +1,7 @@
 ---
 title: "Naypyidaw International Airport"
 linkTitle: "内比都国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,32 +9,35 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Naypyidaw International Airport = 内比都国际机场
 
 ## 定义
-内比都国际机场（Naypyidaw International Airport，IATA代码：NYT，ICAO代码：VYNT）是缅甸首都内比都的主要民用机场，也是该国重要的国际航空货运枢纽之一。该机场具备现代化设施，主要承担连接缅甸行政中心与国际及国内主要城市的航空运输任务。
+
+内比都国际机场（Naypyidaw International Airport，IATA代码：NYT，ICAO代码：VYNT）是缅甸首都内比都的主要国际机场，也是该国重要的航空货运枢纽之一。该机场具备处理大型货机的能力，主要承接连接东南亚及其他国际主要货运航线的航空物流业务。
 
 ## 详细说明
-- 使用场景：适用于进出口缅甸内比都及周边地区的航空货运、国际快递以及空运包机业务。
-- 关键规则或数字：机场拥有长达3,600米的跑道，可起降各类大型宽体货机；配备先进的货物装卸设备和海关监管仓储设施。
-- 实务注意事项：由于缅甸物流基础设施相对薄弱，地面清关和派送环节可能较慢，建议提前准备好完整的商业发票、装箱单及当地海关要求的特殊许可证；同时需关注当地政局变化对航班时刻及地面操作带来的潜在影响。
+
+- 使用场景：适用于进出口缅甸首都及周边地区的航空货运包机、定期航班货运，以及需要通过缅甸进行中转的空运物流操作。
+- 关键规则或数字：机场拥有现代化的大型跑道和设施，能够起降波音747等宽体货机。空运进出口需严格遵守缅甸海关总署及民航局的申报法规。
+- 实务注意事项：由于当地基础设施和清关效率与一线国际枢纽存在差距，操作时需预留充足的地面处理时间。务必提前确认货站的营业时间和特种货物（如冷链、危险品）接载能力，避免产生滞港费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 内比都国际机场 | Naypyidaw International Airport (NYT) |
+| 内比都国际机场 | Naypyidaw International Airport |
 | 航空货运单 | Air Waybill (AWB) |
-| 机场地面服务 | Airport Ground Handling |
-| 航空公司代码 | Airline Code |
+| 航空货运站 | Air Cargo Terminal |
+| 机场地面处理 | Airport Ground Handling |
 
 ## 相关术语
+
 - Yangon International Airport（仰光国际机场）
-- Mandalay International Airport（曼德勒国际机场）
-- Air Freight（航空货运）
-- Customs Clearance（海关清关）
-- Ground Handling Agent（地面代理人）
+- Air Waybill（航空货运单）
+- Cargo Aircraft Only（仅限货机）
+- Airport of Destination（目的地机场）
 
 ## 常见误区
-- 误认为内比都国际机场是缅甸唯一的国际货运枢纽，实际上仰光国际机场承担了该国绝大部分的国际货量。
-- 忽视缅甸海关政策的频繁变动，导致货物到达内比都机场后因单证不符而产生高额滞港费。
+
+- 误区一：认为内比都机场的航班密度和货量与仰光国际机场相当。实际上，仰光才是缅甸的经济和物流中心，内比都机场的国际航班和货运频次相对较低。
+- 误区二：忽略了缅甸海关政策的变动性。操作该机场货运时，若未提前核实最新的进口许可证或清关政策，极易导致货物在机场滞留。
 
 ---
 

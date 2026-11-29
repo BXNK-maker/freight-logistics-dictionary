@@ -1,7 +1,7 @@
 ---
 title: "Kertajati International Airport"
 linkTitle: "克尔塔贾蒂国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,30 +9,31 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Kertajati International Airport = 克尔塔贾蒂国际机场
 
 ## 定义
-Kertajati International Airport（克尔塔贾蒂国际机场，IATA代码：KJT）是位于印度尼西亚西爪哇省马加贾特（Majalengka）的大型国际机场，也是该国面积第二大的机场。该机场作为雅加达大都市圈航空网络的有效补充，近年来正逐步承接部分原属于雅加达苏加诺-哈达国际机场的货运及客运航班。
+克尔塔贾蒂国际机场（Kertajati International Airport，IATA代码：KJT，ICAO代码：WICA）位于印度尼西亚西爪哇省马贾伦卡县，是雅加达大都市圈的第二大国际机场。该机场主要用于分流苏加诺-哈塔国际机场（CGK）日益增长的货运和客运压力，服务于西爪哇省及周边制造业重镇的进出口航空货运需求。
 
 ## 详细说明
-- 使用场景：主要适用于进出口印尼西爪哇省及周边制造业重镇（如万隆、井里汶）的空运进出口货物集散，常用于处理纺织品、电子元器件及一般贸易货物的航空运输。
-- 关键规则或数字：机场拥有长达3000米的跑道，可起降波音777等大型宽体货机；随着爪哇岛高速公路网的完善，其正致力于发展成为连接通往帕提班港（Patimban Port）的“海空联运”核心枢纽。
-- 实务注意事项：由于该机场地处西爪哇内陆，货代在安排从雅加达港口或苏加诺-哈达机场转运至该机场时，需充分评估地面卡车运输（Trucking）的时效与成本，避免因道路交通状况影响整体供应链节点。
+- 使用场景：适用于印尼西爪哇地区（如万隆、井里汶等地）的电子产品、纺织品、汽车零部件等货物的空运进出口及转运。
+- 关键规则或数字：机场拥有长达3000米的跑道，可起降波音777等大型宽体货机；近年来印尼政府大力推动该机场转型为区域航空货运枢纽。
+- 实务注意事项：由于该机场地处西爪哇内陆，货代在安排拖车和地面运输时，需提前规划好连接万隆及主要工业园区的高速公路路线，并注意印尼海关的属地清关政策。
 
 ## 中英对照
-| 英文表达 | 中文翻译 |
+
+| 中文表达 | 英文表达 |
 | :--- | :--- |
-| Kertajati International Airport (KJT) | 克尔塔贾蒂国际机场 |
-| West Java Cargo Hub | 西爪哇货运枢纽 |
-| Sea-Air Intermodal Transport | 海空联运 |
-| Airport Feeder Trucking | 机场接驳卡车运输 |
+| 克尔塔贾蒂国际机场 | Kertajati International Airport (KJT) |
+| 航空货运枢纽 | Air Cargo Hub |
+| 宽体货机 | Wide-body Freighter |
+| 地面运输服务 | Ground Transportation Service |
 
 ## 相关术语
-- Soekarno-Hatta International Airport（苏加诺-哈达国际机场）
-- Air Waybill (AWB)（航空运单）
-- Customs Clearance（清关）
-- Ground Handling Agent (GHA)（地面代理）
+- Soekarno-Hatta International Airport（苏加诺-哈塔国际机场）
+- Air Waybill（航空货运单）
+- Customs Clearance（海关清关）
+- Wide-body Aircraft（宽体飞机）
 
 ## 常见误区
-- 误认为该机场位于雅加达市内：事实上它距离万隆及雅加达有一定车程，操作时不能直接套用雅加达本地的提货或交货时间标准。
-- 混淆其货运定位：认为它仅处理小型包机，实际上该机场具备处理宽体货机及大型国际货运航线的硬件保障能力。
+- 误认为该机场位于雅加达市内，实际上它距离雅加达市区较远，位于西爪哇省的马贾伦卡，因此安排陆运集卡时要准确计算行驶时间和成本。
+- 混淆其与苏加诺-哈塔国际机场（CGK）的货运航班资源，目前KJT的航班密集度和物流配套成熟度仍处于爬坡期，需提前向航司确认实时舱位。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Puerto Princesa International Airport"
 linkTitle: "公主港国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,35 +9,30 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Puerto Princesa International Airport = 公主港国际机场
 
 ## 定义
-
-公主港国际机场（Puerto Princesa International Airport，IATA代码：PPS）是位于菲律宾巴拉望省首府公主港的主要国际机场。该机场在区域航空货运和跨境生鲜物流中扮演着重要角色，是连接巴拉望岛与马尼拉及国际市场的重要航空枢纽。
+公主港国际机场（Puerto Princesa International Airport，IATA代码：PPS）是位于菲律宾巴拉望省首府公主港的主要国际机场。该机场是连接巴拉望岛与马尼拉、宿务及部分国际货运航线的重要航空枢纽，在鲜活农产品及区域跨境物流中扮演关键角色。
 
 ## 详细说明
-
-- 使用场景：主要用于承运由巴拉望岛出口的高附加值农产品、热带水果、海鲜等生鲜货物，以及进口岛屿建设所需的机械设备、医疗物资和跨境电商包裹。
-- 关键规则或数字：机场跑道长度约为 2,500 米，具备接待中型窄体货机（如 A320F 或 B737F）起降的能力，但大型宽体全货机无法在此直接降落。
-- 实务注意事项：由于当地属于热带气候，温湿度较高，空运易腐货物时需提前安排好冷链仓储和快速通关；此外，岛屿航线易受台风季节天气影响，货代在安排航班时需预留充足的转运时间。
+- 使用场景：主要用于进出巴拉望岛的航空货运、跨境电商小包空运以及岛际鲜活水产品（如石斑鱼、龙虾）和热带水果的快速保鲜运输。
+- 关键规则或数字：机场跑道长约 2,500 米，具备接收中型货机起降的能力；航空货运需严格遵守菲律宾民航局（CAAP）的安检及危险品运输标准。
+- 实务注意事项：由于巴拉望省属于生态保护区，当地海关对进出口动植物制品的检疫查验非常严格；同时岛内陆路交通有限，地勤理货和冷链仓储资源相对紧张，需提前锁定舱位和冷冻柜。
 
 ## 中英对照
-
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文翻译 |
 | :--- | :--- |
-| 公主港国际机场 | Puerto Princesa International Airport (PPS) |
-| 航空货运单 | Air Waybill (AWB) |
-| 易腐货物 | Perishable Cargo |
-| 地面代理服务 | Ground Handling Services |
+| Puerto Princesa International Airport | 公主港国际机场 |
+| Air Cargo Terminal | 航空货运航站楼 |
+| Perishable Goods Transport | 鲜活易腐货物运输 |
+| Air Waybill (AWB) | 航空运单 |
 
 ## 相关术语
-
 - Ninoy Aquino International Airport（尼诺伊·阿基诺国际机场）
-- Air Waybill（航空货运单）
+- Air Freight（航空货运）
 - Cold Chain Logistics（冷链物流）
-- General Cargo（普货）
+- Certificate of Origin（原产地证）
 
 ## 常见误区
-
-- 误认为该机场可起降所有型号的大型宽体货机，实际上其跑道和停机坪条件主要适合中小型窄体飞机和客机腹舱带货。
-- 忽略了巴拉望岛及周边地区的季节性天气对航班正常率的影响，导致空运生鲜货物时出现滞港延误。
+- 误以为该机场拥有直飞中国大陆的大型全货机航线，实际上目前国际货物多通过马尼拉或宿务机场进行中转。
+- 忽视巴拉望岛严格的环保与动植物检疫政策，导致生鲜和木制品货物在清关时延误。
 
 ---
 

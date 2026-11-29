@@ -1,7 +1,7 @@
 ---
 title: "Tawau Airport"
 linkTitle: "斗湖机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,7 +9,31 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Tawau Airport = 斗湖机场
 
 ## 定义
-斗湖机场（Tawau Airport，IATA代码：TWU，ICAO代码：WBKK
+斗湖机场（Tawau Airport，IATA代码：TWU，ICAO代码：WBKK）是马来西亚沙巴州斗湖的主要民用机场，主要承担国内航班及部分区域货运航线。它是连接马来西亚东部与国际物流网络的重要区域性航空节点。
+
+## 详细说明
+- 使用场景：主要用于进出口生鲜海产（如活海鲜、冷冻鱼类）、热带水果（如榴莲）以及木制品和轻工业货物的航空空运进出口。
+- 关键规则或数字：机场跑道长度约2,683米，可起降波音737及空客A320等常见窄体货机和客机腹舱。由于地处东马，所有进出该机场的货物均需向马来西亚皇家海关（Royal Malaysian Customs Department）申报，并可能涉及沙巴州农业部门的检疫。
+- 实务注意事项：斗湖机场的冷链基础设施相对有限，鲜活货物（Perishables）操作需提前与地服代理确认温控设施状态。航班班次多以吉隆坡和亚庇中转为主，直飞国际货运航班较少，货代需合理规划二程转运时间。
+
+## 中英对照
+
+| 中文表达 | 英文表达 |
+| :--- | :--- |
+| 斗湖机场 | Tawau Airport |
+| 航空货运代理 | Air Freight Forwarder |
+| 鲜活货物 | Perishable Cargo |
+| 机场代码 | Airport Code |
+
+## 相关术语
+- Kota Kinabalu International Airport（亚庇国际机场）
+- Air Waybill（航空运单）
+- Perishable Goods Handling（鲜活货物操作）
+- Customs Clearance（海关清关）
+
+## 常见误区
+- 误认为斗湖机场有大量直飞中国或国际主要枢纽的全货机航线，实际上绝大多数国际货物需要通过吉隆坡国际机场（KUL）或亚庇国际机场（BKI）进行中转。
+- 忽略沙巴州特殊的检疫要求，误将普通内陆申报流程直接套用于斗湖的农副产品和海鲜出口，导致在机场海关和检疫环节被扣留。
 
 ---
 

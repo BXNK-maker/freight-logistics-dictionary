@@ -1,7 +1,7 @@
 ---
 title: "Sepinggan International Airport"
 linkTitle: "塞平甘国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -10,35 +10,36 @@ subcategory: "亚洲机场"
 
 ## 定义
 
-塞平甘国际机场（Sepinggan International Airport）是位于印度尼西亚东加里曼丹省巴厘巴板的主要国际机场，现官方名称为苏丹阿吉·穆罕默德·苏莱曼·塞平甘国际机场（Sultan Aji Muhammad Sulaiman Sepinggan International Airport）。它是连接加里曼丹岛与国际及国内航空货运的重要枢纽。
+塞平甘国际机场（Sepinggan International Airport）是位于印度尼西亚东加里曼丹省巴厘巴板的主要国际机场，现官方名称为苏丹阿吉·穆罕默德·苏莱曼·塞平甘国际机场（Sultan Aji Muhammad Sulaiman Sepinggan International Airport）。它是连接加里曼丹岛与国际及国内货物运输的重要航空枢纽，对该地区的资源开发和跨境物流具有关键支撑作用。
 
 ## 详细说明
 
-- 使用场景：主要用于处理进出印度尼西亚东加里曼丹地区的航空货运、跨境电商小包以及工业设备零配件的空运进出口业务。
-- 关键规则或数字：该机场三字代码（IATA Code）为 BPN，四字代码（ICAO Code）为 WALL。机场拥有现代化的货运航站楼，能够起降主流宽体货机，保障当地油气、矿产及制造业的供应链物流。
-- 实务注意事项：印尼海关对进口货物查验严格，单证（如商业发票、装箱单、产地证等）必须准确无误；同时需注意当地雨季对机坪装卸和地面运输时效可能造成的延误。
+- 使用场景：主要用于进出印尼东加里曼丹省的空运货物进出口清关、国际及国内航班的中转货运操作。
+- 关键规则或数字：机场代码为 IATA 机场代码 BPN，ICAO 机场代码 WALL。作为加里曼丹地区的核心空港，其货运区配备了标准的海关监管设施，处理包括矿产机械配件、油气钻探设备及生鲜消费品在内的多种货物。
+- 实务注意事项：印尼各岛屿间物流受天气和地方海关政策影响较大，操作该机场货运时需提前确认当地海关对特定进口货物的许可证（如 SNI 认证或 BPOM 食品药品监管）要求，避免产生滞港费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 塞平甘国际机场 | Sepinggan International Airport |
-| 航空货运站 | Air Cargo Terminal |
-| 航班时刻表 | Flight Schedule |
-| 货物地面处理 | Cargo Ground Handling |
+| 巴厘巴板机场 | Balikpapan Airport |
+| 航空货运单 | Air Waybill (AWB) |
+| 机场代码 | Airport Code |
+| 印尼海关清关 | Indonesian Customs Clearance |
 
 ## 相关术语
 
-- BPN（塞平甘国际机场三字代码）
-- Air Waybill（航空运单）
-- Cargo Manifest（舱单）
-- Ground Handling Agent（地面代理）
-- Customs Clearance（清关）
+- BPN（巴厘巴板机场代码）
+- Air Waybill（航空货运单）
+- International Airport（国际机场）
+- Customs Clearance（海关清关）
+- Cargo Terminal（货运航站楼）
 
 ## 常见误区
 
-- 误认为该机场是雅加达的主枢纽，实际上它位于加里曼丹岛，常用于服务婆罗洲地区的特定资源型物流需求。
-- 忽略印尼各岛屿之间国内转运的衔接时间，导致整体空运交付时效超出预期。
+- 误认为该机场仅处理客运：实际上它承担着加里曼丹东部大量的工业零配件与大宗物资空运需求，货运保障能力较强。
+- 混淆新旧名称：在部分老旧货运单证或航线合同中仍习惯称其为塞平甘机场（Sepinggan），而现代官方及海关系统中多使用全称或 BPN 代码，若单证信息不一致可能导致清关延误。
 
 ---
 

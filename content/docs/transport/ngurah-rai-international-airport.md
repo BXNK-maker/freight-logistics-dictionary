@@ -1,7 +1,7 @@
 ---
 title: "Ngurah Rai International Airport"
 linkTitle: "伍拉·赖国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,35 +9,31 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Ngurah Rai International Airport = 伍拉·赖国际机场
 
 ## 定义
-
-伍拉·赖国际机场（英文：Ngurah Rai International Airport，IATA代码：DPS，ICAO代码：WADD）位于印度尼西亚巴厘岛南部，是该国仅次于雅加达苏加诺-哈达国际机场的第二大国际航空枢纽。该机场是货物进出巴厘岛的核心空运门户，主要承担客机腹舱载货（Bell-to-belly）以及少量区域性包机货运业务。
+伍拉·赖国际机场（英文全称：Ngurah Rai International Airport，IATA代码：DPS，ICAO代码：WADD）位于印度尼西亚巴厘岛，是该国仅次于雅加达苏加诺-哈塔国际机场的第二大国际航空枢纽。对于国际货代与外贸从业者而言，该机场是处理巴厘岛及周边地区空运进出口货物的主要口岸。
 
 ## 详细说明
-
-- 使用场景：主要用于处理进出口巴厘岛的跨境电商包裹、高档旅游工艺品、生鲜食品及国际急件。货代在操作印尼巴厘岛方向的空运（Air Freight）订舱时，通常将此机场作为目的港或起运港。
-- 关键规则或数字：机场拥有现代化国际货运航站楼，实行24小时海关清关与安检制度。由于巴厘岛为免税及旅游岛屿，特定商品的进口关税及检疫（Quarantine）政策较为严格，需提供完整的原产地证和商业发票。
-- 实务注意事项：机场周边道路在旅游旺季极易发生交通拥堵，地面卡车运输（Trucking）时效不稳定，安排提货或送货时需预留充足的陆运时间。此外，当地海关对涉及商业价值的样品查验较为频繁，随货单据务必准确无误。
+- 使用场景：主要用于处理飞往东南亚、东亚及澳大利亚等地的跨境电商包裹、生鲜农产品、手工艺品以及游客随身行李转运等空运货物。
+- 关键规则或数字：机场拥有现代化的人流与物流处理设施，其航空货运区与海关紧密衔接，严格执行印度尼西亚海关总署的进出口申报、查验及关税征收标准。
+- 实务注意事项：印尼海关对进口货物的合规性审查较为严格，单证（如商业发票、装箱单、原产地证）必须准确无误；同时需注意当地节假日（如安宁日 Nyepi）对机场地面物流时效带来的停工影响。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 伍拉·赖国际机场 | Ngurah Rai International Airport |
-| 巴厘岛空运进出口 | Bali Air Import / Export |
-| 机场地面服务 | Airport Ground Handling |
-| 航空货运单 | Air Waybill (AWB) |
+| 伍拉·赖国际机场 | Ngurah Rai International Airport (DPS) |
+| 航空货运站 | Air Cargo Terminal |
+| 海关查验 | Customs Inspection |
+| 国际空运出口 | International Air Freight Export |
 
 ## 相关术语
-
-- Soekarno-Hatta International Airport（苏加诺-哈达国际机场）
-- Air Waybill（航空货运单）
-- Airline Code（航空公司代码）
-- Belly Cargo（客机腹舱载货）
+- Soekarno-Hatta International Airport（苏加诺-哈塔国际机场）
+- Air Waybill (AWB)（航空货运单）
+- Customs Clearance（清关）
+- Ground Handling Agent (GHA)（地面代理人）
 
 ## 常见误区
-
-- 误以为该机场拥有大型全货机（Freighter）常态化运营，实际上绝大多数货量依赖客机腹舱运输。
-- 忽视巴厘岛海关的属地特殊性，认为其清关流程与雅加达完全一致，导致生鲜或特殊货物清关延误。
+- 误以为巴厘岛机场仅办理客运业务而无货运能力，实际上该机场具备完善的国际货运和仓储处理能力。
+- 忽略印尼当地严格的进口许可证要求，导致货物到达伍拉·赖机场后面临海关长期扣留。
 
 ---
 

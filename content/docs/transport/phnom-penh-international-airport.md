@@ -1,7 +1,7 @@
 ---
 title: "Phnom Penh International Airport"
 linkTitle: "金边国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,33 +9,30 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Phnom Penh International Airport = 金边国际机场
 
 ## 定义
-金边国际机场（Phnom Penh International Airport，IATA代码：PNH）是柬埔寨最大的国际航空枢纽，也是该国主要的空运进出口货物集散地。该机场承担了中柬两国之间大量纺织品、电子元器件及一般贸易货物的航空运输业务。
+金边国际机场（Phnom Penh International Airport，IATA代码：PNH）是柬埔寨最大的国际航空枢纽，也是该国核心的航空货运集散地。该机场主要承载往返于东南亚及全球主要经济体的客货机航班，对中柬两国外贸物流具有重要支撑作用。
 
 ## 详细说明
-- 使用场景：主要用于国际航空货运的进出口清关、航班起降及仓储中转，特别适合附加值较高、时效性强的跨境电商包裹和普货运输。
-- 关键规则或数字：机场拥有完善的货运航站楼（Cargo Terminal），可起降大中型宽体货机。海关查验和单证审核严格遵循柬埔寨海关总署（GDCE）的相关法规。
-- 实务注意事项：由于当地基础设施相对有限，清关过程中可能会遇到文件审核时间较长的情况；建议提前准备好商业发票、装箱单、原产地证等全套清关文件，并与当地可靠的清关代理保持紧密沟通。
+- 使用场景：适用于进出口柬埔寨的空运航线、电商小包航空直邮、高附加值货物（如服装辅料、电子产品）的空运进出口及转关运输。
+- 关键规则或数字：机场位于金边市中心西南方向，拥有现代化货物处理设施，支持各类主流宽体货机起降，海关及地面代理清关效率近年来逐步提升。
+- 实务注意事项：由于当地基建和海关查验流程相对传统，建议货代在发货前确认好当地收货人的清关资质；同时需注意雨季极端天气可能对航班起降和地面理货时效带来的延误风险。
 
 ## 中英对照
-
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文翻译 |
 | :--- | :--- |
-| 金边国际机场 | Phnom Penh International Airport (PNH) |
-| 航空货运站 | Air Cargo Terminal |
-| 提单 | Air Waybill (AWB) |
-| 柬埔寨海关 | General Department of Customs and Excise of Cambodia (GDCE) |
-| 机场代码 | Airport Code |
+| Phnom Penh International Airport | 金边国际机场 |
+| Air Waybill (AWB) | 空运提单 |
+| Ground Handling Agent (GHA) | 地面代理 |
+| Customs Clearance | 海关清关 |
 
 ## 相关术语
-- Air Waybill（航空运单）
-- Cargo Terminal（货运航站楼）
-- Customs Clearance（清关）
-- Ground Handling（地面代理）
-- Feeder Flight（穿梭航班/支线航班）
+- IATA Code（国际航空运输协会代码）
+- Master Air Waybill (MAWB)（主运单）
+- House Air Waybill (HAWB)（分运单）
+- Air Cargo Terminal（航空货运站）
 
 ## 常见误区
-- 误认为金边国际机场可以处理所有类型的大型全货机直飞，实际上受跑道和停机位限制，部分超大型货机可能需要经停周边枢纽。
-- 忽视了当地节假日对海关清关效率的影响，导致货物在机场产生滞港费（Storage Fee）。
+- 误以为金边国际机场是柬埔寨唯一的国际机场，忽略了近年来投入运营的暹粒吴哥国际机场或德崇国际机场对货流的分流影响。
+- 认为所有飞往金边的航班都具备大型货机承载能力，未提前核对机型限制导致超大件或超重货物无法装载。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Presidente Nicolau Lobito International Airport"
 linkTitle: "尼古劳·洛巴托总统国际机场"
-date: 2026-11-28
+date: 2026-11-29
 type: docs
 subcategory: "亚洲机场"
 ---
@@ -9,32 +9,31 @@ subcategory: "亚洲机场"
 > 📖 分类：**运输** / 亚洲机场　｜　Presidente Nicolau Lobito International Airport = 尼古劳·洛巴托总统国际机场
 
 ## 定义
-尼古劳·洛巴托总统国际机场（英文全称：Presidente Nicolau Lobito International Airport，IATA代码：DIL）是东帝汶的主要国际机场，位于首都帝力。它是该国连接外界的核心航空货运枢纽，承担着绝大部分进出口空运货物的集散任务。
+尼古劳·洛巴托总统国际机场（英文全称：Presidente Nicolau Lobito International Airport，IATA代码：DIL，ICAO代码：WPDL）是东帝汶的主要国际机场，位于首都帝力。该机场是连接该国与外界的空中交通核心枢纽，承担着该国绝大部分的国际客运及空运货物进出口业务。
 
 ## 详细说明
-- 使用场景：主要用于往返东帝汶的国际航空货运、跨境电商小包运输以及紧急人道主义救援物资的空运进出口。
-- 关键规则或数字：机场跑道条件相对有限，大型宽体全货机起降受限，通常以窄体客机腹舱带货或中小型货机为主；海关及地面代理的工作时间多为标准工作日，周末及节假日清关能力较弱。
-- 实务注意事项：由于当地基础设施薄弱，地面装卸设备可能存在短缺，操作时需提前与航司或当地代理确认航班落地后的提货时效；所有进口货物必须提供准确的商业发票、装箱单及原产地证明，以避免海关查验延误。
+- 使用场景：主要用于进出东帝汶帝力的跨境航空货运、国际快递以及少量的包机运输服务。
+- 关键规则或数字：机场跑道长度相对有限，无法起降超大型宽体全货机，目前主要的航空物流运力依赖窄体客机腹舱带货，或是中小型区域货机。
+- 实务注意事项：由于当地地面物流基础设施较为落后，清关效率相对较慢，货代在安排DIL站点的空运时，需提前与收货人确认当地清关能力，避免产生高额的机场仓储费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 尼古劳·洛巴托总统国际机场 | Presidente Nicolau Lobito International Airport |
-| 帝力国际机场 | Dili International Airport |
+| 帝力机场 | Dili Airport |
 | 航空货运单 | Air Waybill (AWB) |
-| 机场地面代理 | Airport Ground Handling Agent |
 | 航班腹舱载货 | Belly Cargo |
 
 ## 相关术语
 - Dili（帝力）
 - Air Waybill（航空货运单）
-- Ground Handling Agent（地面代理人）
-- Customs Clearance（海关清关）
+- Belly Cargo（腹舱货）
+- Ground Handling（地面代理服务）
 
 ## 常见误区
-- 误以为该机场可起降所有型号的大型全货机，导致超大件或超重货物运输方案在落地环节受阻。
-- 忽视当地节假日及海关非工作时间，错估空运货物的整体门到门交付时效。
+- 误以为该机场可以起降大型波音747或777全货机，导致超大件货物运输方案设计失败。
+- 忽视东帝汶进口清关政策及单证要求的特殊性，认为凭常规单据即可快速提货。
 
 ---
 
