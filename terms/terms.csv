@@ -11973,106 +11973,106 @@ Freight Clause,运费条款,trade-terms,租船与租箱,published
 Lumpsum Freight,包干运费,trade-terms,租船与租箱,published
 Dispatch Commission,速遣佣金,trade-terms,租船与租箱,published
 Trading Restrictions,航行限制,trade-terms,租船与租箱,published
-Hull and Machinery Insurance,船舶保险,trade-terms,租船与租箱,pending
-Laid-up Vessel,封存船舶,trade-terms,租船与租箱,pending
-Lay-up Clause,封船条款,trade-terms,租船与租箱,pending
-Cold Lay-up,冷封存,trade-terms,租船与租箱,pending
-Reactivation,重新启用,trade-terms,租船与租箱,pending
-Lightering,过驳减载,trade-terms,租船与租箱,pending
-Bunkering Port,加油港,trade-terms,租船与租箱,pending
-Waiting Time for Berth,等泊时间,trade-terms,租船与租箱,pending
-Port Time,在港时间,trade-terms,租船与租箱,pending
-Stemmed Cargo,已确认受载货物,trade-terms,租船与租箱,pending
-Nomination,指定,trade-terms,租船与租箱,pending
-Cargo Nomination,指定货载,trade-terms,租船与租箱,pending
-Loadline,载重线,trade-terms,租船与租箱,pending
-Plimsoll Mark,载重线标志,trade-terms,租船与租箱,pending
-Net Tonnage (NT),净吨位,trade-terms,租船与租箱,pending
-Grain Capacity,谷物舱容,trade-terms,租船与租箱,pending
-Bale Capacity,包装货舱容,trade-terms,租船与租箱,pending
-Cubic Capacity,舱室容积,trade-terms,租船与租箱,pending
-Length Overall (LOA),船舶总长,trade-terms,租船与租箱,pending
-Beam,船宽,trade-terms,租船与租箱,pending
-Draught,吃水,trade-terms,租船与租箱,pending
-Summer Deadweight,夏季载重吨,trade-terms,租船与租箱,pending
-Summer Draft,夏季吃水,trade-terms,租船与租箱,pending
-Scantling Draft,结构吃水,trade-terms,租船与租箱,pending
-Suez Canal Tonnage,苏伊士运河吨位,trade-terms,租船与租箱,pending
-Panama Canal Tonnage,巴拿马运河吨位,trade-terms,租船与租箱,pending
-TEU Capacity,集装箱载量,trade-terms,租船与租箱,pending
-Chartering Broker,租船经纪人,trade-terms,租船与租箱,pending
-Chartering Manager,租船经理,trade-terms,租船与租箱,pending
-Shipowner,船东,trade-terms,租船与租箱,pending
-Registered Owner,登记船东,trade-terms,租船与租箱,pending
-Fixture,成交,trade-terms,租船与租箱,pending
-Main Terms,主要条款,trade-terms,租船与租箱,pending
-Subs (Subjects),附条件成交,trade-terms,租船与租箱,pending
-Lifting of Subjects,条件解除生效,trade-terms,租船与租箱,pending
-Enquiry,询价,trade-terms,租船与租箱,pending
-Open Market,公开市场,trade-terms,租船与租箱,pending
-Spot Market,即期市场,trade-terms,租船与租箱,pending
-Period Market,期租市场,trade-terms,租船与租箱,pending
-Dry Market,干散货市场,trade-terms,租船与租箱,pending
-Wet Market,油轮市场,trade-terms,租船与租箱,pending
-Market Report,市场报告,trade-terms,租船与租箱,pending
-Firm Market,坚挺市场,trade-terms,租船与租箱,pending
-Soft Market,疲软市场,trade-terms,租船与租箱,pending
-Bull Market,上涨行情,trade-terms,租船与租箱,pending
-Bear Market,下跌行情,trade-terms,租船与租箱,pending
-Freight Rate,运价,trade-terms,租船与租箱,pending
-Freight Market,运价市场,trade-terms,租船与租箱,pending
-Low Season,淡季,trade-terms,租船与租箱,pending
-Prompt Ship,即期空船,trade-terms,租船与租箱,pending
-Position List,船位清单,trade-terms,租船与租箱,pending
-Cargo List,货载清单,trade-terms,租船与租箱,pending
-Open Ship,待租空船,trade-terms,租船与租箱,pending
-Ballast Position,压载船位,trade-terms,租船与租箱,pending
-Shipping Position,航运供需态势,trade-terms,租船与租箱,pending
-Tonnage Supply,运力供给,trade-terms,租船与租箱,pending
-Tonnage Demand,运力需求,trade-terms,租船与租箱,pending
-Shipping Pool,航运联营体,trade-terms,租船与租箱,pending
-Pool Manager,联营管理人,trade-terms,租船与租箱,pending
-Pool Earnings,联营收益,trade-terms,租船与租箱,pending
-Commercial Management,商务管理,trade-terms,租船与租箱,pending
-Ship Management,船舶管理,trade-terms,租船与租箱,pending
-Chartering Commission,租船佣金,trade-terms,租船与租箱,pending
-Baltic Capesize Index (BCI),波罗的海海岬型船指数,trade-terms,租船与租箱,pending
-Baltic Panamax Index (BPI),波罗的海巴拿马型船指数,trade-terms,租船与租箱,pending
-Baltic Supramax Index (BSI),波罗的海超灵便型船指数,trade-terms,租船与租箱,pending
-Baltic Handysize Index (BHSI),波罗的海小灵便型船指数,trade-terms,租船与租箱,pending
-Baltic Assessment,波罗的海运价评估,trade-terms,租船与租箱,pending
-Baltic Route,波罗的海评估航线,trade-terms,租船与租箱,pending
-Newcastlemax,纽卡斯尔型散货船,trade-terms,租船与租箱,pending
-Very Large Gas Carrier (VLGC),超大型液化气船,trade-terms,租船与租箱,pending
-Crude Oil Tanker,原油轮,trade-terms,租船与租箱,pending
-General Cargo Vessel,杂货船,trade-terms,租船与租箱,pending
-Ore Carrier,矿砂船,trade-terms,租船与租箱,pending
-Container Lessor,集装箱出租人,trade-terms,租船与租箱,pending
-Container Lessee,集装箱承租人,trade-terms,租船与租箱,pending
-Box Owner,箱东,trade-terms,租船与租箱,pending
-Floating Lease,浮动租箱协议,trade-terms,租船与租箱,pending
-Fixed Term Lease,固定期租箱协议,trade-terms,租船与租箱,pending
-Spot Lease,即期租箱,trade-terms,租船与租箱,pending
-One-way Lease,单向租箱协议,trade-terms,租船与租箱,pending
-Round Trip Lease,往返租箱协议,trade-terms,租船与租箱,pending
-Lease Rate,租箱费率,trade-terms,租船与租箱,pending
-Per Diem Rate,日租费率,trade-terms,租船与租箱,pending
-Drop-off Charge,还箱费,trade-terms,租船与租箱,pending
-Leasing Pool,租箱联营池,trade-terms,租船与租箱,pending
-Box Pool,箱池,trade-terms,租船与租箱,pending
-Interchange,箱体交接,trade-terms,租船与租箱,pending
-Interchange Agreement,箱体交接协议,trade-terms,租船与租箱,pending
-Container On-hire Survey,集装箱起租检验,trade-terms,租船与租箱,pending
-Container On-hire Date,集装箱起租日期,trade-terms,租船与租箱,pending
-Container Redelivery Survey,集装箱还箱检验,trade-terms,租船与租箱,pending
-Damage Liability,箱损责任,trade-terms,租船与租箱,pending
-Wear and Tear,自然损耗,trade-terms,租船与租箱,pending
-Repair Charge,修理费,trade-terms,租船与租箱,pending
-Maintenance and Repair (M&R),维护与修理,trade-terms,租船与租箱,pending
-Reefer Lease,冷藏箱租赁,trade-terms,租船与租箱,pending
-Leasing Depot,租箱堆场,trade-terms,租船与租箱,pending
-Depot Survey,堆场检验,trade-terms,租船与租箱,pending
-Combined Free Time,合并免费期,trade-terms,租船与租箱,pending
+Hull and Machinery Insurance,船舶保险,trade-terms,租船与租箱,published
+Laid-up Vessel,封存船舶,trade-terms,租船与租箱,published
+Lay-up Clause,封船条款,trade-terms,租船与租箱,published
+Cold Lay-up,冷封存,trade-terms,租船与租箱,published
+Reactivation,重新启用,trade-terms,租船与租箱,published
+Lightering,过驳减载,trade-terms,租船与租箱,published
+Bunkering Port,加油港,trade-terms,租船与租箱,published
+Waiting Time for Berth,等泊时间,trade-terms,租船与租箱,published
+Port Time,在港时间,trade-terms,租船与租箱,published
+Stemmed Cargo,已确认受载货物,trade-terms,租船与租箱,published
+Nomination,指定,trade-terms,租船与租箱,published
+Cargo Nomination,指定货载,trade-terms,租船与租箱,published
+Loadline,载重线,trade-terms,租船与租箱,published
+Plimsoll Mark,载重线标志,trade-terms,租船与租箱,published
+Net Tonnage (NT),净吨位,trade-terms,租船与租箱,published
+Grain Capacity,谷物舱容,trade-terms,租船与租箱,published
+Bale Capacity,包装货舱容,trade-terms,租船与租箱,published
+Cubic Capacity,舱室容积,trade-terms,租船与租箱,published
+Length Overall (LOA),船舶总长,trade-terms,租船与租箱,published
+Beam,船宽,trade-terms,租船与租箱,published
+Draught,吃水,trade-terms,租船与租箱,published
+Summer Deadweight,夏季载重吨,trade-terms,租船与租箱,published
+Summer Draft,夏季吃水,trade-terms,租船与租箱,published
+Scantling Draft,结构吃水,trade-terms,租船与租箱,published
+Suez Canal Tonnage,苏伊士运河吨位,trade-terms,租船与租箱,published
+Panama Canal Tonnage,巴拿马运河吨位,trade-terms,租船与租箱,published
+TEU Capacity,集装箱载量,trade-terms,租船与租箱,published
+Chartering Broker,租船经纪人,trade-terms,租船与租箱,published
+Chartering Manager,租船经理,trade-terms,租船与租箱,published
+Shipowner,船东,trade-terms,租船与租箱,published
+Registered Owner,登记船东,trade-terms,租船与租箱,published
+Fixture,成交,trade-terms,租船与租箱,published
+Main Terms,主要条款,trade-terms,租船与租箱,published
+Subs (Subjects),附条件成交,trade-terms,租船与租箱,published
+Lifting of Subjects,条件解除生效,trade-terms,租船与租箱,published
+Enquiry,询价,trade-terms,租船与租箱,published
+Open Market,公开市场,trade-terms,租船与租箱,published
+Spot Market,即期市场,trade-terms,租船与租箱,published
+Period Market,期租市场,trade-terms,租船与租箱,published
+Dry Market,干散货市场,trade-terms,租船与租箱,published
+Wet Market,油轮市场,trade-terms,租船与租箱,published
+Market Report,市场报告,trade-terms,租船与租箱,published
+Firm Market,坚挺市场,trade-terms,租船与租箱,published
+Soft Market,疲软市场,trade-terms,租船与租箱,published
+Bull Market,上涨行情,trade-terms,租船与租箱,published
+Bear Market,下跌行情,trade-terms,租船与租箱,published
+Freight Rate,运价,trade-terms,租船与租箱,published
+Freight Market,运价市场,trade-terms,租船与租箱,published
+Low Season,淡季,trade-terms,租船与租箱,published
+Prompt Ship,即期空船,trade-terms,租船与租箱,published
+Position List,船位清单,trade-terms,租船与租箱,published
+Cargo List,货载清单,trade-terms,租船与租箱,published
+Open Ship,待租空船,trade-terms,租船与租箱,published
+Ballast Position,压载船位,trade-terms,租船与租箱,published
+Shipping Position,航运供需态势,trade-terms,租船与租箱,published
+Tonnage Supply,运力供给,trade-terms,租船与租箱,published
+Tonnage Demand,运力需求,trade-terms,租船与租箱,published
+Shipping Pool,航运联营体,trade-terms,租船与租箱,published
+Pool Manager,联营管理人,trade-terms,租船与租箱,published
+Pool Earnings,联营收益,trade-terms,租船与租箱,published
+Commercial Management,商务管理,trade-terms,租船与租箱,published
+Ship Management,船舶管理,trade-terms,租船与租箱,published
+Chartering Commission,租船佣金,trade-terms,租船与租箱,published
+Baltic Capesize Index (BCI),波罗的海海岬型船指数,trade-terms,租船与租箱,published
+Baltic Panamax Index (BPI),波罗的海巴拿马型船指数,trade-terms,租船与租箱,published
+Baltic Supramax Index (BSI),波罗的海超灵便型船指数,trade-terms,租船与租箱,published
+Baltic Handysize Index (BHSI),波罗的海小灵便型船指数,trade-terms,租船与租箱,published
+Baltic Assessment,波罗的海运价评估,trade-terms,租船与租箱,published
+Baltic Route,波罗的海评估航线,trade-terms,租船与租箱,published
+Newcastlemax,纽卡斯尔型散货船,trade-terms,租船与租箱,published
+Very Large Gas Carrier (VLGC),超大型液化气船,trade-terms,租船与租箱,published
+Crude Oil Tanker,原油轮,trade-terms,租船与租箱,published
+General Cargo Vessel,杂货船,trade-terms,租船与租箱,published
+Ore Carrier,矿砂船,trade-terms,租船与租箱,published
+Container Lessor,集装箱出租人,trade-terms,租船与租箱,published
+Container Lessee,集装箱承租人,trade-terms,租船与租箱,published
+Box Owner,箱东,trade-terms,租船与租箱,published
+Floating Lease,浮动租箱协议,trade-terms,租船与租箱,published
+Fixed Term Lease,固定期租箱协议,trade-terms,租船与租箱,published
+Spot Lease,即期租箱,trade-terms,租船与租箱,published
+One-way Lease,单向租箱协议,trade-terms,租船与租箱,published
+Round Trip Lease,往返租箱协议,trade-terms,租船与租箱,published
+Lease Rate,租箱费率,trade-terms,租船与租箱,published
+Per Diem Rate,日租费率,trade-terms,租船与租箱,published
+Drop-off Charge,还箱费,trade-terms,租船与租箱,published
+Leasing Pool,租箱联营池,trade-terms,租船与租箱,published
+Box Pool,箱池,trade-terms,租船与租箱,published
+Interchange,箱体交接,trade-terms,租船与租箱,published
+Interchange Agreement,箱体交接协议,trade-terms,租船与租箱,published
+Container On-hire Survey,集装箱起租检验,trade-terms,租船与租箱,published
+Container On-hire Date,集装箱起租日期,trade-terms,租船与租箱,published
+Container Redelivery Survey,集装箱还箱检验,trade-terms,租船与租箱,published
+Damage Liability,箱损责任,trade-terms,租船与租箱,published
+Wear and Tear,自然损耗,trade-terms,租船与租箱,published
+Repair Charge,修理费,trade-terms,租船与租箱,published
+Maintenance and Repair (M&R),维护与修理,trade-terms,租船与租箱,published
+Reefer Lease,冷藏箱租赁,trade-terms,租船与租箱,published
+Leasing Depot,租箱堆场,trade-terms,租船与租箱,published
+Depot Survey,堆场检验,trade-terms,租船与租箱,published
+Combined Free Time,合并免费期,trade-terms,租船与租箱,published
 Lease Termination,租约终止,trade-terms,租船与租箱,pending
 Lease Extension,租约展期,trade-terms,租船与租箱,pending
 Surrender of Container,集装箱交还,trade-terms,租船与租箱,pending
