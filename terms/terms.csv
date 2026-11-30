@@ -12073,106 +12073,106 @@ Reefer Lease,冷藏箱租赁,trade-terms,租船与租箱,published
 Leasing Depot,租箱堆场,trade-terms,租船与租箱,published
 Depot Survey,堆场检验,trade-terms,租船与租箱,published
 Combined Free Time,合并免费期,trade-terms,租船与租箱,published
-Lease Termination,租约终止,trade-terms,租船与租箱,pending
-Lease Extension,租约展期,trade-terms,租船与租箱,pending
-Surrender of Container,集装箱交还,trade-terms,租船与租箱,pending
-Buyout,租箱买断,trade-terms,租船与租箱,pending
-Purchase Option,购箱选择权,trade-terms,租船与租箱,pending
-Residual Value,箱体残值,trade-terms,租船与租箱,pending
-Redelivery Location,还箱地点,trade-terms,租船与租箱,pending
-Container Inventory,集装箱库存,trade-terms,租船与租箱,pending
-Container Fleet Management,集装箱箱队管理,trade-terms,租船与租箱,pending
-IICL,国际集装箱出租人协会,trade-terms,租船与租箱,pending
-ACEP,经批准的持续检验计划,trade-terms,租船与租箱,pending
-One-trip Container,一次航程新箱,trade-terms,租船与租箱,pending
-Cargo Worthy,适货状态,trade-terms,租船与租箱,pending
-Cargo Worthy Container,适货集装箱,trade-terms,租船与租箱,pending
-Wind and Watertight,风雨密状态,trade-terms,租船与租箱,pending
-Grade A Container,A级集装箱,trade-terms,租船与租箱,pending
-Pre-trip Inspection (PTI),冷箱行前检验,trade-terms,租船与租箱,pending
-Surplus Boxes,富余箱量,trade-terms,租船与租箱,pending
-Container Shortage,缺箱,trade-terms,租船与租箱,pending
-Container Surplus,箱量过剩,trade-terms,租船与租箱,pending
-Equipment Supply,箱源供应,trade-terms,租船与租箱,pending
-Equipment Demand,箱源需求,trade-terms,租船与租箱,pending
-Shipper Owned Container (SOC),货主自有箱,trade-terms,租船与租箱,pending
-Carrier Owned Container (COC),承运人自有箱,trade-terms,租船与租箱,pending
-Voyage Schedule,航次计划,trade-terms,租船与租箱,pending
-Weekly Service,每周班次,trade-terms,租船与租箱,pending
-Service Frequency,班次频率,trade-terms,租船与租箱,pending
-Service Loop,服务环线,trade-terms,租船与租箱,pending
-Port Rotation,挂港顺序,trade-terms,租船与租箱,pending
-Direct Call,直挂,trade-terms,租船与租箱,pending
-Transshipment Port,转运港,trade-terms,租船与租箱,pending
-Mother Vessel,母船,trade-terms,租船与租箱,pending
-Mainline Vessel,干线船,trade-terms,租船与租箱,pending
-Slot Charter Agreement,舱位租用协议,trade-terms,租船与租箱,pending
-Slot Exchange Agreement,舱位互换协议,trade-terms,租船与租箱,pending
-Slot Purchase,舱位购买,trade-terms,租船与租箱,pending
-Shut-out Cargo,退关货物,trade-terms,租船与租箱,pending
-CY Cut-off,截重柜时间,trade-terms,租船与租箱,pending
-Documentation Cut-off,截单时间,trade-terms,租船与租箱,pending
-VGM Cut-off,截核实载重时间,trade-terms,租船与租箱,pending
-Port Cut-off,截港时间,trade-terms,租船与租箱,pending
-ETD (Estimated Time of Departure),预计离港时间,trade-terms,租船与租箱,pending
-Vessel Delay,船期延误,trade-terms,租船与租箱,pending
-Omission,跳港,trade-terms,租船与租箱,pending
-Service String,航线组,trade-terms,租船与租箱,pending
-Pre-carriage,前程运输,trade-terms,租船与租箱,pending
-active temperature controlled container,主动温控集装箱,special-cargo,冷链物流,pending
-passive temperature controlled container,被动温控集装箱,special-cargo,冷链物流,pending
-passive shipper,被动式运输箱,special-cargo,冷链物流,pending
-active shipper,主动式运输箱,special-cargo,冷链物流,pending
-insulated pallet shipper,隔热托盘运输箱,special-cargo,冷链物流,pending
-half pallet shipper,半托运输箱,special-cargo,冷链物流,pending
-quarter pallet shipper,四分之一托运输箱,special-cargo,冷链物流,pending
-euro pallet shipper,欧标托运输箱,special-cargo,冷链物流,pending
-single-use shipper,一次性运输箱,special-cargo,冷链物流,pending
-reusable shipper,可重复使用运输箱,special-cargo,冷链物流,pending
-insulated roll cage,隔热笼车,special-cargo,冷链物流,pending
-refrigerated trailer,冷藏挂车,special-cargo,冷链物流,pending
-refrigerated van,冷藏厢式车,special-cargo,冷链物流,pending
-multi-temperature vehicle,多温区车辆,special-cargo,冷链物流,pending
-insulated truck body,隔热车厢,special-cargo,冷链物流,pending
-refrigerated rail wagon,铁路冷藏车皮,special-cargo,冷链物流,pending
-refrigerated air container,航空冷藏集装箱,special-cargo,冷链物流,pending
-cool dolly,航空温控拖车,special-cargo,冷链物流,pending
-cold plate,冷板,special-cargo,冷链物流,pending
-eutectic plate,共晶蓄冷板,special-cargo,冷链物流,pending
-eutectic solution,共晶溶液,special-cargo,冷链物流,pending
-PCM panel,相变蓄冷板,special-cargo,冷链物流,pending
-PCM blanket,相变保温毯,special-cargo,冷链物流,pending
-PCM packout,相变材料装箱配置,special-cargo,冷链物流,pending
-ice pack,冰袋,special-cargo,冷链物流,pending
-gel brick,凝胶蓄冷砖,special-cargo,冷链物流,pending
-dry ice container,干冰储运容器,special-cargo,冷链物流,pending
-liquid nitrogen,液氮,special-cargo,冷链物流,pending
-liquid nitrogen dewar,液氮杜瓦瓶,special-cargo,冷链物流,pending
-cryogenic dewar,深冷杜瓦瓶,special-cargo,冷链物流,pending
-vacuum insulated panel,真空隔热板,special-cargo,冷链物流,pending
-thermal pallet cover,托盘保温罩,special-cargo,冷链物流,pending
-insulated drum,隔热桶,special-cargo,冷链物流,pending
-vaccine carrier,疫苗保温箱,special-cargo,冷链物流,pending
-WHO prequalified cold box,WHO预认证冷藏箱,special-cargo,冷链物流,pending
-coolant pack,蓄冷剂包,special-cargo,冷链物流,pending
-conditioning,蓄冷预调节,special-cargo,冷链物流,pending
-conditioning room,预调节间,special-cargo,冷链物流,pending
-clip-on genset,挂式发电机组,special-cargo,冷链物流,pending
-undercarriage genset,底挂发电机组,special-cargo,冷链物流,pending
-CO2 refrigerant,二氧化碳制冷剂,special-cargo,冷链物流,pending
-ammonia refrigerant,氨制冷剂,special-cargo,冷链物流,pending
-glycol chiller,乙二醇冷水机组,special-cargo,冷链物流,pending
-blast chiller,急冷柜,special-cargo,冷链物流,pending
-insulated door,冷库隔热门,special-cargo,冷链物流,pending
-rapid roll door,快速卷帘门,special-cargo,冷链物流,pending
-unbroken cold chain,不断链,special-cargo,冷链物流,pending
-GDP compliance,GDP合规,special-cargo,冷链物流,pending
-GDP audit,GDP审计,special-cargo,冷链物流,pending
-GMP,药品生产质量管理规范,special-cargo,冷链物流,pending
-critical control point,关键控制点,special-cargo,冷链物流,pending
-FSMA,美国食品安全现代化法案,special-cargo,冷链物流,pending
-sanitary transportation rule,卫生运输规则,special-cargo,冷链物流,pending
-IATA Temperature Control Regulations,IATA温控运输规则,special-cargo,冷链物流,pending
+Lease Termination,租约终止,trade-terms,租船与租箱,published
+Lease Extension,租约展期,trade-terms,租船与租箱,published
+Surrender of Container,集装箱交还,trade-terms,租船与租箱,published
+Buyout,租箱买断,trade-terms,租船与租箱,published
+Purchase Option,购箱选择权,trade-terms,租船与租箱,published
+Residual Value,箱体残值,trade-terms,租船与租箱,published
+Redelivery Location,还箱地点,trade-terms,租船与租箱,published
+Container Inventory,集装箱库存,trade-terms,租船与租箱,published
+Container Fleet Management,集装箱箱队管理,trade-terms,租船与租箱,published
+IICL,国际集装箱出租人协会,trade-terms,租船与租箱,published
+ACEP,经批准的持续检验计划,trade-terms,租船与租箱,published
+One-trip Container,一次航程新箱,trade-terms,租船与租箱,published
+Cargo Worthy,适货状态,trade-terms,租船与租箱,published
+Cargo Worthy Container,适货集装箱,trade-terms,租船与租箱,published
+Wind and Watertight,风雨密状态,trade-terms,租船与租箱,published
+Grade A Container,A级集装箱,trade-terms,租船与租箱,published
+Pre-trip Inspection (PTI),冷箱行前检验,trade-terms,租船与租箱,published
+Surplus Boxes,富余箱量,trade-terms,租船与租箱,published
+Container Shortage,缺箱,trade-terms,租船与租箱,published
+Container Surplus,箱量过剩,trade-terms,租船与租箱,published
+Equipment Supply,箱源供应,trade-terms,租船与租箱,published
+Equipment Demand,箱源需求,trade-terms,租船与租箱,published
+Shipper Owned Container (SOC),货主自有箱,trade-terms,租船与租箱,published
+Carrier Owned Container (COC),承运人自有箱,trade-terms,租船与租箱,published
+Voyage Schedule,航次计划,trade-terms,租船与租箱,published
+Weekly Service,每周班次,trade-terms,租船与租箱,published
+Service Frequency,班次频率,trade-terms,租船与租箱,published
+Service Loop,服务环线,trade-terms,租船与租箱,published
+Port Rotation,挂港顺序,trade-terms,租船与租箱,published
+Direct Call,直挂,trade-terms,租船与租箱,published
+Transshipment Port,转运港,trade-terms,租船与租箱,published
+Mother Vessel,母船,trade-terms,租船与租箱,published
+Mainline Vessel,干线船,trade-terms,租船与租箱,published
+Slot Charter Agreement,舱位租用协议,trade-terms,租船与租箱,published
+Slot Exchange Agreement,舱位互换协议,trade-terms,租船与租箱,published
+Slot Purchase,舱位购买,trade-terms,租船与租箱,published
+Shut-out Cargo,退关货物,trade-terms,租船与租箱,published
+CY Cut-off,截重柜时间,trade-terms,租船与租箱,published
+Documentation Cut-off,截单时间,trade-terms,租船与租箱,published
+VGM Cut-off,截核实载重时间,trade-terms,租船与租箱,published
+Port Cut-off,截港时间,trade-terms,租船与租箱,published
+ETD (Estimated Time of Departure),预计离港时间,trade-terms,租船与租箱,published
+Vessel Delay,船期延误,trade-terms,租船与租箱,published
+Omission,跳港,trade-terms,租船与租箱,published
+Service String,航线组,trade-terms,租船与租箱,published
+Pre-carriage,前程运输,trade-terms,租船与租箱,published
+active temperature controlled container,主动温控集装箱,special-cargo,冷链物流,published
+passive temperature controlled container,被动温控集装箱,special-cargo,冷链物流,published
+passive shipper,被动式运输箱,special-cargo,冷链物流,published
+active shipper,主动式运输箱,special-cargo,冷链物流,published
+insulated pallet shipper,隔热托盘运输箱,special-cargo,冷链物流,published
+half pallet shipper,半托运输箱,special-cargo,冷链物流,published
+quarter pallet shipper,四分之一托运输箱,special-cargo,冷链物流,published
+euro pallet shipper,欧标托运输箱,special-cargo,冷链物流,published
+single-use shipper,一次性运输箱,special-cargo,冷链物流,published
+reusable shipper,可重复使用运输箱,special-cargo,冷链物流,published
+insulated roll cage,隔热笼车,special-cargo,冷链物流,published
+refrigerated trailer,冷藏挂车,special-cargo,冷链物流,published
+refrigerated van,冷藏厢式车,special-cargo,冷链物流,published
+multi-temperature vehicle,多温区车辆,special-cargo,冷链物流,published
+insulated truck body,隔热车厢,special-cargo,冷链物流,published
+refrigerated rail wagon,铁路冷藏车皮,special-cargo,冷链物流,published
+refrigerated air container,航空冷藏集装箱,special-cargo,冷链物流,published
+cool dolly,航空温控拖车,special-cargo,冷链物流,published
+cold plate,冷板,special-cargo,冷链物流,published
+eutectic plate,共晶蓄冷板,special-cargo,冷链物流,published
+eutectic solution,共晶溶液,special-cargo,冷链物流,published
+PCM panel,相变蓄冷板,special-cargo,冷链物流,published
+PCM blanket,相变保温毯,special-cargo,冷链物流,published
+PCM packout,相变材料装箱配置,special-cargo,冷链物流,published
+ice pack,冰袋,special-cargo,冷链物流,published
+gel brick,凝胶蓄冷砖,special-cargo,冷链物流,published
+dry ice container,干冰储运容器,special-cargo,冷链物流,published
+liquid nitrogen,液氮,special-cargo,冷链物流,published
+liquid nitrogen dewar,液氮杜瓦瓶,special-cargo,冷链物流,published
+cryogenic dewar,深冷杜瓦瓶,special-cargo,冷链物流,published
+vacuum insulated panel,真空隔热板,special-cargo,冷链物流,published
+thermal pallet cover,托盘保温罩,special-cargo,冷链物流,published
+insulated drum,隔热桶,special-cargo,冷链物流,published
+vaccine carrier,疫苗保温箱,special-cargo,冷链物流,published
+WHO prequalified cold box,WHO预认证冷藏箱,special-cargo,冷链物流,published
+coolant pack,蓄冷剂包,special-cargo,冷链物流,published
+conditioning,蓄冷预调节,special-cargo,冷链物流,published
+conditioning room,预调节间,special-cargo,冷链物流,published
+clip-on genset,挂式发电机组,special-cargo,冷链物流,published
+undercarriage genset,底挂发电机组,special-cargo,冷链物流,published
+CO2 refrigerant,二氧化碳制冷剂,special-cargo,冷链物流,published
+ammonia refrigerant,氨制冷剂,special-cargo,冷链物流,published
+glycol chiller,乙二醇冷水机组,special-cargo,冷链物流,published
+blast chiller,急冷柜,special-cargo,冷链物流,published
+insulated door,冷库隔热门,special-cargo,冷链物流,published
+rapid roll door,快速卷帘门,special-cargo,冷链物流,published
+unbroken cold chain,不断链,special-cargo,冷链物流,published
+GDP compliance,GDP合规,special-cargo,冷链物流,published
+GDP audit,GDP审计,special-cargo,冷链物流,published
+GMP,药品生产质量管理规范,special-cargo,冷链物流,published
+critical control point,关键控制点,special-cargo,冷链物流,published
+FSMA,美国食品安全现代化法案,special-cargo,冷链物流,published
+sanitary transportation rule,卫生运输规则,special-cargo,冷链物流,published
+IATA Temperature Control Regulations,IATA温控运输规则,special-cargo,冷链物流,published
 IATA CEIV Pharma,IATA药品冷链认证,special-cargo,冷链物流,pending
 IATA CEIV Fresh,IATA鲜活产品认证,special-cargo,冷链物流,pending
 data logger,数据记录仪,special-cargo,冷链物流,pending
