@@ -1,7 +1,7 @@
 ---
 title: "Timișoara Traian Vuia International Airport"
 linkTitle: "蒂米什瓦拉国际机场"
-date: 2026-11-29
+date: 2026-11-30
 type: docs
 subcategory: "欧洲机场"
 ---
@@ -9,35 +9,31 @@ subcategory: "欧洲机场"
 > 📖 分类：**运输** / 欧洲机场　｜　Timișoara Traian Vuia International Airport = 蒂米什瓦拉国际机场
 
 ## 定义
-
-蒂米什瓦拉国际机场（Timișoara Traian Vuia International Airport，IATA代码：TSR）是罗马尼亚西部最重要的国际航空枢纽之一，也是该国仅次于布加勒斯特机场的第二大货运机场。该机场在连接东南欧与中欧的航空货运网络中发挥着关键的中转作用。
+蒂米什瓦拉国际机场（Timișoara Traian Vuia International Airport，IATA代码：TSR）是罗马尼亚西部最重要的航空枢纽和货运集散地之一。该机场以罗马尼亚著名航空先驱特拉亚恩·武亚命名，是连接东欧与西欧空中货运网络的重要节点。
 
 ## 详细说明
-
-- 使用场景：主要用于处理往返欧洲的区域性航空货运、跨境电商小包快件以及工业制造零配件的紧急空运物流。
-- 关键规则或数字：机场拥有现代化的大型货运航站楼（Cargo Terminal），能够停降大中型全货机，并配套高效的海关监管和地面理货服务。
-- 实务注意事项：在安排该机场的空运进出口时，需严格遵守欧盟的海关申报和安检标准；同时应关注当地季节性天气（如冬天的降雪和低能见度）对航班起降及地面卡车航班转运时效可能产生的影响。
+- 使用场景：主要用于往返罗马尼亚及巴尔干半岛的航空货运包机、定期全货机航线以及客机腹舱带货操作。
+- 关键规则或数字：作为罗马尼亚第二大机场，其货运设施具备处理各类普货、危险品及温控货物的能力，拥有全天候起降和现代化海关监管资质。
+- 实务注意事项：在安排该机场的空运进出口时，需提前确认航班时刻表及地面代理的处理能力；罗马尼亚作为欧盟成员国，清关文件需严格符合欧盟海关规范，确保随附发票、装箱单及原产地证明准确无误。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 蒂米什瓦拉国际机场 | Timișoara Traian Vuia International Airport |
-| 机场货运站 | Airport Cargo Terminal |
-| 航空货运单 | Air Waybill (AWB) |
-| 地面卡车航班 | Trucking Flight / Road Feeder Service (RFS) |
+| 蒂米什瓦拉国际机场 | Timișoara Traian Vuia International Airport (TSR) |
+| 航空货运枢纽 | Air Cargo Hub |
+| 地面代理服务 | Ground Handling Services |
+| 欧盟海关清关 | EU Customs Clearance |
 
 ## 相关术语
-
-- Henri Coandă International Airport（亨利·科安德国际机场）
-- Air Cargo Terminal（航空货运站）
-- Road Feeder Service（公路集货服务）
-- Customs Clearance（海关清关）
+- Otopeni International Airport（奥托佩尼国际机场）
+- Air Waybill（航空货运单）
+- Cargo Charter（货运包机）
+- Customs Broker（报关行）
 
 ## 常见误区
-
-- 误以为蒂米什瓦拉机场只能处理客机腹舱带货，实际上该机场具备完善的全货机保障能力和独立货运航站楼。
-- 混淆了罗马尼亚国内的海关政策与申根区标准，忽略了非欧盟直达货物在当地转运时仍需规范办理海关过境或清关手续。
+- 误认为该机场仅处理客机腹舱货物，实际上它也是重要的区域性全货机经停点。
+- 忽略罗马尼亚虽为欧盟成员国但在特定非欧盟过境货物监管上的地方性合规要求。
 
 ---
 

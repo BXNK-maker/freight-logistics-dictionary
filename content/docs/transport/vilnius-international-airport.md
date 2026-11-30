@@ -1,7 +1,7 @@
 ---
 title: "Vilnius International Airport"
 linkTitle: "维尔纽斯国际机场"
-date: 2026-11-29
+date: 2026-11-30
 type: docs
 subcategory: "欧洲机场"
 ---
@@ -9,35 +9,26 @@ subcategory: "欧洲机场"
 > 📖 分类：**运输** / 欧洲机场　｜　Vilnius International Airport = 维尔纽斯国际机场
 
 ## 定义
-
-Vilnius International Airport（维尔纽斯国际机场，IATA代码：VNQ，ICAO代码：EYVI）是立陶宛最大的民用机场，也是该国重要的航空货运枢纽之一。该机场地理位置优越，连接波罗的海地区与欧洲主要物流网络，常用于处理高附加值货物和区域性快件运输。
+维尔纽斯国际机场（Vilnius International Airport，IATA代码：VNQ，ICAO代码：EYVI）是立陶宛最大的民用机场，也是该国主要的航空货运枢纽之一。它为连接波罗的海地区与欧洲及全球的空运物流提供重要的航班腹舱及全货机保障服务。
 
 ## 详细说明
-
-- 使用场景：适用于通过航空货运（Air Freight）进出口立陶宛及波罗的海周边国家的空运集货、干线运输及落地清关。
-- 关键规则或数字：机场拥有完善的货运航站楼设施，可起降主流中小型货机，并与欧洲主要航空枢纽（如法兰克福、阿姆斯特丹、里加等）保持紧密航班连接。
-- 实务注意事项：在安排该机场航线时，货代需提前确认航班机型及板箱限制（ULD Restrictions）；同时，作为欧盟口岸，所有进口货物必须严格遵守欧盟海关法规进行申报。
+- 使用场景：主要用于进出立陶宛及波罗的海邻国的国际航空货运，处理高附加值货物、跨境电商小包以及紧急工业零部件的空运进出口。
+- 关键规则或数字：机场位于维尔纽斯市区南部，交通便利，拥有完善的海关监管仓库和地面handling（地勤）服务，支持高效的卡车航班（Road Feeder Service）转运网络。
+- 实务注意事项：由于地处欧盟边境区域，所有非欧盟进口货物需严格遵守欧盟海关法典（Union Customs Code）进行清关；冬季极寒天气可能对航班起降及地面物流时效造成影响，货代需提前做好气象延误预案。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 维尔纽斯国际机场 | Vilnius International Airport |
-| 航空货运站 | Air Cargo Terminal |
 | 机场代码 | Airport Code |
+| 卡车航班 | Road Feeder Service (RFS) |
+| 地勤代理 | Ground Handling Agent |
 | 航空货运单 | Air Waybill (AWB) |
 
 ## 相关术语
-
-- Riga International Airport（里加国际机场）
-- Tallinn Airport（塔林机场）
-- Air Freight Forwarder（空运货运代理）
-- Unit Load Device (ULD)（集装器）
-
-## 常见误区
-
-- 误认为该机场可以起降所有超大型宽体货机，实际上受跑道及地面保障设施限制，长途重型货运常需通过陆运中转。
-- 忽略立陶宛作为欧盟成员国的特殊海关监管要求，导致非欧盟始发货物在转关或清关环节延误。
+- EYVI（维尔纽斯机场ICAO代码）
+- Road Feeder Service（卡车航班）
 
 ---
 
