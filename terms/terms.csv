@@ -11776,10 +11776,10 @@ Kittilä Airport,基蒂莱机场,transport,欧洲机场,published
 Ivalo Airport,伊瓦洛机场,transport,欧洲机场,published
 Kuusamo Airport,库萨莫机场,transport,欧洲机场,published
 Vaasa Airport,瓦萨机场,transport,欧洲机场,published
-Kuopio Airport,库奥皮奥机场,transport,欧洲机场,pending
-Joensuu Airport,约恩苏机场,transport,欧洲机场,pending
+Kuopio Airport,库奥皮奥机场,transport,欧洲机场,published
+Joensuu Airport,约恩苏机场,transport,欧洲机场,published
 Mariehamn Airport,马里厄哈姆机场,transport,欧洲机场,published
-Keflavík International Airport,凯夫拉维克国际机场,transport,欧洲机场,pending
+Keflavík International Airport,凯夫拉维克国际机场,transport,欧洲机场,published
 Reykjavík Airport,雷克雅未克机场,transport,欧洲机场,published
 Akureyri Airport,阿克雷里机场,transport,欧洲机场,published
 Egilsstaðir Airport,埃伊尔斯塔济机场,transport,欧洲机场,published
@@ -11876,103 +11876,103 @@ Cherepovets Severstal Airport,切列波韦茨机场,transport,欧洲机场,publi
 Kazan International Airport,喀山国际机场,transport,欧洲机场,published
 Nizhny Novgorod Strigino International Airport,下诺夫哥罗德国际机场,transport,欧洲机场,published
 Samara Kurumoch International Airport,萨马拉库鲁莫奇国际机场,transport,欧洲机场,published
-Saratov Gagarin Airport,萨拉托夫加加林机场,transport,欧洲机场,pending
-Volgograd Gumrak Airport,伏尔加格勒机场,transport,欧洲机场,pending
-Astrakhan Airport,阿斯特拉罕机场,transport,欧洲机场,pending
-Rostov-on-Don Platov International Airport,顿河畔罗斯托夫普拉托夫国际机场,transport,欧洲机场,pending
-Krasnodar Pashkovsky Airport,克拉斯诺达尔机场,transport,欧洲机场,pending
-Sochi Adler Airport,索契机场,transport,欧洲机场,pending
-Anapa Vityazevo Airport,阿纳帕机场,transport,欧洲机场,pending
-Mineralnye Vody Airport,矿水城机场,transport,欧洲机场,pending
-Makhachkala Uytash Airport,马哈奇卡拉机场,transport,欧洲机场,pending
-Grozny Airport,格罗兹尼机场,transport,欧洲机场,pending
-Vladikavkaz Beslan Airport,弗拉季高加索机场,transport,欧洲机场,pending
-Nalchik Airport,纳尔奇克机场,transport,欧洲机场,pending
-Voronezh Chertovitskoye Airport,沃罗涅日机场,transport,欧洲机场,pending
-Belgorod Airport,别尔哥罗德机场,transport,欧洲机场,pending
-Kursk Airport,库尔斯克机场,transport,欧洲机场,pending
-Lipetsk Airport,利佩茨克机场,transport,欧洲机场,pending
-Penza Airport,奔萨机场,transport,欧洲机场,pending
-Ulyanovsk Baratayevka Airport,乌里扬诺夫斯克巴拉塔耶夫卡机场,transport,欧洲机场,pending
-Ulyanovsk Vostochny Airport,乌里扬诺夫斯克东方机场,transport,欧洲机场,pending
-Kirov Pobedilovo Airport,基洛夫机场,transport,欧洲机场,pending
-Izhevsk Airport,伊热夫斯克机场,transport,欧洲机场,pending
-Orenburg Airport,奥伦堡机场,transport,欧洲机场,pending
-Perm Bolshoye Savino Airport,彼尔姆机场,transport,欧洲机场,pending
-Ufa International Airport,乌法国际机场,transport,欧洲机场,pending
-Chelyabinsk Balandino Airport,车里雅宾斯克机场,transport,欧洲机场,pending
-Yekaterinburg Koltsovo Airport,叶卡捷琳堡科利佐沃机场,transport,欧洲机场,pending
-Minsk National Airport,明斯克国家机场,transport,欧洲机场,pending
-Brest Airport,布列斯特机场,transport,欧洲机场,pending
-Grodno Airport,格罗德诺机场,transport,欧洲机场,pending
-Gomel Airport,戈梅利机场,transport,欧洲机场,pending
-Vitebsk Airport,维捷布斯克机场,transport,欧洲机场,pending
-Tbilisi International Airport,第比利斯国际机场,transport,欧洲机场,pending
-Batumi International Airport,巴统国际机场,transport,欧洲机场,pending
-Kutaisi David the Builder International Airport,库塔伊西国际机场,transport,欧洲机场,pending
-Yerevan Zvartnots International Airport,埃里温兹瓦尔特诺茨国际机场,transport,欧洲机场,pending
-Gyumri Shirak Airport,久姆里希拉克机场,transport,欧洲机场,pending
-Heydar Aliyev International Airport,巴库盖达尔·阿利耶夫国际机场,transport,欧洲机场,pending
-Nakhchivan Airport,纳希切万机场,transport,欧洲机场,pending
-Demise Charter,过户式光租,trade-terms,租船与租箱,pending
-Trip Charter,单航次租船,trade-terms,租船与租箱,pending
-Time Charter Trip (TCT),单航次期租,trade-terms,租船与租箱,pending
-Period Charter,期租合同,trade-terms,租船与租箱,pending
-Long-term Charter,长期租船,trade-terms,租船与租箱,pending
-Relet,再出租,trade-terms,租船与租箱,pending
-Relet Clause,转租条款,trade-terms,租船与租箱,pending
-Space Charter,舱位租用,trade-terms,租船与租箱,pending
-NYPE 93 Form,1993年纽约土产格式,trade-terms,租船与租箱,pending
-Baltime Form,波尔的姆期租格式,trade-terms,租船与租箱,pending
-GENCON Form,金康航次租船格式,trade-terms,租船与租箱,pending
-BIMCO Standard Charter Party,BIMCO标准租船合同,trade-terms,租船与租箱,pending
-ASBATANKVOY Form,油轮航次租船格式,trade-terms,租船与租箱,pending
-Charter Party Terms,租约条款,trade-terms,租船与租箱,pending
-Recap,成交摘要,trade-terms,租船与租箱,pending
-Rider Clauses,附加条款,trade-terms,租船与租箱,pending
-Side Letter,附加函,trade-terms,租船与租箱,pending
-Laytime Allowance,允许装卸时间,trade-terms,租船与租箱,pending
-Laytime Calculation,装卸时间计算,trade-terms,租船与租箱,pending
-Statement of Facts (SOF),事实记录,trade-terms,租船与租箱,pending
-Demurrage Rate,滞期费率,trade-terms,租船与租箱,pending
-Demurrage on Loading,装货滞期费,trade-terms,租船与租箱,pending
-Demurrage on Discharging,卸货滞期费,trade-terms,租船与租箱,pending
-All Time Saved (ATS),节省全部时间,trade-terms,租船与租箱,pending
-Working Time Saved (WTS),节省工作时间,trade-terms,租船与租箱,pending
-Working Day,工作日,trade-terms,租船与租箱,pending
-Running Days,连续日,trade-terms,租船与租箱,pending
-Sundays and Holidays Excepted (SHEX),星期日节假日除外,trade-terms,租船与租箱,pending
-Sundays and Holidays Included (SHINC),星期日节假日包括,trade-terms,租船与租箱,pending
-WIBON (Whether in Berth or Not),不论是否靠泊,trade-terms,租船与租箱,pending
-WIPON (Whether in Port or Not),不论是否在港,trade-terms,租船与租箱,pending
-WCCON (Whether Customs Cleared or Not),不论是否结关,trade-terms,租船与租箱,pending
-WIFPON (Whether in Free Pratique or Not),不论是否检疫通过,trade-terms,租船与租箱,pending
-Customary Quick Despatch (CQD),惯常快速装卸,trade-terms,租船与租箱,pending
-Always Afloat,始终浮泊,trade-terms,租船与租箱,pending
-Always Accessible,泊位始终可用,trade-terms,租船与租箱,pending
-Cesser and Lien Clause,责任终止与留置权条款,trade-terms,租船与租箱,pending
-On-hire,起租,trade-terms,租船与租箱,pending
-On-hire Date,起租日期,trade-terms,租船与租箱,pending
-Hire Rate,租金率,trade-terms,租船与租箱,pending
-Delivery Port,交船港,trade-terms,租船与租箱,pending
-Delivery Area,交船区域,trade-terms,租船与租箱,pending
-Redelivery Port,还船港,trade-terms,租船与租箱,pending
-Redelivery Area,还船区域,trade-terms,租船与租箱,pending
-Redelivery Condition,还船船况,trade-terms,租船与租箱,pending
-Speed Warranty,航速保证,trade-terms,租船与租箱,pending
-Speed Claim,航速索赔,trade-terms,租船与租箱,pending
-Performance Claim,性能索赔,trade-terms,租船与租箱,pending
-Good Weather Condition,良好天气条件,trade-terms,租船与租箱,pending
-Cargo Handling Rate,货物装卸效率,trade-terms,租船与租箱,pending
-Bunkers on Redelivery,还船燃油,trade-terms,租船与租箱,pending
-High Sulphur Fuel Oil (HSFO),高硫燃料油,trade-terms,租船与租箱,pending
-Remain on Board (ROB),船上剩余油量,trade-terms,租船与租箱,pending
-Agency Clause,代理条款,trade-terms,租船与租箱,pending
-Charterers Agent,租家代理,trade-terms,租船与租箱,pending
-Freight Clause,运费条款,trade-terms,租船与租箱,pending
-Lumpsum Freight,包干运费,trade-terms,租船与租箱,pending
-Dispatch Commission,速遣佣金,trade-terms,租船与租箱,pending
-Trading Restrictions,航行限制,trade-terms,租船与租箱,pending
+Saratov Gagarin Airport,萨拉托夫加加林机场,transport,欧洲机场,published
+Volgograd Gumrak Airport,伏尔加格勒机场,transport,欧洲机场,published
+Astrakhan Airport,阿斯特拉罕机场,transport,欧洲机场,published
+Rostov-on-Don Platov International Airport,顿河畔罗斯托夫普拉托夫国际机场,transport,欧洲机场,published
+Krasnodar Pashkovsky Airport,克拉斯诺达尔机场,transport,欧洲机场,published
+Sochi Adler Airport,索契机场,transport,欧洲机场,published
+Anapa Vityazevo Airport,阿纳帕机场,transport,欧洲机场,published
+Mineralnye Vody Airport,矿水城机场,transport,欧洲机场,published
+Makhachkala Uytash Airport,马哈奇卡拉机场,transport,欧洲机场,published
+Grozny Airport,格罗兹尼机场,transport,欧洲机场,published
+Vladikavkaz Beslan Airport,弗拉季高加索机场,transport,欧洲机场,published
+Nalchik Airport,纳尔奇克机场,transport,欧洲机场,published
+Voronezh Chertovitskoye Airport,沃罗涅日机场,transport,欧洲机场,published
+Belgorod Airport,别尔哥罗德机场,transport,欧洲机场,published
+Kursk Airport,库尔斯克机场,transport,欧洲机场,published
+Lipetsk Airport,利佩茨克机场,transport,欧洲机场,published
+Penza Airport,奔萨机场,transport,欧洲机场,published
+Ulyanovsk Baratayevka Airport,乌里扬诺夫斯克巴拉塔耶夫卡机场,transport,欧洲机场,published
+Ulyanovsk Vostochny Airport,乌里扬诺夫斯克东方机场,transport,欧洲机场,published
+Kirov Pobedilovo Airport,基洛夫机场,transport,欧洲机场,published
+Izhevsk Airport,伊热夫斯克机场,transport,欧洲机场,published
+Orenburg Airport,奥伦堡机场,transport,欧洲机场,published
+Perm Bolshoye Savino Airport,彼尔姆机场,transport,欧洲机场,published
+Ufa International Airport,乌法国际机场,transport,欧洲机场,published
+Chelyabinsk Balandino Airport,车里雅宾斯克机场,transport,欧洲机场,published
+Yekaterinburg Koltsovo Airport,叶卡捷琳堡科利佐沃机场,transport,欧洲机场,published
+Minsk National Airport,明斯克国家机场,transport,欧洲机场,published
+Brest Airport,布列斯特机场,transport,欧洲机场,published
+Grodno Airport,格罗德诺机场,transport,欧洲机场,published
+Gomel Airport,戈梅利机场,transport,欧洲机场,published
+Vitebsk Airport,维捷布斯克机场,transport,欧洲机场,published
+Tbilisi International Airport,第比利斯国际机场,transport,欧洲机场,published
+Batumi International Airport,巴统国际机场,transport,欧洲机场,published
+Kutaisi David the Builder International Airport,库塔伊西国际机场,transport,欧洲机场,published
+Yerevan Zvartnots International Airport,埃里温兹瓦尔特诺茨国际机场,transport,欧洲机场,published
+Gyumri Shirak Airport,久姆里希拉克机场,transport,欧洲机场,published
+Heydar Aliyev International Airport,巴库盖达尔·阿利耶夫国际机场,transport,欧洲机场,published
+Nakhchivan Airport,纳希切万机场,transport,欧洲机场,published
+Demise Charter,过户式光租,trade-terms,租船与租箱,published
+Trip Charter,单航次租船,trade-terms,租船与租箱,published
+Time Charter Trip (TCT),单航次期租,trade-terms,租船与租箱,published
+Period Charter,期租合同,trade-terms,租船与租箱,published
+Long-term Charter,长期租船,trade-terms,租船与租箱,published
+Relet,再出租,trade-terms,租船与租箱,published
+Relet Clause,转租条款,trade-terms,租船与租箱,published
+Space Charter,舱位租用,trade-terms,租船与租箱,published
+NYPE 93 Form,1993年纽约土产格式,trade-terms,租船与租箱,published
+Baltime Form,波尔的姆期租格式,trade-terms,租船与租箱,published
+GENCON Form,金康航次租船格式,trade-terms,租船与租箱,published
+BIMCO Standard Charter Party,BIMCO标准租船合同,trade-terms,租船与租箱,published
+ASBATANKVOY Form,油轮航次租船格式,trade-terms,租船与租箱,published
+Charter Party Terms,租约条款,trade-terms,租船与租箱,published
+Recap,成交摘要,trade-terms,租船与租箱,published
+Rider Clauses,附加条款,trade-terms,租船与租箱,published
+Side Letter,附加函,trade-terms,租船与租箱,published
+Laytime Allowance,允许装卸时间,trade-terms,租船与租箱,published
+Laytime Calculation,装卸时间计算,trade-terms,租船与租箱,published
+Statement of Facts (SOF),事实记录,trade-terms,租船与租箱,published
+Demurrage Rate,滞期费率,trade-terms,租船与租箱,published
+Demurrage on Loading,装货滞期费,trade-terms,租船与租箱,published
+Demurrage on Discharging,卸货滞期费,trade-terms,租船与租箱,published
+All Time Saved (ATS),节省全部时间,trade-terms,租船与租箱,published
+Working Time Saved (WTS),节省工作时间,trade-terms,租船与租箱,published
+Working Day,工作日,trade-terms,租船与租箱,published
+Running Days,连续日,trade-terms,租船与租箱,published
+Sundays and Holidays Excepted (SHEX),星期日节假日除外,trade-terms,租船与租箱,published
+Sundays and Holidays Included (SHINC),星期日节假日包括,trade-terms,租船与租箱,published
+WIBON (Whether in Berth or Not),不论是否靠泊,trade-terms,租船与租箱,published
+WIPON (Whether in Port or Not),不论是否在港,trade-terms,租船与租箱,published
+WCCON (Whether Customs Cleared or Not),不论是否结关,trade-terms,租船与租箱,published
+WIFPON (Whether in Free Pratique or Not),不论是否检疫通过,trade-terms,租船与租箱,published
+Customary Quick Despatch (CQD),惯常快速装卸,trade-terms,租船与租箱,published
+Always Afloat,始终浮泊,trade-terms,租船与租箱,published
+Always Accessible,泊位始终可用,trade-terms,租船与租箱,published
+Cesser and Lien Clause,责任终止与留置权条款,trade-terms,租船与租箱,published
+On-hire,起租,trade-terms,租船与租箱,published
+On-hire Date,起租日期,trade-terms,租船与租箱,published
+Hire Rate,租金率,trade-terms,租船与租箱,published
+Delivery Port,交船港,trade-terms,租船与租箱,published
+Delivery Area,交船区域,trade-terms,租船与租箱,published
+Redelivery Port,还船港,trade-terms,租船与租箱,published
+Redelivery Area,还船区域,trade-terms,租船与租箱,published
+Redelivery Condition,还船船况,trade-terms,租船与租箱,published
+Speed Warranty,航速保证,trade-terms,租船与租箱,published
+Speed Claim,航速索赔,trade-terms,租船与租箱,published
+Performance Claim,性能索赔,trade-terms,租船与租箱,published
+Good Weather Condition,良好天气条件,trade-terms,租船与租箱,published
+Cargo Handling Rate,货物装卸效率,trade-terms,租船与租箱,published
+Bunkers on Redelivery,还船燃油,trade-terms,租船与租箱,published
+High Sulphur Fuel Oil (HSFO),高硫燃料油,trade-terms,租船与租箱,published
+Remain on Board (ROB),船上剩余油量,trade-terms,租船与租箱,published
+Agency Clause,代理条款,trade-terms,租船与租箱,published
+Charterers Agent,租家代理,trade-terms,租船与租箱,published
+Freight Clause,运费条款,trade-terms,租船与租箱,published
+Lumpsum Freight,包干运费,trade-terms,租船与租箱,published
+Dispatch Commission,速遣佣金,trade-terms,租船与租箱,published
+Trading Restrictions,航行限制,trade-terms,租船与租箱,published
 Hull and Machinery Insurance,船舶保险,trade-terms,租船与租箱,pending
 Laid-up Vessel,封存船舶,trade-terms,租船与租箱,pending
 Lay-up Clause,封船条款,trade-terms,租船与租箱,pending
