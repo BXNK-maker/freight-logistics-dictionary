@@ -12175,8 +12175,8 @@ sanitary transportation rule,卫生运输规则,special-cargo,冷链物流,publi
 IATA Temperature Control Regulations,IATA温控运输规则,special-cargo,冷链物流,published
 IATA CEIV Pharma,IATA药品冷链认证,special-cargo,冷链物流,published
 IATA CEIV Fresh,IATA鲜活产品认证,special-cargo,冷链物流,published
-data logger,数据记录仪,special-cargo,冷链物流,pending
-humidity data logger,湿度数据记录仪,special-cargo,冷链物流,pending
+data logger,数据记录仪,special-cargo,冷链物流,published
+humidity data logger,湿度数据记录仪,special-cargo,冷链物流,published
 USB data logger,USB数据记录仪,special-cargo,冷链物流,published
 PDF data logger,PDF数据记录仪,special-cargo,冷链物流,published
 real-time data logger,实时数据记录仪,special-cargo,冷链物流,published
@@ -12273,104 +12273,104 @@ ampoule,安瓿瓶,special-cargo,冷链物流,published
 pre-filled syringe,预充式注射器,special-cargo,冷链物流,published
 autoinjector,自动注射笔,special-cargo,冷链物流,published
 qualified container,合格运输容器,special-cargo,冷链物流,published
-hold time,运输箱持温时长,special-cargo,冷链物流,pending
-runtime validation,持效时间验证,special-cargo,冷链物流,pending
-product stability,产品稳定性,special-cargo,冷链物流,pending
-expiry date,有效期,special-cargo,冷链物流,pending
-NMPA,国家药品监督管理局,special-cargo,冷链物流,pending
-FDA,美国食品药品监督管理局,special-cargo,冷链物流,pending
-EMA,欧洲药品管理局,special-cargo,冷链物流,pending
-PMDA,日本药品医疗器械综合机构,special-cargo,冷链物流,pending
-hospital pharmacy,医院药房,special-cargo,冷链物流,pending
-specialty pharmacy distribution,专科药房配送,special-cargo,冷链物流,pending
-home infusion delivery,居家输液配送,special-cargo,冷链物流,pending
-medication delivery,药品配送,special-cargo,冷链物流,pending
-direct to pharmacy distribution,直接配送至药房,special-cargo,冷链物流,pending
-3PL cold chain provider,冷链第三方物流服务商,special-cargo,冷链物流,pending
-GDP compliant warehouse,GDP合规仓库,special-cargo,冷链物流,pending
-qualified cold room,合格冷间,special-cargo,冷链物流,pending
-walk-in cold room,步入式冷间,special-cargo,冷链物流,pending
-quarantine storage,隔离储存,special-cargo,冷链物流,pending
-product release,产品放行,special-cargo,冷链物流,pending
-batch release,批放行,special-cargo,冷链物流,pending
-quality agreement,质量协议,special-cargo,冷链物流,pending
-standard operating procedure,标准操作规程,special-cargo,冷链物流,pending
-risk-based approach,基于风险的管理方法,special-cargo,冷链物流,pending
-change control,变更控制,special-cargo,冷链物流,pending
-mock recall,模拟召回,special-cargo,冷链物流,pending
-product recall,产品召回,special-cargo,冷链物流,pending
-excursion disposition,温度偏移处置,special-cargo,冷链物流,pending
-stability budget,稳定性预算,special-cargo,冷链物流,pending
-time out of refrigeration,脱冷时间,special-cargo,冷链物流,pending
-blood derivative,血液制品,special-cargo,冷链物流,pending
-immunoglobulin,免疫球蛋白,special-cargo,冷链物流,pending
-antiserum,抗血清,special-cargo,冷链物流,pending
-culture medium,培养基,special-cargo,冷链物流,pending
-reagent logistics,试剂物流,special-cargo,冷链物流,pending
-diagnostic reagent,诊断试剂,special-cargo,冷链物流,pending
-specimen transport,样本运输,special-cargo,冷链物流,pending
-dry shipper,干式液氮运输罐,special-cargo,冷链物流,pending
-vapor phase liquid nitrogen,气相液氮,special-cargo,冷链物流,pending
-cell therapy courier,细胞治疗专人专递,special-cargo,冷链物流,pending
-dedicated courier service,专人专递服务,special-cargo,冷链物流,pending
-temperature controlled packaging,温控包装,special-cargo,冷链物流,pending
-validated packaging system,验证包装系统,special-cargo,冷链物流,pending
-payload configuration,载荷配置方案,special-cargo,冷链物流,pending
-food cold chain,食品冷链,special-cargo,冷链物流,pending
-fruit and vegetable logistics,果蔬物流,special-cargo,冷链物流,pending
-dairy cold chain,乳制品冷链,special-cargo,冷链物流,pending
-milk collection route,牛奶收集线路,special-cargo,冷链物流,pending
-chilled meat,冷却肉,special-cargo,冷链物流,pending
-frozen meat,冷冻肉,special-cargo,冷链物流,pending
-poultry,禽肉,special-cargo,冷链物流,pending
-seafood,海鲜,special-cargo,冷链物流,pending
-fresh fish logistics,鲜鱼物流,special-cargo,冷链物流,pending
-live seafood transport,活海鲜运输,special-cargo,冷链物流,pending
-live fish tank,活鱼水舱,special-cargo,冷链物流,pending
-oxygenation system,增氧系统,special-cargo,冷链物流,pending
-aquaculture cold chain,水产养殖冷链,special-cargo,冷链物流,pending
-sashimi tuna transport,金枪鱼刺身级运输,special-cargo,冷链物流,pending
-super freezer,超低温金枪鱼冷冻柜,special-cargo,冷链物流,pending
-ice glazing,镀冰衣,special-cargo,冷链物流,pending
-IQF,个体速冻,special-cargo,冷链物流,pending
-quick freezing,快速冻结,special-cargo,冷链物流,pending
-freezer burn,冻藏灼伤,special-cargo,冷链物流,pending
-thawing,解冻,special-cargo,冷链物流,pending
-chocolate bloom,巧克力起霜,special-cargo,冷链物流,pending
-ice cream distribution,冰淇淋配送,special-cargo,冷链物流,pending
-floriculture cold chain,花卉冷链,special-cargo,冷链物流,pending
-cut flower logistics,切花物流,special-cargo,冷链物流,pending
-ethylene sensitivity,乙烯敏感性,special-cargo,冷链物流,pending
-ethylene scrubbing,乙烯脱除,special-cargo,冷链物流,pending
-ripening,催熟,special-cargo,冷链物流,pending
-banana ripening,香蕉催熟,special-cargo,冷链物流,pending
-degreening,脱绿处理,special-cargo,冷链物流,pending
-top icing,碎冰覆盖保鲜,special-cargo,冷链物流,pending
-flake ice,片冰,special-cargo,冷链物流,pending
-ice slurry,冰浆,special-cargo,冷链物流,pending
-egg transport,鸡蛋冷链运输,special-cargo,冷链物流,pending
-frozen egg product,冷冻蛋制品,special-cargo,冷链物流,pending
-potato storage,马铃薯储藏,special-cargo,冷链物流,pending
-onion storage,洋葱储藏,special-cargo,冷链物流,pending
-juice cold chain,果汁冷链,special-cargo,冷链物流,pending
-beer cold chain,啤酒冷链,special-cargo,冷链物流,pending
-wine temperature control,葡萄酒温控运输,special-cargo,冷链物流,pending
-wine shipping container,葡萄酒恒温运输箱,special-cargo,冷链物流,pending
-grocery distribution,生鲜配送,special-cargo,冷链物流,pending
-online grocery cold chain,生鲜电商冷链,special-cargo,冷链物流,pending
-community group buying cold chain,社区团购冷链,special-cargo,冷链物流,pending
-food service cold chain,餐饮供应链冷链,special-cargo,冷链物流,pending
-central kitchen,中央厨房,special-cargo,冷链物流,pending
-cold chain retail display,冷链零售陈列柜,special-cargo,冷链物流,pending
-frozen food retail,冷冻食品零售,special-cargo,冷链物流,pending
-refrigerated locker,冷藏自提柜,special-cargo,冷链物流,pending
-food loss reduction,食物损耗控制,special-cargo,冷链物流,pending
-hot food delivery,热链配送,special-cargo,冷链物流,pending
-frozen dessert transport,冷冻甜品运输,special-cargo,冷链物流,pending
-cold storage warehouse,冷藏仓库,special-cargo,冷链物流,pending
-frozen warehouse,冷冻仓库,special-cargo,冷链物流,pending
-cold chain distribution center,冷链分拨中心,special-cargo,冷链物流,pending
-cold cross docking,冷链越库作业,special-cargo,冷链物流,pending
+hold time,运输箱持温时长,special-cargo,冷链物流,published
+runtime validation,持效时间验证,special-cargo,冷链物流,published
+product stability,产品稳定性,special-cargo,冷链物流,published
+expiry date,有效期,special-cargo,冷链物流,published
+NMPA,国家药品监督管理局,special-cargo,冷链物流,published
+FDA,美国食品药品监督管理局,special-cargo,冷链物流,published
+EMA,欧洲药品管理局,special-cargo,冷链物流,published
+PMDA,日本药品医疗器械综合机构,special-cargo,冷链物流,published
+hospital pharmacy,医院药房,special-cargo,冷链物流,published
+specialty pharmacy distribution,专科药房配送,special-cargo,冷链物流,published
+home infusion delivery,居家输液配送,special-cargo,冷链物流,published
+medication delivery,药品配送,special-cargo,冷链物流,published
+direct to pharmacy distribution,直接配送至药房,special-cargo,冷链物流,published
+3PL cold chain provider,冷链第三方物流服务商,special-cargo,冷链物流,published
+GDP compliant warehouse,GDP合规仓库,special-cargo,冷链物流,published
+qualified cold room,合格冷间,special-cargo,冷链物流,published
+walk-in cold room,步入式冷间,special-cargo,冷链物流,published
+quarantine storage,隔离储存,special-cargo,冷链物流,published
+product release,产品放行,special-cargo,冷链物流,published
+batch release,批放行,special-cargo,冷链物流,published
+quality agreement,质量协议,special-cargo,冷链物流,published
+standard operating procedure,标准操作规程,special-cargo,冷链物流,published
+risk-based approach,基于风险的管理方法,special-cargo,冷链物流,published
+change control,变更控制,special-cargo,冷链物流,published
+mock recall,模拟召回,special-cargo,冷链物流,published
+product recall,产品召回,special-cargo,冷链物流,published
+excursion disposition,温度偏移处置,special-cargo,冷链物流,published
+stability budget,稳定性预算,special-cargo,冷链物流,published
+time out of refrigeration,脱冷时间,special-cargo,冷链物流,published
+blood derivative,血液制品,special-cargo,冷链物流,published
+immunoglobulin,免疫球蛋白,special-cargo,冷链物流,published
+antiserum,抗血清,special-cargo,冷链物流,published
+culture medium,培养基,special-cargo,冷链物流,published
+reagent logistics,试剂物流,special-cargo,冷链物流,published
+diagnostic reagent,诊断试剂,special-cargo,冷链物流,published
+specimen transport,样本运输,special-cargo,冷链物流,published
+dry shipper,干式液氮运输罐,special-cargo,冷链物流,published
+vapor phase liquid nitrogen,气相液氮,special-cargo,冷链物流,published
+cell therapy courier,细胞治疗专人专递,special-cargo,冷链物流,published
+dedicated courier service,专人专递服务,special-cargo,冷链物流,published
+temperature controlled packaging,温控包装,special-cargo,冷链物流,published
+validated packaging system,验证包装系统,special-cargo,冷链物流,published
+payload configuration,载荷配置方案,special-cargo,冷链物流,published
+food cold chain,食品冷链,special-cargo,冷链物流,published
+fruit and vegetable logistics,果蔬物流,special-cargo,冷链物流,published
+dairy cold chain,乳制品冷链,special-cargo,冷链物流,published
+milk collection route,牛奶收集线路,special-cargo,冷链物流,published
+chilled meat,冷却肉,special-cargo,冷链物流,published
+frozen meat,冷冻肉,special-cargo,冷链物流,published
+poultry,禽肉,special-cargo,冷链物流,published
+seafood,海鲜,special-cargo,冷链物流,published
+fresh fish logistics,鲜鱼物流,special-cargo,冷链物流,published
+live seafood transport,活海鲜运输,special-cargo,冷链物流,published
+live fish tank,活鱼水舱,special-cargo,冷链物流,published
+oxygenation system,增氧系统,special-cargo,冷链物流,published
+aquaculture cold chain,水产养殖冷链,special-cargo,冷链物流,published
+sashimi tuna transport,金枪鱼刺身级运输,special-cargo,冷链物流,published
+super freezer,超低温金枪鱼冷冻柜,special-cargo,冷链物流,published
+ice glazing,镀冰衣,special-cargo,冷链物流,published
+IQF,个体速冻,special-cargo,冷链物流,published
+quick freezing,快速冻结,special-cargo,冷链物流,published
+freezer burn,冻藏灼伤,special-cargo,冷链物流,published
+thawing,解冻,special-cargo,冷链物流,published
+chocolate bloom,巧克力起霜,special-cargo,冷链物流,published
+ice cream distribution,冰淇淋配送,special-cargo,冷链物流,published
+floriculture cold chain,花卉冷链,special-cargo,冷链物流,published
+cut flower logistics,切花物流,special-cargo,冷链物流,published
+ethylene sensitivity,乙烯敏感性,special-cargo,冷链物流,published
+ethylene scrubbing,乙烯脱除,special-cargo,冷链物流,published
+ripening,催熟,special-cargo,冷链物流,published
+banana ripening,香蕉催熟,special-cargo,冷链物流,published
+degreening,脱绿处理,special-cargo,冷链物流,published
+top icing,碎冰覆盖保鲜,special-cargo,冷链物流,published
+flake ice,片冰,special-cargo,冷链物流,published
+ice slurry,冰浆,special-cargo,冷链物流,published
+egg transport,鸡蛋冷链运输,special-cargo,冷链物流,published
+frozen egg product,冷冻蛋制品,special-cargo,冷链物流,published
+potato storage,马铃薯储藏,special-cargo,冷链物流,published
+onion storage,洋葱储藏,special-cargo,冷链物流,published
+juice cold chain,果汁冷链,special-cargo,冷链物流,published
+beer cold chain,啤酒冷链,special-cargo,冷链物流,published
+wine temperature control,葡萄酒温控运输,special-cargo,冷链物流,published
+wine shipping container,葡萄酒恒温运输箱,special-cargo,冷链物流,published
+grocery distribution,生鲜配送,special-cargo,冷链物流,published
+online grocery cold chain,生鲜电商冷链,special-cargo,冷链物流,published
+community group buying cold chain,社区团购冷链,special-cargo,冷链物流,published
+food service cold chain,餐饮供应链冷链,special-cargo,冷链物流,published
+central kitchen,中央厨房,special-cargo,冷链物流,published
+cold chain retail display,冷链零售陈列柜,special-cargo,冷链物流,published
+frozen food retail,冷冻食品零售,special-cargo,冷链物流,published
+refrigerated locker,冷藏自提柜,special-cargo,冷链物流,published
+food loss reduction,食物损耗控制,special-cargo,冷链物流,published
+hot food delivery,热链配送,special-cargo,冷链物流,published
+frozen dessert transport,冷冻甜品运输,special-cargo,冷链物流,published
+cold storage warehouse,冷藏仓库,special-cargo,冷链物流,published
+frozen warehouse,冷冻仓库,special-cargo,冷链物流,published
+cold chain distribution center,冷链分拨中心,special-cargo,冷链物流,published
+cold cross docking,冷链越库作业,special-cargo,冷链物流,published
 receiving dock,收货月台,special-cargo,冷链物流,pending
 multi-temperature warehouse,多温区仓库,special-cargo,冷链物流,pending
 deep freeze chamber,深冷库房,special-cargo,冷链物流,pending
