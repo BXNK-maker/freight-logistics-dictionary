@@ -12471,106 +12471,106 @@ relabeling service,换标服务,digital-logistics,跨境电商物流,published
 repackaging service,重新包装服务,digital-logistics,跨境电商物流,published
 refurbishment service,翻新服务,digital-logistics,跨境电商物流,published
 Amazon Renewed,亚马逊官方翻新计划(Renewed),digital-logistics,跨境电商物流,published
-quality inspection,质检,digital-logistics,跨境电商物流,pending
-FBA inventory,FBA库存,digital-logistics,跨境电商物流,pending
-IPI (Inventory Performance Index),库存绩效指标(IPI),digital-logistics,跨境电商物流,pending
-restock limit,补货限制,digital-logistics,跨境电商物流,pending
-excess inventory,冗余库存,digital-logistics,跨境电商物流,pending
-long-term storage fee,长期仓储费,digital-logistics,跨境电商物流,pending
-monthly storage fee,月度仓储费,digital-logistics,跨境电商物流,pending
-fulfillment fee,履约费,digital-logistics,跨境电商物流,pending
-removal fee,移除费,digital-logistics,跨境电商物流,pending
-disposal fee,弃置费,digital-logistics,跨境电商物流,pending
-FBA inbound fee,FBA入库费,digital-logistics,跨境电商物流,pending
-prep center,预处理中心,digital-logistics,跨境电商物流,pending
-prep service,预处理服务,digital-logistics,跨境电商物流,pending
-poly-bagging,塑封包装,digital-logistics,跨境电商物流,pending
-labeling requirement,贴标要求,digital-logistics,跨境电商物流,pending
-FNSKU,亚马逊商品标签码(FNSKU),digital-logistics,跨境电商物流,pending
-ASIN,亚马逊标准识别码(ASIN),digital-logistics,跨境电商物流,pending
-UPC,通用产品代码(UPC),digital-logistics,跨境电商物流,pending
-EAN,欧洲商品码(EAN),digital-logistics,跨境电商物流,pending
-bundling,捆绑销售套装,digital-logistics,跨境电商物流,pending
-first in first out,先进先出(FIFO),digital-logistics,跨境电商物流,pending
-picking,拣货,digital-logistics,跨境电商物流,pending
-packing,打包,digital-logistics,跨境电商物流,pending
-inbound receiving,入库收货,digital-logistics,跨境电商物流,pending
-WMS (warehouse management system),仓库管理系统(WMS),digital-logistics,跨境电商物流,pending
-ERP system,企业资源计划系统(ERP),digital-logistics,跨境电商物流,pending
-dedicated line logistics,专线物流,digital-logistics,跨境电商物流,pending
-US dedicated line,美国专线,digital-logistics,跨境电商物流,pending
-Europe dedicated line,欧洲专线,digital-logistics,跨境电商物流,pending
-UK dedicated line,英国专线,digital-logistics,跨境电商物流,pending
-Germany dedicated line,德国专线,digital-logistics,跨境电商物流,pending
-Middle East dedicated line,中东专线,digital-logistics,跨境电商物流,pending
-UAE dedicated line,阿联酋专线,digital-logistics,跨境电商物流,pending
-Saudi Arabia dedicated line,沙特专线,digital-logistics,跨境电商物流,pending
-Japan dedicated line,日本专线,digital-logistics,跨境电商物流,pending
-Korea dedicated line,韩国专线,digital-logistics,跨境电商物流,pending
-Australia dedicated line,澳洲专线,digital-logistics,跨境电商物流,pending
-New Zealand dedicated line,新西兰专线,digital-logistics,跨境电商物流,pending
-Southeast Asia dedicated line,东南亚专线,digital-logistics,跨境电商物流,pending
-Thailand dedicated line,泰国专线,digital-logistics,跨境电商物流,pending
-Vietnam dedicated line,越南专线,digital-logistics,跨境电商物流,pending
-Malaysia dedicated line,马来西亚专线,digital-logistics,跨境电商物流,pending
-Singapore dedicated line,新加坡专线,digital-logistics,跨境电商物流,pending
-Philippines dedicated line,菲律宾专线,digital-logistics,跨境电商物流,pending
-Indonesia dedicated line,印尼专线,digital-logistics,跨境电商物流,pending
-Mexico dedicated line,墨西哥专线,digital-logistics,跨境电商物流,pending
-Brazil dedicated line,巴西专线,digital-logistics,跨境电商物流,pending
-Chile dedicated line,智利专线,digital-logistics,跨境电商物流,pending
-Canada dedicated line,加拿大专线,digital-logistics,跨境电商物流,pending
-Russia dedicated line,俄罗斯专线,digital-logistics,跨境电商物流,pending
-China-Europe railway dedicated line,中欧铁路专线,digital-logistics,跨境电商物流,pending
-double clearance with tax included,双清包税,digital-logistics,跨境电商物流,pending
-double clearance,双清,digital-logistics,跨境电商物流,pending
-sensitive goods dedicated line,敏感货专线,digital-logistics,跨境电商物流,pending
-battery-goods dedicated line,带电专线,digital-logistics,跨境电商物流,pending
-pure battery dedicated line,纯电池专线,digital-logistics,跨境电商物流,pending
-cosmetics dedicated line,化妆品专线,digital-logistics,跨境电商物流,pending
-food dedicated line,食品专线,digital-logistics,跨境电商物流,pending
-sensitive goods,敏感货,digital-logistics,跨境电商物流,pending
-general goods,普货,digital-logistics,跨境电商物流,pending
-magnetic inspection,磁检,digital-logistics,跨境电商物流,pending
-international small packet,国际小包,digital-logistics,跨境电商物流,pending
-registered small packet,挂号小包,digital-logistics,跨境电商物流,pending
-unregistered small packet,平邮小包,digital-logistics,跨境电商物流,pending
-ordinary mail,平邮,digital-logistics,跨境电商物流,pending
-surface mail,水陆路邮件,digital-logistics,跨境电商物流,pending
-SAL,空运水陆路(SAL),digital-logistics,跨境电商物流,pending
-eEMS,e邮宝,digital-logistics,跨境电商物流,pending
-EMS,国际特快专递(EMS),digital-logistics,跨境电商物流,pending
-designated operator,邮政指定经营者,digital-logistics,跨境电商物流,pending
-EMS Cooperative,EMS合作计划,digital-logistics,跨境电商物流,pending
-IPC (International Post Corporation),国际邮政公司,digital-logistics,跨境电商物流,pending
-S10 standard,S10追踪号标准,digital-logistics,跨境电商物流,pending
-CN22 form,CN22报关签条,digital-logistics,跨境电商物流,pending
-CN23 form,CN23报关单,digital-logistics,跨境电商物流,pending
-postal EDI,邮政电子数据交换,digital-logistics,跨境电商物流,pending
-China Post,中国邮政,digital-logistics,跨境电商物流,pending
-Hongkong Post,香港邮政,digital-logistics,跨境电商物流,pending
-commercial express channel,商业快递渠道,digital-logistics,跨境电商物流,pending
-Big Four international express,四大国际快递,digital-logistics,跨境电商物流,pending
-TNT,天地快运(TNT),digital-logistics,跨境电商物流,pending
-SF International,顺丰国际,digital-logistics,跨境电商物流,pending
-Yanwen,燕文物流,digital-logistics,跨境电商物流,pending
-4PX,递四方,digital-logistics,跨境电商物流,pending
-YunExpress,云途物流,digital-logistics,跨境电商物流,pending
-UBI,联宇物流(UBI),digital-logistics,跨境电商物流,pending
-Joom Logistics,Joom物流,digital-logistics,跨境电商物流,pending
-Winit,万邑通,digital-logistics,跨境电商物流,pending
-CDEK,俄罗斯CDEK快递,digital-logistics,跨境电商物流,pending
-Boxberry,俄罗斯Boxberry快递,digital-logistics,跨境电商物流,pending
-Russian Post,俄罗斯邮政,digital-logistics,跨境电商物流,pending
-Asendia,瑞士邮政Asendia,digital-logistics,跨境电商物流,pending
-Spring GDS,荷兰Spring GDS物流,digital-logistics,跨境电商物流,pending
-Landmark Global,Landmark Global物流,digital-logistics,跨境电商物流,pending
-sea freight,海运,digital-logistics,跨境电商物流,pending
-cargo consolidation,集运,digital-logistics,跨境电商物流,pending
-pickup service,上门取件,digital-logistics,跨境电商物流,pending
-return and exchange,退换货,digital-logistics,跨境电商物流,pending
-international returns,国际退货,digital-logistics,跨境电商物流,pending
-local returns,本地退货,digital-logistics,跨境电商物流,pending
+quality inspection,质检,digital-logistics,跨境电商物流,published
+FBA inventory,FBA库存,digital-logistics,跨境电商物流,published
+IPI (Inventory Performance Index),库存绩效指标(IPI),digital-logistics,跨境电商物流,published
+restock limit,补货限制,digital-logistics,跨境电商物流,published
+excess inventory,冗余库存,digital-logistics,跨境电商物流,published
+long-term storage fee,长期仓储费,digital-logistics,跨境电商物流,published
+monthly storage fee,月度仓储费,digital-logistics,跨境电商物流,published
+fulfillment fee,履约费,digital-logistics,跨境电商物流,published
+removal fee,移除费,digital-logistics,跨境电商物流,published
+disposal fee,弃置费,digital-logistics,跨境电商物流,published
+FBA inbound fee,FBA入库费,digital-logistics,跨境电商物流,published
+prep center,预处理中心,digital-logistics,跨境电商物流,published
+prep service,预处理服务,digital-logistics,跨境电商物流,published
+poly-bagging,塑封包装,digital-logistics,跨境电商物流,published
+labeling requirement,贴标要求,digital-logistics,跨境电商物流,published
+FNSKU,亚马逊商品标签码(FNSKU),digital-logistics,跨境电商物流,published
+ASIN,亚马逊标准识别码(ASIN),digital-logistics,跨境电商物流,published
+UPC,通用产品代码(UPC),digital-logistics,跨境电商物流,published
+EAN,欧洲商品码(EAN),digital-logistics,跨境电商物流,published
+bundling,捆绑销售套装,digital-logistics,跨境电商物流,published
+first in first out,先进先出(FIFO),digital-logistics,跨境电商物流,published
+picking,拣货,digital-logistics,跨境电商物流,published
+packing,打包,digital-logistics,跨境电商物流,published
+inbound receiving,入库收货,digital-logistics,跨境电商物流,published
+WMS (warehouse management system),仓库管理系统(WMS),digital-logistics,跨境电商物流,published
+ERP system,企业资源计划系统(ERP),digital-logistics,跨境电商物流,published
+dedicated line logistics,专线物流,digital-logistics,跨境电商物流,published
+US dedicated line,美国专线,digital-logistics,跨境电商物流,published
+Europe dedicated line,欧洲专线,digital-logistics,跨境电商物流,published
+UK dedicated line,英国专线,digital-logistics,跨境电商物流,published
+Germany dedicated line,德国专线,digital-logistics,跨境电商物流,published
+Middle East dedicated line,中东专线,digital-logistics,跨境电商物流,published
+UAE dedicated line,阿联酋专线,digital-logistics,跨境电商物流,published
+Saudi Arabia dedicated line,沙特专线,digital-logistics,跨境电商物流,published
+Japan dedicated line,日本专线,digital-logistics,跨境电商物流,published
+Korea dedicated line,韩国专线,digital-logistics,跨境电商物流,published
+Australia dedicated line,澳洲专线,digital-logistics,跨境电商物流,published
+New Zealand dedicated line,新西兰专线,digital-logistics,跨境电商物流,published
+Southeast Asia dedicated line,东南亚专线,digital-logistics,跨境电商物流,published
+Thailand dedicated line,泰国专线,digital-logistics,跨境电商物流,published
+Vietnam dedicated line,越南专线,digital-logistics,跨境电商物流,published
+Malaysia dedicated line,马来西亚专线,digital-logistics,跨境电商物流,published
+Singapore dedicated line,新加坡专线,digital-logistics,跨境电商物流,published
+Philippines dedicated line,菲律宾专线,digital-logistics,跨境电商物流,published
+Indonesia dedicated line,印尼专线,digital-logistics,跨境电商物流,published
+Mexico dedicated line,墨西哥专线,digital-logistics,跨境电商物流,published
+Brazil dedicated line,巴西专线,digital-logistics,跨境电商物流,published
+Chile dedicated line,智利专线,digital-logistics,跨境电商物流,published
+Canada dedicated line,加拿大专线,digital-logistics,跨境电商物流,published
+Russia dedicated line,俄罗斯专线,digital-logistics,跨境电商物流,published
+China-Europe railway dedicated line,中欧铁路专线,digital-logistics,跨境电商物流,published
+double clearance with tax included,双清包税,digital-logistics,跨境电商物流,published
+double clearance,双清,digital-logistics,跨境电商物流,published
+sensitive goods dedicated line,敏感货专线,digital-logistics,跨境电商物流,published
+battery-goods dedicated line,带电专线,digital-logistics,跨境电商物流,published
+pure battery dedicated line,纯电池专线,digital-logistics,跨境电商物流,published
+cosmetics dedicated line,化妆品专线,digital-logistics,跨境电商物流,published
+food dedicated line,食品专线,digital-logistics,跨境电商物流,published
+sensitive goods,敏感货,digital-logistics,跨境电商物流,published
+general goods,普货,digital-logistics,跨境电商物流,published
+magnetic inspection,磁检,digital-logistics,跨境电商物流,published
+international small packet,国际小包,digital-logistics,跨境电商物流,published
+registered small packet,挂号小包,digital-logistics,跨境电商物流,published
+unregistered small packet,平邮小包,digital-logistics,跨境电商物流,published
+ordinary mail,平邮,digital-logistics,跨境电商物流,published
+surface mail,水陆路邮件,digital-logistics,跨境电商物流,published
+SAL,空运水陆路(SAL),digital-logistics,跨境电商物流,published
+eEMS,e邮宝,digital-logistics,跨境电商物流,published
+EMS,国际特快专递(EMS),digital-logistics,跨境电商物流,published
+designated operator,邮政指定经营者,digital-logistics,跨境电商物流,published
+EMS Cooperative,EMS合作计划,digital-logistics,跨境电商物流,published
+IPC (International Post Corporation),国际邮政公司,digital-logistics,跨境电商物流,published
+S10 standard,S10追踪号标准,digital-logistics,跨境电商物流,published
+CN22 form,CN22报关签条,digital-logistics,跨境电商物流,published
+CN23 form,CN23报关单,digital-logistics,跨境电商物流,published
+postal EDI,邮政电子数据交换,digital-logistics,跨境电商物流,published
+China Post,中国邮政,digital-logistics,跨境电商物流,published
+Hongkong Post,香港邮政,digital-logistics,跨境电商物流,published
+commercial express channel,商业快递渠道,digital-logistics,跨境电商物流,published
+Big Four international express,四大国际快递,digital-logistics,跨境电商物流,published
+TNT,天地快运(TNT),digital-logistics,跨境电商物流,published
+SF International,顺丰国际,digital-logistics,跨境电商物流,published
+Yanwen,燕文物流,digital-logistics,跨境电商物流,published
+4PX,递四方,digital-logistics,跨境电商物流,published
+YunExpress,云途物流,digital-logistics,跨境电商物流,published
+UBI,联宇物流(UBI),digital-logistics,跨境电商物流,published
+Joom Logistics,Joom物流,digital-logistics,跨境电商物流,published
+Winit,万邑通,digital-logistics,跨境电商物流,published
+CDEK,俄罗斯CDEK快递,digital-logistics,跨境电商物流,published
+Boxberry,俄罗斯Boxberry快递,digital-logistics,跨境电商物流,published
+Russian Post,俄罗斯邮政,digital-logistics,跨境电商物流,published
+Asendia,瑞士邮政Asendia,digital-logistics,跨境电商物流,published
+Spring GDS,荷兰Spring GDS物流,digital-logistics,跨境电商物流,published
+Landmark Global,Landmark Global物流,digital-logistics,跨境电商物流,published
+sea freight,海运,digital-logistics,跨境电商物流,published
+cargo consolidation,集运,digital-logistics,跨境电商物流,published
+pickup service,上门取件,digital-logistics,跨境电商物流,published
+return and exchange,退换货,digital-logistics,跨境电商物流,published
+international returns,国际退货,digital-logistics,跨境电商物流,published
+local returns,本地退货,digital-logistics,跨境电商物流,published
 overseas warehouse returns,海外仓退货,digital-logistics,跨境电商物流,pending
 return label,退货标签,digital-logistics,跨境电商物流,pending
 prepaid return label,预付退货标签,digital-logistics,跨境电商物流,pending
