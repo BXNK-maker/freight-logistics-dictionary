@@ -1,7 +1,7 @@
 ---
 title: "resistance temperature detector"
 linkTitle: "热电阻温度传感器"
-date: 2026-11-30
+date: 2026-12-02
 type: docs
 subcategory: "冷链物流"
 ---
@@ -10,36 +10,36 @@ subcategory: "冷链物流"
 
 ## 定义
 
-Resistance Temperature Detector（简称 RTD，中文通常译为热电阻温度传感器）是一种基于金属电阻值随温度变化而精确测量的电子测温元件。在国际货运与供应链管理中，RTD 广泛应用于冷链物流领域，用于对温控货物进行高精度的温度监控。
+热电阻温度传感器（Resistance Temperature Detector，简称 RTD）是一种利用导体或半导体的电阻值随温度变化而改变的原理来测量温度的精密仪器。在国际货运与物流中，它主要用于冷链物流中对温敏货物的核心温度进行高精度实时监控。
 
 ## 详细说明
 
-- 使用场景：主要用于冷藏集运箱（Reefer Container）、冷藏车、恒温仓库以及散装化学品船的货舱温度监控，确保易腐食品、药品和化工品在运输途中的品质安全。
-- 关键规则与标准：在冷链运输中，RTD 通常符合 DIN/IEC 60751 标准（如 Pt100 传感器，即 0℃时电阻为 100 欧姆），其测量精度直接关系到 GDP（药品良好供应规范）和 HACCP 体系的合规性。
-- 实务注意事项：货代和操作人员需注意设备在装箱前是否经过有效校准；在多温区或特殊货物运输中，应确保传感器探头正确放置于货物的气流回风口或核心堆叠处，以真实反映货物温度。
+- 使用场景：广泛应用于冷藏集装箱（Reefer Container）、冷库、医药冷链运输以及恒温气调运输中，特别是对疫苗、生物制剂、高端生鲜等温度敏感货物的全程温控。
+- 关键规则或数字：常见的 RTD 类型为 PT100（在0℃时电阻为100欧姆），其测量精度通常可达 ±0.1℃ 至 ±0.5℃ 之间，工作温度范围一般涵盖 -200℃ 至 +600℃，完全满足冷链极端环境需求。
+- 实务注意事项：在装载前必须对 RTD 探头进行校准和测试；放置时应将其紧贴货物或置于气流回风口关键位置，以确保读取的是货品真实温度而非空箱气温；同时要妥善固定线缆，防止在海运颠簸中脱落或断线。
 
 ## 中英对照
 
-| 英文表达 | 中文翻译 |
+| 中文表达 | 英文表达 |
 | :--- | :--- |
-| Resistance Temperature Detector (RTD) | 热电阻温度传感器 |
-| Platinum Resistance Thermometer (Pt100) | 铂电阻温度计（Pt100） |
-| Cold Chain Monitoring | 冷链监控 |
-| Temperature Calibration | 温度校准 |
-| Reefer Container Data Logger | 冷藏箱数据记录仪 |
+| 热电阻温度传感器 | Resistance Temperature Detector (RTD) |
+| 冷藏集装箱 | Reefer Container |
+| 温度数据记录仪 | Temperature Data Logger |
+| 温度校准 | Temperature Calibration |
+| 冷链物流 | Cold Chain Logistics |
 
 ## 相关术语
 
-- `Data Logger（数据记录仪）`
-- `Reefer Container（冷藏集装箱）`
-- `Thermocouple（热电偶）`
-- `Cold Chain Logistics（冷链物流）`
-- `Temperature Mapping（温度验证/测绘）`
+- PT100（铂热电阻100）
+- Temperature Data Logger（温度数据记录仪）
+- Reefer Container（冷藏集装箱）
+- Cold Chain Logistics（冷链物流）
+- Excursion Report（温度超标报告）
 
 ## 常见误区
 
-- 误区一：认为 RTD 和热电偶（Thermocouple）是同一种东西。虽然两者都用于测温，但 RTD 基于电阻变化，精度更高、稳定性更好，通常是冷链物流的首选；而热电偶测温范围更广但精度相对较低。
-- 误区二：只要装了 RTD 传感器就万事大吉。忽视了传感器的定期校准和摆放位置，导致测量数据无法真实反映货物实际温度，从而引发货损理赔纠纷。
+- 误区一：认为 RTD 只能测量空气温度。实际上，在国际货运中，RTD 探头经常被直接插入货物芯部（如肉类或药品包装内）以测量产品实际核心温度。
+- 误区二：将 RTD 与普通温湿度计混淆。RTD 专注于高精度、宽温区的温度测定，不具备直接测量空气湿度的功能。
 
 ---
 

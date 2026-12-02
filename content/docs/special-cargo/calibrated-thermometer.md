@@ -1,7 +1,7 @@
 ---
 title: "calibrated thermometer"
 linkTitle: "校准温度计"
-date: 2026-11-30
+date: 2026-12-02
 type: docs
 subcategory: "冷链物流"
 ---
@@ -9,31 +9,30 @@ subcategory: "冷链物流"
 > 📖 分类：**特殊货物** / 冷链物流　｜　calibrated thermometer = 校准温度计
 
 ## 定义
-校准温度计（Calibrated Thermometer）是指经过专业计量机构检测、证明其测量精度符合特定标准的温度测量工具。在国际货运中，它用于精准监控冷链货物在运输途中的温度环境，确保温敏货物的品质安全。
+校准温度计是一种经过标准计量机构标定、确保其测量数值准确无误的温度测量工具。在国际冷链物流中，它是验证冷藏集装箱、冷藏车或温控包装内部温度真实性的核心器具，广泛应用于生鲜食品、医药疫苗等温敏货物的运输交付。
 
 ## 详细说明
-- 使用场景：广泛应用于冷链物流（Cold Chain Logistics）、生鲜食品（Perishables）以及医药产品（Pharmaceuticals）的国际运输，特别是疫苗、血液制品和高级肉类等对温度极为敏感的货物。
-- 关键规则或数字：校准温度计通常需要附带符合 ISO/IEC 17025 标准的校准证书（Calibration Certificate）。一般情况下，校准证书的有效期通常为一年，且误差范围需控制在行业允许的阈值内（如 ±0.5℃）。
-- 实务注意事项：发货前必须核实校准证书是否在有效期内；在装箱时，温度计应放置在最能代表货物温度的关键位置，避免直接接触冷风机或箱壁而导致读数失真。
+- 使用场景：主要用于冷藏货物装箱前后的舱内温度复核、装卸货交接时的温度抽检，以及作为温湿度数据记录仪（Data Logger）准确性的校对标准。
+- 关键规则或数字：校准证书通常必须在有效期内（通常为一年），其测量误差范围需符合行业或客户特定标准（如医药冷链通常要求精度达到 ±0.5℃ 甚至更高）。
+- 实务注意事项：在向收货人或公估行出示温度证据时，必须同时提供该温度计在有效期内的有效校准证书（Calibration Certificate），否则其测量数据在贸易争议中可能不被采信。
 
 ## 中英对照
-
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文翻译 |
 | :--- | :--- |
-| 校准温度计 | Calibrated Thermometer |
-| 校准证书 | Calibration Certificate |
-| 温度数据记录仪 | Temperature Data Logger |
-| 冷链物流 | Cold Chain Logistics |
+| Calibrated Thermometer | 校准温度计 |
+| Calibration Certificate | 校准证书 |
+| Temperature Deviation | 温度偏差 |
+| Temperature Verification | 温度验证 |
 
 ## 相关术语
-- `Cold Chain (冷链)`
-- `Temperature Data Logger (温度数据记录仪)`
-- `Calibration Certificate (校准证书)`
-- `Temperature Excursion (温度偏离)`
+- Data Logger（温度记录仪）
+- Cold Chain Logistics（冷链物流）
+- Reefer Container（冷藏集装箱）
+- Temperature Excursion（温度超标/偏离）
 
 ## 常见误区
-- 认为只要是新购买的温度计就可以直接用于高端医药冷链运输，忽略了必须具备有效校准证书的合规要求。
-- 混淆了“出厂合格证”与“第三方校准证书”，导致在目的港清关时因文件不合规而面临货物查验或理赔纠纷。
+- 认为只要是新买的温度计就准确无误，忽略了所有温度计在长期使用或运输颠簸后都需要定期送检和重新校准。
+- 在贸易索赔时仅提供温度计的读数照片，却无法出示对应的国家或第三方认可机构出具的校准证书，导致海关、保险公司或买方不承认温度超标的索赔依据。
 
 ---
 

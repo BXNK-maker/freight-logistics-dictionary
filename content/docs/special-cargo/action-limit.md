@@ -1,7 +1,7 @@
 ---
 title: "action limit"
 linkTitle: "行动限"
-date: 2026-11-30
+date: 2026-12-02
 type: docs
 subcategory: "冷链物流"
 ---
@@ -9,35 +9,33 @@ subcategory: "冷链物流"
 > 📖 分类：**特殊货物** / 冷链物流　｜　action limit = 行动限
 
 ## 定义
-
-行动限（Action Limit）是指在物流供应链和质量管理中，预先设定的一组数值或操作标准。当监控指标（如温湿度、库存周转天数、装卸时间等）触及或超过该界限时，系统或管理人员必须立即采取纠正措施，以防止问题恶化为严重的运营事故。
+行动限（Action Limit）是指在物流供应链管理、温控货物运输或质量控制中预先设定的一个特定阈值。当监控数据（如温度、湿度、震动或库存水平）达到或突破该数值时，相关责任方必须立即采取预定纠正措施，以避免货物受损或业务中断。
 
 ## 详细说明
-
-- 使用场景：广泛应用于冷链物流中的温度监控、危险品仓储管理、仓库KPI考核以及供应链风险预警系统。
-- 关键规则或数字：行动限通常设置在正常操作标准（Target）与不可接受的临界极限（Critical Limit）之间。一旦数值达到行动限，必须在规定时效内（如2小时内）启动应急预案并记录在案。
-- 实务注意事项：货代与物流操作人员需密切关注监控设备的警报，分清“行动限”与“上限/下限”的区别，避免因反应迟钝导致货物损坏或客户索赔。
+- 使用场景：主要应用于冷链物流（如生鲜食品、医药疫苗运输）、危险品仓储以及精益库存管理中的异常预警。
+- 关键规则或数字：行动限通常设置在临界不合格标准的内部，比合同规定的拒绝标准（Specification Limit）更为严格，属于一种预防性缓冲机制。
+- 实务注意事项：货代和操作人员必须实时监控数据源（如冷王数采仪、GPS定位温湿度计），一旦触发行动限，需在规定时效内通知客户、收货人或承运人进行现场处置或调整设备。
 
 ## 中英对照
 
-| 英文表达 | 中文翻译 |
+| 中文表达 | 英文表达 |
 | :--- | :--- |
-| Action Limit | 行动限 |
-| Critical Limit | 临界极限 / 关键限值 |
-| Corrective Action | 纠正措施 |
-| Temperature Deviation | 温度偏差 |
+| 行动限 | Action Limit |
+| 警戒限 | Alert Limit |
+| 纠正措施 | Corrective Action |
+| 温度超标 | Temperature Excursion |
+| 规范限值 | Specification Limit |
 
 ## 相关术语
-
-- Critical Control Point（关键控制点）
-- Corrective and Preventive Action（纠正和预防措施）
-- Standard Operating Procedure（标准作业程序）
-- Key Performance Indicator（关键绩效指标）
+- `Alert Limit（警戒限）`
+- `Temperature Excursion（温度超标）`
+- `Corrective and Preventive Action, CAPA（纠正与预防措施）`
+- `Cold Chain Management（冷链管理）`
+- `Data Logger（数据记录仪）`
 
 ## 常见误区
-
-- 误认为触及行动限就等于货物已经报废或合同违约，实际上它只是一个提前干预的预警信号。
-- 将行动限与临界极限（Critical Limit）混为一谈，导致错过最佳纠正时机。
+- 误认为行动限就是货损索赔的最终判定线，实际上它只是预防性干预的起点，并不等同于货物已完全报废。
+- 认为只要货物到达目的地，即使途中触发了行动限也可以不记录和报告，忽略了合规性与可追溯性的要求。
 
 ---
 

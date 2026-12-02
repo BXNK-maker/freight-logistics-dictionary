@@ -12173,106 +12173,106 @@ critical control point,关键控制点,special-cargo,冷链物流,published
 FSMA,美国食品安全现代化法案,special-cargo,冷链物流,published
 sanitary transportation rule,卫生运输规则,special-cargo,冷链物流,published
 IATA Temperature Control Regulations,IATA温控运输规则,special-cargo,冷链物流,published
-IATA CEIV Pharma,IATA药品冷链认证,special-cargo,冷链物流,pending
-IATA CEIV Fresh,IATA鲜活产品认证,special-cargo,冷链物流,pending
+IATA CEIV Pharma,IATA药品冷链认证,special-cargo,冷链物流,published
+IATA CEIV Fresh,IATA鲜活产品认证,special-cargo,冷链物流,published
 data logger,数据记录仪,special-cargo,冷链物流,pending
 humidity data logger,湿度数据记录仪,special-cargo,冷链物流,pending
-USB data logger,USB数据记录仪,special-cargo,冷链物流,pending
-PDF data logger,PDF数据记录仪,special-cargo,冷链物流,pending
-real-time data logger,实时数据记录仪,special-cargo,冷链物流,pending
-wireless temperature sensor,无线温度传感器,special-cargo,冷链物流,pending
-IoT temperature monitor,物联网温度监控器,special-cargo,冷链物流,pending
-thermocouple,热电偶,special-cargo,冷链物流,pending
-thermistor,热敏电阻,special-cargo,冷链物流,pending
-resistance temperature detector,热电阻温度传感器,special-cargo,冷链物流,pending
-infrared thermometer,红外测温仪,special-cargo,冷链物流,pending
-calibrated thermometer,校准温度计,special-cargo,冷链物流,pending
-calibration certificate,校准证书,special-cargo,冷链物流,pending
-calibration offset,校准偏移量,special-cargo,冷链物流,pending
-traceable calibration,溯源校准,special-cargo,冷链物流,pending
-excursion report,温度偏移报告,special-cargo,冷链物流,pending
-alert limit,警戒限,special-cargo,冷链物流,pending
-action limit,行动限,special-cargo,冷链物流,pending
-out of tolerance,超出容差,special-cargo,冷链物流,pending
-mean kinetic temperature,平均动力学温度,special-cargo,冷链物流,pending
-MKT calculation,平均动力学温度计算,special-cargo,冷链物流,pending
-temperature report,温度报告,special-cargo,冷链物流,pending
-temperature mapping study,温度分布测绘研究,special-cargo,冷链物流,pending
-validation protocol,验证方案,special-cargo,冷链物流,pending
-lane qualification,线路验证,special-cargo,冷链物流,pending
-seasonal qualification,季节性验证,special-cargo,冷链物流,pending
-reefer set point,冷藏箱设定温度,special-cargo,冷链物流,pending
-dehumidification,除湿,special-cargo,冷链物流,pending
-CA container,气调冷藏集装箱,special-cargo,冷链物流,pending
-tropicalization,热带化设定,special-cargo,冷链物流,pending
-chilling injury,冷害,special-cargo,冷链物流,pending
-freezing injury,冻伤,special-cargo,冷链物流,pending
-supercooling,过冷,special-cargo,冷链物流,pending
-ultralow temperature,超低温,special-cargo,冷链物流,pending
-cryogenic temperature,深冷温度,special-cargo,冷链物流,pending
-controlled room temperature,室温控制,special-cargo,冷链物流,pending
-ambient shipping,常温运输,special-cargo,冷链物流,pending
-temperature compliance rate,温度合格率,special-cargo,冷链物流,pending
-summer knock down,夏季温控降载,special-cargo,冷链物流,pending
-refrigerated shipping,冷藏海运,special-cargo,冷链物流,pending
-reefer booking,冷藏箱订舱,special-cargo,冷链物流,pending
-monitoring fee,冷藏箱监控费,special-cargo,冷链物流,pending
-reefer stuffing,冷藏箱装货,special-cargo,冷链物流,pending
-reefer stowage,冷藏箱积载,special-cargo,冷链物流,pending
-airflow management,冷藏箱气流管理,special-cargo,冷链物流,pending
-temperature controlled sea freight,温控海运,special-cargo,冷链物流,pending
-reefer LCL,冷藏拼箱,special-cargo,冷链物流,pending
-temperature controlled LCL,温控拼箱,special-cargo,冷链物流,pending
-reefer trucking,冷藏陆运,special-cargo,冷链物流,pending
-temperature controlled trucking,温控陆运,special-cargo,冷链物流,pending
-last mile cold delivery,最后一公里冷链配送,special-cargo,冷链物流,pending
-refrigerated intermodal,冷藏多式联运,special-cargo,冷链物流,pending
-cold chain rail transport,冷链铁路运输,special-cargo,冷链物流,pending
-bulk liquid temperature control,散装液体温控,special-cargo,冷链物流,pending
-flexitank with heating,加热型液袋,special-cargo,冷链物流,pending
-heated tank container,加热罐式集装箱,special-cargo,冷链物流,pending
-cryogenic tank,深冷储罐,special-cargo,冷链物流,pending
-dry ice sublimation loss,干冰升华损耗,special-cargo,冷链物流,pending
-dry ice replenishment,干冰途中补充,special-cargo,冷链物流,pending
-cold chain air freight,航空冷链运输,special-cargo,冷链物流,pending
-active air freight solution,主动温控空运方案,special-cargo,冷链物流,pending
-passive air freight solution,被动温控空运方案,special-cargo,冷链物流,pending
-airport cold room,机场冷库,special-cargo,冷链物流,pending
-airport transient storage,机场中转储存,special-cargo,冷链物流,pending
-tarmac transfer,停机坪转运,special-cargo,冷链物流,pending
-thermal cover removal,保温罩摘除作业,special-cargo,冷链物流,pending
-sea air solution,海空联运方案,special-cargo,冷链物流,pending
-cold chain corridor,冷链运输通道,special-cargo,冷链物流,pending
-lane risk assessment,线路风险评估,special-cargo,冷链物流,pending
-transit temperature management,在途温度管理,special-cargo,冷链物流,pending
-customs delay risk,清关延误风险,special-cargo,冷链物流,pending
-quarantine hold,检疫扣留,special-cargo,冷链物流,pending
-cold chain warehouse transfer,冷链仓库间转运,special-cargo,冷链物流,pending
-pharmaceutical cold chain,医药冷链,special-cargo,冷链物流,pending
-temperature sensitive pharmaceutical,温敏性药品,special-cargo,冷链物流,pending
-biologic product,生物制品,special-cargo,冷链物流,pending
-vaccine,疫苗,special-cargo,冷链物流,pending
-ultra-cold chain,超低温冷链,special-cargo,冷链物流,pending
-mRNA vaccine,mRNA疫苗,special-cargo,冷链物流,pending
-insulin,胰岛素,special-cargo,冷链物流,pending
-blood plasma,血浆,special-cargo,冷链物流,pending
-plasma logistics,血浆物流,special-cargo,冷链物流,pending
-blood bank logistics,血库物流,special-cargo,冷链物流,pending
-whole blood transport,全血运输,special-cargo,冷链物流,pending
-red blood cell shipment,红细胞运输,special-cargo,冷链物流,pending
-platelet shipment,血小板运输,special-cargo,冷链物流,pending
-cryoprecipitate,冷沉淀,special-cargo,冷链物流,pending
-stem cell transport,干细胞运输,special-cargo,冷链物流,pending
-clinical trial supply chain,临床试验供应链,special-cargo,冷链物流,pending
-comparator drug,对照药品,special-cargo,冷链物流,pending
-API cold storage,原料药冷藏,special-cargo,冷链物流,pending
-lyophilized product,冻干粉针产品,special-cargo,冷链物流,pending
-lyophilization,冻干工艺,special-cargo,冷链物流,pending
-vial,西林瓶,special-cargo,冷链物流,pending
-ampoule,安瓿瓶,special-cargo,冷链物流,pending
-pre-filled syringe,预充式注射器,special-cargo,冷链物流,pending
-autoinjector,自动注射笔,special-cargo,冷链物流,pending
-qualified container,合格运输容器,special-cargo,冷链物流,pending
+USB data logger,USB数据记录仪,special-cargo,冷链物流,published
+PDF data logger,PDF数据记录仪,special-cargo,冷链物流,published
+real-time data logger,实时数据记录仪,special-cargo,冷链物流,published
+wireless temperature sensor,无线温度传感器,special-cargo,冷链物流,published
+IoT temperature monitor,物联网温度监控器,special-cargo,冷链物流,published
+thermocouple,热电偶,special-cargo,冷链物流,published
+thermistor,热敏电阻,special-cargo,冷链物流,published
+resistance temperature detector,热电阻温度传感器,special-cargo,冷链物流,published
+infrared thermometer,红外测温仪,special-cargo,冷链物流,published
+calibrated thermometer,校准温度计,special-cargo,冷链物流,published
+calibration certificate,校准证书,special-cargo,冷链物流,published
+calibration offset,校准偏移量,special-cargo,冷链物流,published
+traceable calibration,溯源校准,special-cargo,冷链物流,published
+excursion report,温度偏移报告,special-cargo,冷链物流,published
+alert limit,警戒限,special-cargo,冷链物流,published
+action limit,行动限,special-cargo,冷链物流,published
+out of tolerance,超出容差,special-cargo,冷链物流,published
+mean kinetic temperature,平均动力学温度,special-cargo,冷链物流,published
+MKT calculation,平均动力学温度计算,special-cargo,冷链物流,published
+temperature report,温度报告,special-cargo,冷链物流,published
+temperature mapping study,温度分布测绘研究,special-cargo,冷链物流,published
+validation protocol,验证方案,special-cargo,冷链物流,published
+lane qualification,线路验证,special-cargo,冷链物流,published
+seasonal qualification,季节性验证,special-cargo,冷链物流,published
+reefer set point,冷藏箱设定温度,special-cargo,冷链物流,published
+dehumidification,除湿,special-cargo,冷链物流,published
+CA container,气调冷藏集装箱,special-cargo,冷链物流,published
+tropicalization,热带化设定,special-cargo,冷链物流,published
+chilling injury,冷害,special-cargo,冷链物流,published
+freezing injury,冻伤,special-cargo,冷链物流,published
+supercooling,过冷,special-cargo,冷链物流,published
+ultralow temperature,超低温,special-cargo,冷链物流,published
+cryogenic temperature,深冷温度,special-cargo,冷链物流,published
+controlled room temperature,室温控制,special-cargo,冷链物流,published
+ambient shipping,常温运输,special-cargo,冷链物流,published
+temperature compliance rate,温度合格率,special-cargo,冷链物流,published
+summer knock down,夏季温控降载,special-cargo,冷链物流,published
+refrigerated shipping,冷藏海运,special-cargo,冷链物流,published
+reefer booking,冷藏箱订舱,special-cargo,冷链物流,published
+monitoring fee,冷藏箱监控费,special-cargo,冷链物流,published
+reefer stuffing,冷藏箱装货,special-cargo,冷链物流,published
+reefer stowage,冷藏箱积载,special-cargo,冷链物流,published
+airflow management,冷藏箱气流管理,special-cargo,冷链物流,published
+temperature controlled sea freight,温控海运,special-cargo,冷链物流,published
+reefer LCL,冷藏拼箱,special-cargo,冷链物流,published
+temperature controlled LCL,温控拼箱,special-cargo,冷链物流,published
+reefer trucking,冷藏陆运,special-cargo,冷链物流,published
+temperature controlled trucking,温控陆运,special-cargo,冷链物流,published
+last mile cold delivery,最后一公里冷链配送,special-cargo,冷链物流,published
+refrigerated intermodal,冷藏多式联运,special-cargo,冷链物流,published
+cold chain rail transport,冷链铁路运输,special-cargo,冷链物流,published
+bulk liquid temperature control,散装液体温控,special-cargo,冷链物流,published
+flexitank with heating,加热型液袋,special-cargo,冷链物流,published
+heated tank container,加热罐式集装箱,special-cargo,冷链物流,published
+cryogenic tank,深冷储罐,special-cargo,冷链物流,published
+dry ice sublimation loss,干冰升华损耗,special-cargo,冷链物流,published
+dry ice replenishment,干冰途中补充,special-cargo,冷链物流,published
+cold chain air freight,航空冷链运输,special-cargo,冷链物流,published
+active air freight solution,主动温控空运方案,special-cargo,冷链物流,published
+passive air freight solution,被动温控空运方案,special-cargo,冷链物流,published
+airport cold room,机场冷库,special-cargo,冷链物流,published
+airport transient storage,机场中转储存,special-cargo,冷链物流,published
+tarmac transfer,停机坪转运,special-cargo,冷链物流,published
+thermal cover removal,保温罩摘除作业,special-cargo,冷链物流,published
+sea air solution,海空联运方案,special-cargo,冷链物流,published
+cold chain corridor,冷链运输通道,special-cargo,冷链物流,published
+lane risk assessment,线路风险评估,special-cargo,冷链物流,published
+transit temperature management,在途温度管理,special-cargo,冷链物流,published
+customs delay risk,清关延误风险,special-cargo,冷链物流,published
+quarantine hold,检疫扣留,special-cargo,冷链物流,published
+cold chain warehouse transfer,冷链仓库间转运,special-cargo,冷链物流,published
+pharmaceutical cold chain,医药冷链,special-cargo,冷链物流,published
+temperature sensitive pharmaceutical,温敏性药品,special-cargo,冷链物流,published
+biologic product,生物制品,special-cargo,冷链物流,published
+vaccine,疫苗,special-cargo,冷链物流,published
+ultra-cold chain,超低温冷链,special-cargo,冷链物流,published
+mRNA vaccine,mRNA疫苗,special-cargo,冷链物流,published
+insulin,胰岛素,special-cargo,冷链物流,published
+blood plasma,血浆,special-cargo,冷链物流,published
+plasma logistics,血浆物流,special-cargo,冷链物流,published
+blood bank logistics,血库物流,special-cargo,冷链物流,published
+whole blood transport,全血运输,special-cargo,冷链物流,published
+red blood cell shipment,红细胞运输,special-cargo,冷链物流,published
+platelet shipment,血小板运输,special-cargo,冷链物流,published
+cryoprecipitate,冷沉淀,special-cargo,冷链物流,published
+stem cell transport,干细胞运输,special-cargo,冷链物流,published
+clinical trial supply chain,临床试验供应链,special-cargo,冷链物流,published
+comparator drug,对照药品,special-cargo,冷链物流,published
+API cold storage,原料药冷藏,special-cargo,冷链物流,published
+lyophilized product,冻干粉针产品,special-cargo,冷链物流,published
+lyophilization,冻干工艺,special-cargo,冷链物流,published
+vial,西林瓶,special-cargo,冷链物流,published
+ampoule,安瓿瓶,special-cargo,冷链物流,published
+pre-filled syringe,预充式注射器,special-cargo,冷链物流,published
+autoinjector,自动注射笔,special-cargo,冷链物流,published
+qualified container,合格运输容器,special-cargo,冷链物流,published
 hold time,运输箱持温时长,special-cargo,冷链物流,pending
 runtime validation,持效时间验证,special-cargo,冷链物流,pending
 product stability,产品稳定性,special-cargo,冷链物流,pending

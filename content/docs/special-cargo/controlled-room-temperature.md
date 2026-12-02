@@ -1,7 +1,7 @@
 ---
 title: "controlled room temperature"
 linkTitle: "室温控制"
-date: 2026-11-30
+date: 2026-12-02
 type: docs
 subcategory: "冷链物流"
 ---
@@ -9,31 +9,35 @@ subcategory: "冷链物流"
 > 📖 分类：**特殊货物** / 冷链物流　｜　controlled room temperature = 室温控制
 
 ## 定义
-controlled room temperature（简称 CRT，中文意为室温控制）是指在运输和仓储过程中，将环境温度严格维持在特定且较宽的常温范围内的一种温控物流标准。它通常适用于对极端冷藏或冷冻敏感，但又不能暴露在无控高温环境中的特殊货物。
+
+controlled room temperature（简称 CRT，中文意为室温控制）是指将货物储运环境温度严格维持在特定且稳定的室温范围内（通常国际医药标准定义为 +15℃ 至 +25℃）的技术与管理要求。该标准广泛应用于对温度敏感但无需冷冻或冷藏的医药、保健品及精密电子产品的国际供应链中。
 
 ## 详细说明
-- 使用场景：广泛应用于医药制剂、生物制品、精细化工原料以及部分高端化妆品和电子元器件的跨境物流中。
-- 关键规则或数字：根据国际药政与供应链标准，CRT 的常规温度范围通常设定在 +15℃ 至 +25℃ 之间，部分标准允许在运输途中短时间内出现 +8℃ 至 +30℃ 的波动。
-- 实务注意事项：货代在操作时必须核对货主提供的《药品说明书》或《温度验证报告》，在装载和派送全程使用带数据记录仪（Data Logger）的温控厢车，避免货物在机场地面或港区暴晒。
+
+- 使用场景：主要用于运送原料药、非处方药（OTC）、处方药、疫苗辅料以及部分高档化妆品，防止产品因受热或受冻变质。
+- 关键规则或数字：世界卫生组织（WHO）及各国药典通常规定 CRT 的常规区间为 +15℃ 至 +25℃，短途运输或特定仓储极端情况下允许波动的范围通常在 +15℃ 至 +30℃ 之间，但均需配备连续温度监测设备。
+- 实务注意事项：在温控空运或冷藏集装箱（Reefer Container）海运中，必须在订舱时向承运人明确声明设定温度为 CRT，并在装载前对货舱进行预冷或预热处理，避免货物紧贴车壁或受阳光直射。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 室温控制 | Controlled Room Temperature (CRT) |
-| 温控供应链 | Temperature-Controlled Supply Chain |
-| 温度偏差 | Temperature Excursion |
-| 温湿度记录仪 | Temperature and Humidity Data Logger |
+| 温控供应链 | Temperature-controlled Supply Chain |
+| 偏离警报 | Temperature Excursion Alarm |
+| 温度验证报告 | Temperature Validation Report |
 
 ## 相关术语
-- Cold Chain Logistics（冷链物流）
-- Ambient Storage（常温仓储）
-- Temperature Excursion（温度偏差）
-- Good Distribution Practice (GDP)（药品良好供应规范）
+
+- `Cold Chain Logistics（冷链物流）`
+- `Temperature Excursion（温度偏离）`
+- `Good Distribution Practice（药品经营质量管理规范 / GDP）`
+- `Data Logger（温度记录仪）`
 
 ## 常见误区
-- 认为室温控制就是“常温自然存放”，不需要任何特殊的温控设备或空调车厢。
-- 混淆了 CRT（+15℃ 至 +25℃）与传统意义上的 Room Temperature（一般指室温，无严格数值界限），导致在夏季或冬季极端天气下货物受损。
+
+- 认为“室温”就是指自然环境温度，不需要任何人工温控设备。实际上，CRT 对温湿度有严格的上限和下限管控要求，属于主动式或被动式温控物流范畴。
+- 混淆了 CRT 与常温运输（Ambient）。常温通常指没有严格控温要求的普通仓库或运输环境，而 CRT 必须有合规的温度监控和记录数据支撑。
 
 ---
 
