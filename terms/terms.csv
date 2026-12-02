@@ -12371,106 +12371,106 @@ cold storage warehouse,冷藏仓库,special-cargo,冷链物流,published
 frozen warehouse,冷冻仓库,special-cargo,冷链物流,published
 cold chain distribution center,冷链分拨中心,special-cargo,冷链物流,published
 cold cross docking,冷链越库作业,special-cargo,冷链物流,published
-receiving dock,收货月台,special-cargo,冷链物流,pending
-multi-temperature warehouse,多温区仓库,special-cargo,冷链物流,pending
-deep freeze chamber,深冷库房,special-cargo,冷链物流,pending
-freezer room,冷冻间,special-cargo,冷链物流,pending
-blast freezer room,速冻间,special-cargo,冷链物流,pending
-automated cold storage,自动化冷库,special-cargo,冷链物流,pending
-pallet racking,托盘货架,special-cargo,冷链物流,pending
-load consolidation,集货作业,special-cargo,冷链物流,pending
-cold store clothing,冷库作业服,special-cargo,冷链物流,pending
-freezer suit,防寒服,special-cargo,冷链物流,pending
-freezer gloves,防寒手套,special-cargo,冷链物流,pending
-work hour limit in freezer,冷库作业时限,special-cargo,冷链物流,pending
-hot gas defrost,热气除霜,special-cargo,冷链物流,pending
-electric defrost,电热除霜,special-cargo,冷链物流,pending
-frost heave,地基冻胀,special-cargo,冷链物流,pending
-PU panel,聚氨酯保温板,special-cargo,冷链物流,pending
-PIR panel,聚异氰脲酸酯保温板,special-cargo,冷链物流,pending
-cold store floor,冷库地坪,special-cargo,冷链物流,pending
-refrigeration plant room,制冷机房,special-cargo,冷链物流,pending
-compressor rack,并联压缩机组,special-cargo,冷链物流,pending
-condensing unit,冷凝机组,special-cargo,冷链物流,pending
-cooling tower,冷却塔,special-cargo,冷链物流,pending
-energy monitoring,冷库能耗监控,special-cargo,冷链物流,pending
-standby generator,备用发电机组,special-cargo,冷链物流,pending
-refrigerant leak detection,制冷剂泄漏检测,special-cargo,冷链物流,pending
-ammonia detector,氨气泄漏探测器,special-cargo,冷链物流,pending
-CO2 cascade system,二氧化碳复叠制冷系统,special-cargo,冷链物流,pending
-returnable crate,可循环周转箱,special-cargo,冷链物流,pending
-cold chain KPI,冷链绩效指标,special-cargo,冷链物流,pending
-on-time in-full,准时足量交付,special-cargo,冷链物流,pending
-cold chain carbon footprint,冷链碳足迹,special-cargo,冷链物流,pending
-solar powered refrigeration,太阳能制冷系统,special-cargo,冷链物流,pending
-reefer monitoring service,冷藏箱远程监控服务,special-cargo,冷链物流,pending
-temperature alarm notification,温度报警通知,special-cargo,冷链物流,pending
-cold chain training,冷链操作培训,special-cargo,冷链物流,pending
-FBA (Fulfillment by Amazon),亚马逊物流(FBA),digital-logistics,跨境电商物流,pending
-Amazon Multi-Channel Fulfillment,亚马逊多渠道配送(MCF),digital-logistics,跨境电商物流,pending
-FBA Small and Light,亚马逊小件轻量计划(Small and Light),digital-logistics,跨境电商物流,pending
-Seller Fulfilled Prime,卖家自配送Prime(SFP),digital-logistics,跨境电商物流,pending
-Amazon SEND,亚马逊跨境物流服务(SEND),digital-logistics,跨境电商物流,pending
-Amazon Easy Ship,亚马逊简易配送服务,digital-logistics,跨境电商物流,pending
-Amazon Seller Flex,亚马逊Seller Flex模式,digital-logistics,跨境电商物流,pending
-Amazon Global Logistics,亚马逊头程物流(AGL),digital-logistics,跨境电商物流,pending
-Amazon Partnered Carrier,亚马逊合作承运商,digital-logistics,跨境电商物流,pending
-Amazon Warehousing and Distribution,亚马逊仓储分销服务(AWD),digital-logistics,跨境电商物流,pending
-Supply Chain by Amazon,亚马逊供应链服务,digital-logistics,跨境电商物流,pending
-Amazon Global Selling,亚马逊全球开店,digital-logistics,跨境电商物流,pending
-Walmart Fulfillment Services,沃尔玛履约服务(WFS),digital-logistics,跨境电商物流,pending
-eBay Global Shipping Program,eBay全球递送计划(GSP),digital-logistics,跨境电商物流,pending
-SpeedPAK,SpeedPAK物流方案,digital-logistics,跨境电商物流,pending
-Shopify Fulfillment Network,Shopify履约网络(SFN),digital-logistics,跨境电商物流,pending
-Shopify Shipping,Shopify物流服务,digital-logistics,跨境电商物流,pending
-Wish Express,Wish快速配送,digital-logistics,跨境电商物流,pending
-WishPost,Wish邮,digital-logistics,跨境电商物流,pending
-AliExpress Standard Shipping,全球速卖通标准物流,digital-logistics,跨境电商物流,pending
-Cainiao Super Economy,菜鸟超级经济全球,digital-logistics,跨境电商物流,pending
-Lazada Global Shipping,Lazada全球配送(LGS),digital-logistics,跨境电商物流,pending
-Shopee Logistics Service,Shopee物流服务(SLS),digital-logistics,跨境电商物流,pending
-Shopee Xpress,Shopee自营物流(SPX),digital-logistics,跨境电商物流,pending
-Fulfilled by TikTok,TikTok官方物流(FBT),digital-logistics,跨境电商物流,pending
-Temu full consignment,Temu全托管模式,digital-logistics,跨境电商物流,pending
-Temu semi-consignment,Temu半托管模式,digital-logistics,跨境电商物流,pending
-Temu local warehouse,Temu本地仓,digital-logistics,跨境电商物流,pending
-Wayfair CastleGate,Wayfair仓储物流(CastleGate),digital-logistics,跨境电商物流,pending
-Mercado Libre Fulfillment,美客多仓储配送,digital-logistics,跨境电商物流,pending
-Mercado Envios,美客多物流(Envios),digital-logistics,跨境电商物流,pending
-Jumia Fulfillment,Jumia物流履约,digital-logistics,跨境电商物流,pending
-Coupang Rocket Delivery,酷澎火箭配送,digital-logistics,跨境电商物流,pending
-Coupang Rocket Growth,酷澎火箭成长计划,digital-logistics,跨境电商物流,pending
-Rakuten Super Logistics,乐天超级物流(RSL),digital-logistics,跨境电商物流,pending
-Zalando ZEOS,Zalando运营服务(ZEOS),digital-logistics,跨境电商物流,pending
-JD Worldwide,京东全球售,digital-logistics,跨境电商物流,pending
-Tmall Global,天猫国际,digital-logistics,跨境电商物流,pending
-cross-border direct mail,跨境直邮,digital-logistics,跨境电商物流,pending
-direct shipping model,直发模式,digital-logistics,跨境电商物流,pending
-bonded stocking model,保税备货模式,digital-logistics,跨境电商物流,pending
-online purchase bonded import,网购保税进口,digital-logistics,跨境电商物流,pending
-cross-border e-commerce import,跨境电商进口,digital-logistics,跨境电商物流,pending
-white customs clearance,白关,digital-logistics,跨境电商物流,pending
-gray customs clearance,灰关,digital-logistics,跨境电商物流,pending
-self-operated overseas warehouse,自营海外仓,digital-logistics,跨境电商物流,pending
-third-party overseas warehouse,第三方海外仓,digital-logistics,跨境电商物流,pending
-platform overseas warehouse,平台海外仓,digital-logistics,跨境电商物流,pending
-virtual overseas warehouse,虚拟海外仓,digital-logistics,跨境电商物流,pending
-overseas warehouse final-mile delivery,海外仓尾程配送,digital-logistics,跨境电商物流,pending
-overseas warehouse stocking,海外仓备货,digital-logistics,跨境电商物流,pending
-FBA transfer warehouse,FBA中转仓,digital-logistics,跨境电商物流,pending
-FBA shipment,FBA货件,digital-logistics,跨境电商物流,pending
-FBA delivery appointment,FBA入仓预约,digital-logistics,跨境电商物流,pending
-first-mile logistics,头程物流,digital-logistics,跨境电商物流,pending
-overseas warehouse stock transfer,海外仓调拨,digital-logistics,跨境电商物流,pending
-Amazon removal order,亚马逊移除订单,digital-logistics,跨境电商物流,pending
-removal and disposal,移除弃置,digital-logistics,跨境电商物流,pending
-FBA return,FBA退货,digital-logistics,跨境电商物流,pending
-FBA return processing,FBA退货处理,digital-logistics,跨境电商物流,pending
-returns warehouse,退货仓,digital-logistics,跨境电商物流,pending
-relabeling service,换标服务,digital-logistics,跨境电商物流,pending
-repackaging service,重新包装服务,digital-logistics,跨境电商物流,pending
-refurbishment service,翻新服务,digital-logistics,跨境电商物流,pending
-Amazon Renewed,亚马逊官方翻新计划(Renewed),digital-logistics,跨境电商物流,pending
+receiving dock,收货月台,special-cargo,冷链物流,published
+multi-temperature warehouse,多温区仓库,special-cargo,冷链物流,published
+deep freeze chamber,深冷库房,special-cargo,冷链物流,published
+freezer room,冷冻间,special-cargo,冷链物流,published
+blast freezer room,速冻间,special-cargo,冷链物流,published
+automated cold storage,自动化冷库,special-cargo,冷链物流,published
+pallet racking,托盘货架,special-cargo,冷链物流,published
+load consolidation,集货作业,special-cargo,冷链物流,published
+cold store clothing,冷库作业服,special-cargo,冷链物流,published
+freezer suit,防寒服,special-cargo,冷链物流,published
+freezer gloves,防寒手套,special-cargo,冷链物流,published
+work hour limit in freezer,冷库作业时限,special-cargo,冷链物流,published
+hot gas defrost,热气除霜,special-cargo,冷链物流,published
+electric defrost,电热除霜,special-cargo,冷链物流,published
+frost heave,地基冻胀,special-cargo,冷链物流,published
+PU panel,聚氨酯保温板,special-cargo,冷链物流,published
+PIR panel,聚异氰脲酸酯保温板,special-cargo,冷链物流,published
+cold store floor,冷库地坪,special-cargo,冷链物流,published
+refrigeration plant room,制冷机房,special-cargo,冷链物流,published
+compressor rack,并联压缩机组,special-cargo,冷链物流,published
+condensing unit,冷凝机组,special-cargo,冷链物流,published
+cooling tower,冷却塔,special-cargo,冷链物流,published
+energy monitoring,冷库能耗监控,special-cargo,冷链物流,published
+standby generator,备用发电机组,special-cargo,冷链物流,published
+refrigerant leak detection,制冷剂泄漏检测,special-cargo,冷链物流,published
+ammonia detector,氨气泄漏探测器,special-cargo,冷链物流,published
+CO2 cascade system,二氧化碳复叠制冷系统,special-cargo,冷链物流,published
+returnable crate,可循环周转箱,special-cargo,冷链物流,published
+cold chain KPI,冷链绩效指标,special-cargo,冷链物流,published
+on-time in-full,准时足量交付,special-cargo,冷链物流,published
+cold chain carbon footprint,冷链碳足迹,special-cargo,冷链物流,published
+solar powered refrigeration,太阳能制冷系统,special-cargo,冷链物流,published
+reefer monitoring service,冷藏箱远程监控服务,special-cargo,冷链物流,published
+temperature alarm notification,温度报警通知,special-cargo,冷链物流,published
+cold chain training,冷链操作培训,special-cargo,冷链物流,published
+FBA (Fulfillment by Amazon),亚马逊物流(FBA),digital-logistics,跨境电商物流,published
+Amazon Multi-Channel Fulfillment,亚马逊多渠道配送(MCF),digital-logistics,跨境电商物流,published
+FBA Small and Light,亚马逊小件轻量计划(Small and Light),digital-logistics,跨境电商物流,published
+Seller Fulfilled Prime,卖家自配送Prime(SFP),digital-logistics,跨境电商物流,published
+Amazon SEND,亚马逊跨境物流服务(SEND),digital-logistics,跨境电商物流,published
+Amazon Easy Ship,亚马逊简易配送服务,digital-logistics,跨境电商物流,published
+Amazon Seller Flex,亚马逊Seller Flex模式,digital-logistics,跨境电商物流,published
+Amazon Global Logistics,亚马逊头程物流(AGL),digital-logistics,跨境电商物流,published
+Amazon Partnered Carrier,亚马逊合作承运商,digital-logistics,跨境电商物流,published
+Amazon Warehousing and Distribution,亚马逊仓储分销服务(AWD),digital-logistics,跨境电商物流,published
+Supply Chain by Amazon,亚马逊供应链服务,digital-logistics,跨境电商物流,published
+Amazon Global Selling,亚马逊全球开店,digital-logistics,跨境电商物流,published
+Walmart Fulfillment Services,沃尔玛履约服务(WFS),digital-logistics,跨境电商物流,published
+eBay Global Shipping Program,eBay全球递送计划(GSP),digital-logistics,跨境电商物流,published
+SpeedPAK,SpeedPAK物流方案,digital-logistics,跨境电商物流,published
+Shopify Fulfillment Network,Shopify履约网络(SFN),digital-logistics,跨境电商物流,published
+Shopify Shipping,Shopify物流服务,digital-logistics,跨境电商物流,published
+Wish Express,Wish快速配送,digital-logistics,跨境电商物流,published
+WishPost,Wish邮,digital-logistics,跨境电商物流,published
+AliExpress Standard Shipping,全球速卖通标准物流,digital-logistics,跨境电商物流,published
+Cainiao Super Economy,菜鸟超级经济全球,digital-logistics,跨境电商物流,published
+Lazada Global Shipping,Lazada全球配送(LGS),digital-logistics,跨境电商物流,published
+Shopee Logistics Service,Shopee物流服务(SLS),digital-logistics,跨境电商物流,published
+Shopee Xpress,Shopee自营物流(SPX),digital-logistics,跨境电商物流,published
+Fulfilled by TikTok,TikTok官方物流(FBT),digital-logistics,跨境电商物流,published
+Temu full consignment,Temu全托管模式,digital-logistics,跨境电商物流,published
+Temu semi-consignment,Temu半托管模式,digital-logistics,跨境电商物流,published
+Temu local warehouse,Temu本地仓,digital-logistics,跨境电商物流,published
+Wayfair CastleGate,Wayfair仓储物流(CastleGate),digital-logistics,跨境电商物流,published
+Mercado Libre Fulfillment,美客多仓储配送,digital-logistics,跨境电商物流,published
+Mercado Envios,美客多物流(Envios),digital-logistics,跨境电商物流,published
+Jumia Fulfillment,Jumia物流履约,digital-logistics,跨境电商物流,published
+Coupang Rocket Delivery,酷澎火箭配送,digital-logistics,跨境电商物流,published
+Coupang Rocket Growth,酷澎火箭成长计划,digital-logistics,跨境电商物流,published
+Rakuten Super Logistics,乐天超级物流(RSL),digital-logistics,跨境电商物流,published
+Zalando ZEOS,Zalando运营服务(ZEOS),digital-logistics,跨境电商物流,published
+JD Worldwide,京东全球售,digital-logistics,跨境电商物流,published
+Tmall Global,天猫国际,digital-logistics,跨境电商物流,published
+cross-border direct mail,跨境直邮,digital-logistics,跨境电商物流,published
+direct shipping model,直发模式,digital-logistics,跨境电商物流,published
+bonded stocking model,保税备货模式,digital-logistics,跨境电商物流,published
+online purchase bonded import,网购保税进口,digital-logistics,跨境电商物流,published
+cross-border e-commerce import,跨境电商进口,digital-logistics,跨境电商物流,published
+white customs clearance,白关,digital-logistics,跨境电商物流,published
+gray customs clearance,灰关,digital-logistics,跨境电商物流,published
+self-operated overseas warehouse,自营海外仓,digital-logistics,跨境电商物流,published
+third-party overseas warehouse,第三方海外仓,digital-logistics,跨境电商物流,published
+platform overseas warehouse,平台海外仓,digital-logistics,跨境电商物流,published
+virtual overseas warehouse,虚拟海外仓,digital-logistics,跨境电商物流,published
+overseas warehouse final-mile delivery,海外仓尾程配送,digital-logistics,跨境电商物流,published
+overseas warehouse stocking,海外仓备货,digital-logistics,跨境电商物流,published
+FBA transfer warehouse,FBA中转仓,digital-logistics,跨境电商物流,published
+FBA shipment,FBA货件,digital-logistics,跨境电商物流,published
+FBA delivery appointment,FBA入仓预约,digital-logistics,跨境电商物流,published
+first-mile logistics,头程物流,digital-logistics,跨境电商物流,published
+overseas warehouse stock transfer,海外仓调拨,digital-logistics,跨境电商物流,published
+Amazon removal order,亚马逊移除订单,digital-logistics,跨境电商物流,published
+removal and disposal,移除弃置,digital-logistics,跨境电商物流,published
+FBA return,FBA退货,digital-logistics,跨境电商物流,published
+FBA return processing,FBA退货处理,digital-logistics,跨境电商物流,published
+returns warehouse,退货仓,digital-logistics,跨境电商物流,published
+relabeling service,换标服务,digital-logistics,跨境电商物流,published
+repackaging service,重新包装服务,digital-logistics,跨境电商物流,published
+refurbishment service,翻新服务,digital-logistics,跨境电商物流,published
+Amazon Renewed,亚马逊官方翻新计划(Renewed),digital-logistics,跨境电商物流,published
 quality inspection,质检,digital-logistics,跨境电商物流,pending
 FBA inventory,FBA库存,digital-logistics,跨境电商物流,pending
 IPI (Inventory Performance Index),库存绩效指标(IPI),digital-logistics,跨境电商物流,pending
