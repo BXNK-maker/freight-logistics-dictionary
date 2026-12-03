@@ -12571,9 +12571,9 @@ pickup service,上门取件,digital-logistics,跨境电商物流,published
 return and exchange,退换货,digital-logistics,跨境电商物流,published
 international returns,国际退货,digital-logistics,跨境电商物流,published
 local returns,本地退货,digital-logistics,跨境电商物流,published
-overseas warehouse returns,海外仓退货,digital-logistics,跨境电商物流,pending
-return label,退货标签,digital-logistics,跨境电商物流,pending
-prepaid return label,预付退货标签,digital-logistics,跨境电商物流,pending
+overseas warehouse returns,海外仓退货,digital-logistics,跨境电商物流,published
+return label,退货标签,digital-logistics,跨境电商物流,published
+prepaid return label,预付退货标签,digital-logistics,跨境电商物流,published
 return shipping fee,退货运费,digital-logistics,跨境电商物流,published
 RMA,退货授权(RMA),digital-logistics,跨境电商物流,published
 return reason code,退货原因代码,digital-logistics,跨境电商物流,published
@@ -12671,103 +12671,103 @@ Flash Express,泰国Flash快递,digital-logistics,跨境电商物流,published
 Kerry Express,泰国嘉里快递(Kerry Express),digital-logistics,跨境电商物流,published
 Best Express,百世快递(东南亚),digital-logistics,跨境电商物流,published
 JNE,印尼JNE快递,digital-logistics,跨境电商物流,published
-Giao Hang Nhanh,越南GHN快递,digital-logistics,跨境电商物流,pending
-Viettel Post,越南军队邮政(Viettel Post),digital-logistics,跨境电商物流,pending
-proof of delivery,签收凭证(POD),digital-logistics,跨境电商物流,pending
-delivery confirmation,妥投确认,digital-logistics,跨境电商物流,pending
-delivered,妥投,digital-logistics,跨境电商物流,pending
-delivery notification,投递通知,digital-logistics,跨境电商物流,pending
-RTS (Return to Sender),退回发件人(RTS),digital-logistics,跨境电商物流,pending
-PUDO,自提代收点(PUDO),digital-logistics,跨境电商物流,pending
-Amazon Locker,亚马逊自提柜,digital-logistics,跨境电商物流,pending
-address correction fee,地址修正费,digital-logistics,跨境电商物流,pending
-remote area,偏远地区,digital-logistics,跨境电商物流,pending
-parcel insurance,包裹保险,digital-logistics,跨境电商物流,pending
-lost parcel,丢件,digital-logistics,跨境电商物流,pending
-damaged parcel,破损件,digital-logistics,跨境电商物流,pending
-parcel tracking,包裹追踪,digital-logistics,跨境电商物流,pending
-delivery lead time,配送时效,digital-logistics,跨境电商物流,pending
-delivery promise,配送承诺,digital-logistics,跨境电商物流,pending
-self pickup,自提,digital-logistics,跨境电商物流,pending
-first weight,首重,digital-logistics,跨境电商物流,pending
-additional weight,续重,digital-logistics,跨境电商物流,pending
-material fee,材料费,digital-logistics,跨境电商物流,pending
-registration fee,挂号费,digital-logistics,跨境电商物流,pending
-oversized parcel,超尺寸包裹,digital-logistics,跨境电商物流,pending
-last-mile logistics,尾程物流,digital-logistics,跨境电商物流,pending
-courier,快递员,digital-logistics,跨境电商物流,pending
-AEO Status,AEO 认证状态,customs,海关制度与协定,pending
-AEO Certification,AEO 海关认证,customs,海关制度与协定,pending
-AEO Application,AEO 认证申请,customs,海关制度与协定,pending
-AEO Certification Revocation,AEO 认证撤销,customs,海关制度与协定,pending
-AEO Self-Assessment Questionnaire,AEO 自我评估问卷,customs,海关制度与协定,pending
-AEO Internal Control Criteria,AEO 内部控制标准,customs,海关制度与协定,pending
-AEO Financial Solvency Criteria,AEO 财务状况标准,customs,海关制度与协定,pending
-AEO Compliance Criteria,AEO 守法规范标准,customs,海关制度与协定,pending
-AEO Security Criteria,AEO 贸易安全标准,customs,海关制度与协定,pending
-AEO Benefits,AEO 便利措施,customs,海关制度与协定,pending
-AEO Mutual Recognition Agreement,AEO 互认协定,customs,海关制度与协定,pending
-Customs-Trade Partnership Against Terrorism,海关商贸反恐联盟（C-TPAT）,customs,海关制度与协定,pending
-Partners in Protection,保护伙伴计划,customs,海关制度与协定,pending
-Trusted Trader Program,可信经营者计划,customs,海关制度与协定,pending
-Supply Chain Security,供应链安全,customs,海关制度与协定,pending
-SAFE Framework of Standards,全球贸易安全与便利标准框架,customs,海关制度与协定,pending
-Authorized Supply Chain,授权供应链,customs,海关制度与协定,pending
-Customs-Business Partnership,海关与商界伙伴关系,customs,海关制度与协定,pending
-Advanced Certification Enterprise,高级认证企业,customs,海关制度与协定,pending
-General Certification Enterprise,一般认证企业,customs,海关制度与协定,pending
-Dishonest Enterprise List,失信企业名单,customs,海关制度与协定,pending
-Reduced Inspection Rate,降低查验比率,customs,海关制度与协定,pending
-Three Come and One Supplement,三来一补,customs,海关制度与协定,pending
-Enterprise-based Supervision Ledger,以企业为单元的监管账册,customs,海关制度与协定,pending
-Handbook Filing,手册设立备案,customs,海关制度与协定,pending
-Handbook Alteration,手册变更,customs,海关制度与协定,pending
-Ledger Write-off,账册核销,customs,海关制度与协定,pending
-Consumption Norm,单耗,customs,海关制度与协定,pending
-Standard Consumption Quota,单耗标准,customs,海关制度与协定,pending
-Surplus Materials,剩余料件,customs,海关制度与协定,pending
-By-products,副产品,customs,海关制度与协定,pending
-Bonded Goods,保税货物,customs,海关制度与协定,pending
-Special Customs Supervision Area,海关特殊监管区域,customs,海关制度与协定,pending
-Global Maintenance Service,全球维修业务,customs,海关制度与协定,pending
-Bonded Testing,保税检测,customs,海关制度与协定,pending
-Bonded Bunkering,保税燃料油加注,customs,海关制度与协定,pending
-Status-based Warehouse Supervision,仓储货物按状态分类监管,customs,海关制度与协定,pending
-Inter-zone Goods Transfer,区间流转,customs,海关制度与协定,pending
-Cross-district Goods Transfer,跨关区流转,customs,海关制度与协定,pending
-Supplementary Duty on Domestic Sales,内销补税,customs,海关制度与协定,pending
-Ledger Deposit Account,加工贸易银行保证金台账,customs,海关制度与协定,pending
-Free-of-charge Equipment,不作价设备,customs,海关制度与协定,pending
-Processing Trade Prohibited Catalog,加工贸易禁止类目录,customs,海关制度与协定,pending
-Processing Trade Restricted Catalog,加工贸易限制类目录,customs,海关制度与协定,pending
-Finished Goods Export under Handbook,手册项下成品出口,customs,海关制度与协定,pending
-Bonded Goods Inventory Verification,保税核查,customs,海关制度与协定,pending
-Mid-term Verification,中期核查,customs,海关制度与协定,pending
-Re-export of Bonded Goods,保税货物复运出境,customs,海关制度与协定,pending
-Preferential Rules of Origin,优惠原产地规则,customs,海关制度与协定,pending
-Non-preferential Rules of Origin,非优惠原产地规则,customs,海关制度与协定,pending
-Wholly Obtained Goods,完全获得货物,customs,海关制度与协定,pending
-Change of Chapter Rule,章改变规则,customs,海关制度与协定,pending
-Change of Heading Rule,品目改变规则,customs,海关制度与协定,pending
-Change of Tariff Line Rule,税号改变规则,customs,海关制度与协定,pending
-Cumulation of Origin,原产地累积,customs,海关制度与协定,pending
-Pan-Euro-Mediterranean Cumulation,泛欧地中海累积,customs,海关制度与协定,pending
-RCEP Rules of Origin,RCEP 原产地规则,customs,海关制度与协定,pending
-RCEP Back-to-back Certificate,RCEP 背对背原产地证书,customs,海关制度与协定,pending
-GSP Certificate of Origin,普惠制原产地证书,customs,海关制度与协定,pending
-Retroactive Issuance of Certificate,原产地证书补发,customs,海关制度与协定,pending
-Post-importation Preference Claim,进口后申请享受协定税率,customs,海关制度与协定,pending
-Issuing Authority,原产地证书签证机构,customs,海关制度与协定,pending
-Exporter Self-certification,出口商自我声明,customs,海关制度与协定,pending
-Registered Exporter System,注册出口商制度（REX）,customs,海关制度与协定,pending
-Invoice Declaration,发票声明,customs,海关制度与协定,pending
-Non-manipulation Rule,不得加工处理规则,customs,海关制度与协定,pending
-Accessories and Tools Rule,附件备件及工具规则,customs,海关制度与协定,pending
-Packaging Materials Origin Rule,包装材料原产地规则,customs,海关制度与协定,pending
-Set or Assortment Rule,成套货品规则,customs,海关制度与协定,pending
-Commingled Materials Rule,混合材料规则,customs,海关制度与协定,pending
-Chemical Reaction Rule,化学反应规则,customs,海关制度与协定,pending
-Minimum Content Requirement,最低含量要求,customs,海关制度与协定,pending
+Giao Hang Nhanh,越南GHN快递,digital-logistics,跨境电商物流,published
+Viettel Post,越南军队邮政(Viettel Post),digital-logistics,跨境电商物流,published
+proof of delivery,签收凭证(POD),digital-logistics,跨境电商物流,published
+delivery confirmation,妥投确认,digital-logistics,跨境电商物流,published
+delivered,妥投,digital-logistics,跨境电商物流,published
+delivery notification,投递通知,digital-logistics,跨境电商物流,published
+RTS (Return to Sender),退回发件人(RTS),digital-logistics,跨境电商物流,published
+PUDO,自提代收点(PUDO),digital-logistics,跨境电商物流,published
+Amazon Locker,亚马逊自提柜,digital-logistics,跨境电商物流,published
+address correction fee,地址修正费,digital-logistics,跨境电商物流,published
+remote area,偏远地区,digital-logistics,跨境电商物流,published
+parcel insurance,包裹保险,digital-logistics,跨境电商物流,published
+lost parcel,丢件,digital-logistics,跨境电商物流,published
+damaged parcel,破损件,digital-logistics,跨境电商物流,published
+parcel tracking,包裹追踪,digital-logistics,跨境电商物流,published
+delivery lead time,配送时效,digital-logistics,跨境电商物流,published
+delivery promise,配送承诺,digital-logistics,跨境电商物流,published
+self pickup,自提,digital-logistics,跨境电商物流,published
+first weight,首重,digital-logistics,跨境电商物流,published
+additional weight,续重,digital-logistics,跨境电商物流,published
+material fee,材料费,digital-logistics,跨境电商物流,published
+registration fee,挂号费,digital-logistics,跨境电商物流,published
+oversized parcel,超尺寸包裹,digital-logistics,跨境电商物流,published
+last-mile logistics,尾程物流,digital-logistics,跨境电商物流,published
+courier,快递员,digital-logistics,跨境电商物流,published
+AEO Status,AEO 认证状态,customs,海关制度与协定,published
+AEO Certification,AEO 海关认证,customs,海关制度与协定,published
+AEO Application,AEO 认证申请,customs,海关制度与协定,published
+AEO Certification Revocation,AEO 认证撤销,customs,海关制度与协定,published
+AEO Self-Assessment Questionnaire,AEO 自我评估问卷,customs,海关制度与协定,published
+AEO Internal Control Criteria,AEO 内部控制标准,customs,海关制度与协定,published
+AEO Financial Solvency Criteria,AEO 财务状况标准,customs,海关制度与协定,published
+AEO Compliance Criteria,AEO 守法规范标准,customs,海关制度与协定,published
+AEO Security Criteria,AEO 贸易安全标准,customs,海关制度与协定,published
+AEO Benefits,AEO 便利措施,customs,海关制度与协定,published
+AEO Mutual Recognition Agreement,AEO 互认协定,customs,海关制度与协定,published
+Customs-Trade Partnership Against Terrorism,海关商贸反恐联盟（C-TPAT）,customs,海关制度与协定,published
+Partners in Protection,保护伙伴计划,customs,海关制度与协定,published
+Trusted Trader Program,可信经营者计划,customs,海关制度与协定,published
+Supply Chain Security,供应链安全,customs,海关制度与协定,published
+SAFE Framework of Standards,全球贸易安全与便利标准框架,customs,海关制度与协定,published
+Authorized Supply Chain,授权供应链,customs,海关制度与协定,published
+Customs-Business Partnership,海关与商界伙伴关系,customs,海关制度与协定,published
+Advanced Certification Enterprise,高级认证企业,customs,海关制度与协定,published
+General Certification Enterprise,一般认证企业,customs,海关制度与协定,published
+Dishonest Enterprise List,失信企业名单,customs,海关制度与协定,published
+Reduced Inspection Rate,降低查验比率,customs,海关制度与协定,published
+Three Come and One Supplement,三来一补,customs,海关制度与协定,published
+Enterprise-based Supervision Ledger,以企业为单元的监管账册,customs,海关制度与协定,published
+Handbook Filing,手册设立备案,customs,海关制度与协定,published
+Handbook Alteration,手册变更,customs,海关制度与协定,published
+Ledger Write-off,账册核销,customs,海关制度与协定,published
+Consumption Norm,单耗,customs,海关制度与协定,published
+Standard Consumption Quota,单耗标准,customs,海关制度与协定,published
+Surplus Materials,剩余料件,customs,海关制度与协定,published
+By-products,副产品,customs,海关制度与协定,published
+Bonded Goods,保税货物,customs,海关制度与协定,published
+Special Customs Supervision Area,海关特殊监管区域,customs,海关制度与协定,published
+Global Maintenance Service,全球维修业务,customs,海关制度与协定,published
+Bonded Testing,保税检测,customs,海关制度与协定,published
+Bonded Bunkering,保税燃料油加注,customs,海关制度与协定,published
+Status-based Warehouse Supervision,仓储货物按状态分类监管,customs,海关制度与协定,published
+Inter-zone Goods Transfer,区间流转,customs,海关制度与协定,published
+Cross-district Goods Transfer,跨关区流转,customs,海关制度与协定,published
+Supplementary Duty on Domestic Sales,内销补税,customs,海关制度与协定,published
+Ledger Deposit Account,加工贸易银行保证金台账,customs,海关制度与协定,published
+Free-of-charge Equipment,不作价设备,customs,海关制度与协定,published
+Processing Trade Prohibited Catalog,加工贸易禁止类目录,customs,海关制度与协定,published
+Processing Trade Restricted Catalog,加工贸易限制类目录,customs,海关制度与协定,published
+Finished Goods Export under Handbook,手册项下成品出口,customs,海关制度与协定,published
+Bonded Goods Inventory Verification,保税核查,customs,海关制度与协定,published
+Mid-term Verification,中期核查,customs,海关制度与协定,published
+Re-export of Bonded Goods,保税货物复运出境,customs,海关制度与协定,published
+Preferential Rules of Origin,优惠原产地规则,customs,海关制度与协定,published
+Non-preferential Rules of Origin,非优惠原产地规则,customs,海关制度与协定,published
+Wholly Obtained Goods,完全获得货物,customs,海关制度与协定,published
+Change of Chapter Rule,章改变规则,customs,海关制度与协定,published
+Change of Heading Rule,品目改变规则,customs,海关制度与协定,published
+Change of Tariff Line Rule,税号改变规则,customs,海关制度与协定,published
+Cumulation of Origin,原产地累积,customs,海关制度与协定,published
+Pan-Euro-Mediterranean Cumulation,泛欧地中海累积,customs,海关制度与协定,published
+RCEP Rules of Origin,RCEP 原产地规则,customs,海关制度与协定,published
+RCEP Back-to-back Certificate,RCEP 背对背原产地证书,customs,海关制度与协定,published
+GSP Certificate of Origin,普惠制原产地证书,customs,海关制度与协定,published
+Retroactive Issuance of Certificate,原产地证书补发,customs,海关制度与协定,published
+Post-importation Preference Claim,进口后申请享受协定税率,customs,海关制度与协定,published
+Issuing Authority,原产地证书签证机构,customs,海关制度与协定,published
+Exporter Self-certification,出口商自我声明,customs,海关制度与协定,published
+Registered Exporter System,注册出口商制度（REX）,customs,海关制度与协定,published
+Invoice Declaration,发票声明,customs,海关制度与协定,published
+Non-manipulation Rule,不得加工处理规则,customs,海关制度与协定,published
+Accessories and Tools Rule,附件备件及工具规则,customs,海关制度与协定,published
+Packaging Materials Origin Rule,包装材料原产地规则,customs,海关制度与协定,published
+Set or Assortment Rule,成套货品规则,customs,海关制度与协定,published
+Commingled Materials Rule,混合材料规则,customs,海关制度与协定,published
+Chemical Reaction Rule,化学反应规则,customs,海关制度与协定,published
+Minimum Content Requirement,最低含量要求,customs,海关制度与协定,published
 Bound Tariff,约束关税,customs,海关制度与协定,pending
 Applied Tariff,实施关税,customs,海关制度与协定,pending
 Preferential Tariff Rate,协定优惠税率,customs,海关制度与协定,pending
