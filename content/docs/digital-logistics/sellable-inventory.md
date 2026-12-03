@@ -1,7 +1,7 @@
 ---
 title: "sellable inventory"
 linkTitle: "可售库存"
-date: 2026-12-02
+date: 2026-12-03
 type: docs
 subcategory: "跨境电商物流"
 ---
@@ -10,34 +10,35 @@ subcategory: "跨境电商物流"
 
 ## 定义
 
-可售库存（Sellable Inventory）是指仓库中实际可供客户下单购买并能立即安排出货的商品库存数量。它等于总物理库存减去已被订单锁定、处于质检中或因破损等原因无法销售的部分。
+可售库存（Sellable Inventory）是指仓库中实际可供客户下单购买并能按时发货的商品库存总量。它是总物理库存扣除已售出但未发货、预留、质检中以及损坏滞留等不可用部分后的净库存。
 
 ## 详细说明
 
-- 使用场景：广泛应用于跨境电商仓储、FBA头程备货及第三方海外仓（3PL）库存管理中，帮助卖家实时掌握真实的销售底数。
-- 关键规则或数字：计算公式通常为：可售库存 = 总库存（Total Inventory） - 预留库存（Reserved Inventory，如已下单未付款或待发货） - 损坏/隔离库存（Damaged/Quarantined Inventory）。
-- 实务注意事项：在多平台多店铺铺货时，必须实现库存实时同步，否则极易产生超卖（Overselling）；同时要定期清理滞销品，避免可售库存数据失真。
+- 使用场景：广泛应用于跨境电商仓储、海外仓管理以及第三方物流（3PL）的库存看板中。运营人员依据可售库存数据来决定电商平台的上架数量及促销策略。
+- 关键规则：计算公式通常为：可售库存 = 总物理库存 (Total Physical Inventory) - 锁定库存 (Allocated Inventory) - 损毁/隔离库存 (Damaged/Quarantine Inventory)。
+- 实务注意事项：在多渠道销售（Omnichannel Fulfillment）模式下，必须通过仓储管理系统（WMS）实时同步各平台的可售库存，以防超卖（Overselling）现象导致履约延误或平台罚款。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 可售库存 | Sellable Inventory |
-| 现有库存 / 物理库存 | On-Hand Inventory |
-| 预留库存 | Reserved Inventory |
-| 待检库存 | Quarantined Inventory / Inspection Inventory |
+| 实际库存 / 物理库存 | Physical Inventory |
+| 预留库存 / 锁定库存 | Allocated / Reserved Inventory |
+| 待检库存 / 隔离库存 | Quarantine Inventory |
+| 超卖 | Overselling |
 
 ## 相关术语
 
 - `Safety Stock（安全库存）`
-- `Inventory Turnover（库存周转率）`
-- `Out of Stock（缺货）`
+- `Reorder Point（再订货点）`
 - `Fulfillment Rate（订单满足率）`
+- `Inventory Turnover（库存周转率）`
 
 ## 常见误区
 
-- 认为仓库里堆放的所有货物都是可售库存，忽略了已被锁定的预留库存或残次品。
-- 将“可售库存”与“物理库存”划等号，导致在销售旺季因未扣除在途或待检货物而引发超卖。
+- 误区一：认为仓库里堆放的货物全部都是可售库存。实际上，未完成质检的货物、已被其他订单锁定的库存均不能进行二次销售。
+- 误区二：忽略了虚拟库存与实体库存的差异。若系统未及时扣减已售出商品，会导致可售库存数据失真并引发超卖。
 
 ---
 

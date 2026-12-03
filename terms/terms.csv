@@ -12574,103 +12574,103 @@ local returns,本地退货,digital-logistics,跨境电商物流,published
 overseas warehouse returns,海外仓退货,digital-logistics,跨境电商物流,pending
 return label,退货标签,digital-logistics,跨境电商物流,pending
 prepaid return label,预付退货标签,digital-logistics,跨境电商物流,pending
-return shipping fee,退货运费,digital-logistics,跨境电商物流,pending
-RMA,退货授权(RMA),digital-logistics,跨境电商物流,pending
-return reason code,退货原因代码,digital-logistics,跨境电商物流,pending
-refund without return,退款不退货,digital-logistics,跨境电商物流,pending
-return abuse,退货滥用,digital-logistics,跨境电商物流,pending
-donation processing,捐赠处理,digital-logistics,跨境电商物流,pending
-resale of returns,退货再销售,digital-logistics,跨境电商物流,pending
-eBay Money Back Guarantee,eBay退款保证,digital-logistics,跨境电商物流,pending
-return window,退货期限,digital-logistics,跨境电商物流,pending
-unsellable inventory,不可售库存,digital-logistics,跨境电商物流,pending
-sellable inventory,可售库存,digital-logistics,跨境电商物流,pending
-VOEC,挪威增值税申报制度(VOEC),digital-logistics,跨境电商物流,pending
-EU VAT,欧盟增值税,digital-logistics,跨境电商物流,pending
-UK VAT,英国增值税,digital-logistics,跨境电商物流,pending
-VAT filing,增值税申报,digital-logistics,跨境电商物流,pending
-VAT number,增值税号,digital-logistics,跨境电商物流,pending
-EORI number,欧盟经营者识别号(EORI),digital-logistics,跨境电商物流,pending
-IOR (Importer of Record),进口记录人(IOR),digital-logistics,跨境电商物流,pending
-fiscal representative,税务代表,digital-logistics,跨境电商物流,pending
-tax agent,税务代理,digital-logistics,跨境电商物流,pending
-tax number,税号,digital-logistics,跨境电商物流,pending
-US sales tax,美国销售税,digital-logistics,跨境电商物流,pending
-economic nexus,经济关联(economic nexus),digital-logistics,跨境电商物流,pending
-marketplace facilitator tax,平台代扣代缴税,digital-logistics,跨境电商物流,pending
-withholding tax,预扣税,digital-logistics,跨境电商物流,pending
-USD 800 de minimis,800美元免税额度,digital-logistics,跨境电商物流,pending
-Type 86 entry,86类申报(T86),digital-logistics,跨境电商物流,pending
-reciprocal tariff,对等关税,digital-logistics,跨境电商物流,pending
-destination country clearance,目的国清关,digital-logistics,跨境电商物流,pending
-customs clearance agent,清关代理,digital-logistics,跨境电商物流,pending
-customs detention,海关扣货,digital-logistics,跨境电商物流,pending
-customs confiscation,海关没收,digital-logistics,跨境电商物流,pending
-UKCA marking,英国UKCA认证,digital-logistics,跨境电商物流,pending
-REACH,欧盟化学品注册评估法规(REACH),digital-logistics,跨境电商物流,pending
-FCC certification,美国FCC认证,digital-logistics,跨境电商物流,pending
-CPC certificate,儿童产品证书(CPC),digital-logistics,跨境电商物流,pending
-CPSIA,美国消费品安全改进法案(CPSIA),digital-logistics,跨境电商物流,pending
-Prop 65,加州65号提案(Prop 65),digital-logistics,跨境电商物流,pending
-declaration of conformity,符合性声明,digital-logistics,跨境电商物流,pending
-EPR,生产者责任延伸(EPR),digital-logistics,跨境电商物流,pending
-LUCID,德国包装注册(LUCID),digital-logistics,跨境电商物流,pending
-VerpackG,德国包装法(VerpackG),digital-logistics,跨境电商物流,pending
-EU Battery Regulation,欧盟电池法规,digital-logistics,跨境电商物流,pending
-UK Plastic Packaging Tax,英国塑料包装税,digital-logistics,跨境电商物流,pending
-Triman logo,法国Triman标识,digital-logistics,跨境电商物流,pending
-GDPR,欧盟通用数据保护条例(GDPR),digital-logistics,跨境电商物流,pending
-DAC7,欧盟DAC7指令,digital-logistics,跨境电商物流,pending
-prohibited and restricted items,禁限运物品,digital-logistics,跨境电商物流,pending
-UN38.3,锂电池UN38.3测试,digital-logistics,跨境电商物流,pending
-PI965,锂电池空运包装指令PI965,digital-logistics,跨境电商物流,pending
-PI967,锂电池随货空运指令PI967,digital-logistics,跨境电商物流,pending
-product compliance,产品合规,digital-logistics,跨境电商物流,pending
-labeling compliance,标签合规,digital-logistics,跨境电商物流,pending
-supervision code 9610,监管代码9610(直购进口),digital-logistics,跨境电商物流,pending
-supervision code 1210,监管代码1210(保税备货),digital-logistics,跨境电商物流,pending
-supervision code 1039,监管代码1039(市场采购),digital-logistics,跨境电商物流,pending
-cross-border e-commerce comprehensive pilot zone,跨境电商综合试验区,digital-logistics,跨境电商物流,pending
-last-mile carrier,尾程派送商,digital-logistics,跨境电商物流,pending
-USPS,美国邮政(USPS),digital-logistics,跨境电商物流,pending
-USPS Ground Advantage,USPS经济地面服务,digital-logistics,跨境电商物流,pending
-USPS Priority Mail International,USPS国际优先邮件,digital-logistics,跨境电商物流,pending
-First-Class Package International Service,USPS国际经济小包,digital-logistics,跨境电商物流,pending
-UPS SurePost,UPS电商末端服务(SurePost),digital-logistics,跨境电商物流,pending
-UPS Mail Innovations,UPS邮件创新服务(UMI),digital-logistics,跨境电商物流,pending
-FedEx Ground Economy,联邦快递经济地面服务,digital-logistics,跨境电商物流,pending
-DHL eCommerce,DHL电商物流,digital-logistics,跨境电商物流,pending
-DHL Paket,DHL德国包裹,digital-logistics,跨境电商物流,pending
-DPD,DPD快递,digital-logistics,跨境电商物流,pending
-Evri,Evri快递(原Hermes),digital-logistics,跨境电商物流,pending
-GLS,GLS快递,digital-logistics,跨境电商物流,pending
-Royal Mail,英国皇家邮政,digital-logistics,跨境电商物流,pending
-PostNL,荷兰邮政(PostNL),digital-logistics,跨境电商物流,pending
-La Poste,法国邮政(La Poste),digital-logistics,跨境电商物流,pending
-Colissimo,法国Colissimo包裹服务,digital-logistics,跨境电商物流,pending
-Chronopost,法国Chronopost快递,digital-logistics,跨境电商物流,pending
-Bpost,比利时邮政(Bpost),digital-logistics,跨境电商物流,pending
-PostNord,北欧邮政(PostNord),digital-logistics,跨境电商物流,pending
-Deutsche Post,德国邮政,digital-logistics,跨境电商物流,pending
-Austrian Post,奥地利邮政,digital-logistics,跨境电商物流,pending
-Swiss Post,瑞士邮政,digital-logistics,跨境电商物流,pending
-Correos,西班牙邮政(Correos),digital-logistics,跨境电商物流,pending
-SEUR,西班牙SEUR快递,digital-logistics,跨境电商物流,pending
-Poste Italiane,意大利邮政,digital-logistics,跨境电商物流,pending
-InPost,波兰InPost快递,digital-logistics,跨境电商物流,pending
-Australia Post,澳大利亚邮政,digital-logistics,跨境电商物流,pending
-Canada Post,加拿大邮政,digital-logistics,跨境电商物流,pending
-Purolator,加拿大Purolator快递,digital-logistics,跨境电商物流,pending
-Japan Post,日本邮政,digital-logistics,跨境电商物流,pending
-Yu-Pack,日本邮政包裹(Yu-Pack),digital-logistics,跨境电商物流,pending
-Korea Post,韩国邮政,digital-logistics,跨境电商物流,pending
-iMile,iMile快递,digital-logistics,跨境电商物流,pending
-J&T Express,极兔速递,digital-logistics,跨境电商物流,pending
-Ninja Van,东南亚Ninja Van快递,digital-logistics,跨境电商物流,pending
-Flash Express,泰国Flash快递,digital-logistics,跨境电商物流,pending
-Kerry Express,泰国嘉里快递(Kerry Express),digital-logistics,跨境电商物流,pending
-Best Express,百世快递(东南亚),digital-logistics,跨境电商物流,pending
-JNE,印尼JNE快递,digital-logistics,跨境电商物流,pending
+return shipping fee,退货运费,digital-logistics,跨境电商物流,published
+RMA,退货授权(RMA),digital-logistics,跨境电商物流,published
+return reason code,退货原因代码,digital-logistics,跨境电商物流,published
+refund without return,退款不退货,digital-logistics,跨境电商物流,published
+return abuse,退货滥用,digital-logistics,跨境电商物流,published
+donation processing,捐赠处理,digital-logistics,跨境电商物流,published
+resale of returns,退货再销售,digital-logistics,跨境电商物流,published
+eBay Money Back Guarantee,eBay退款保证,digital-logistics,跨境电商物流,published
+return window,退货期限,digital-logistics,跨境电商物流,published
+unsellable inventory,不可售库存,digital-logistics,跨境电商物流,published
+sellable inventory,可售库存,digital-logistics,跨境电商物流,published
+VOEC,挪威增值税申报制度(VOEC),digital-logistics,跨境电商物流,published
+EU VAT,欧盟增值税,digital-logistics,跨境电商物流,published
+UK VAT,英国增值税,digital-logistics,跨境电商物流,published
+VAT filing,增值税申报,digital-logistics,跨境电商物流,published
+VAT number,增值税号,digital-logistics,跨境电商物流,published
+EORI number,欧盟经营者识别号(EORI),digital-logistics,跨境电商物流,published
+IOR (Importer of Record),进口记录人(IOR),digital-logistics,跨境电商物流,published
+fiscal representative,税务代表,digital-logistics,跨境电商物流,published
+tax agent,税务代理,digital-logistics,跨境电商物流,published
+tax number,税号,digital-logistics,跨境电商物流,published
+US sales tax,美国销售税,digital-logistics,跨境电商物流,published
+economic nexus,经济关联(economic nexus),digital-logistics,跨境电商物流,published
+marketplace facilitator tax,平台代扣代缴税,digital-logistics,跨境电商物流,published
+withholding tax,预扣税,digital-logistics,跨境电商物流,published
+USD 800 de minimis,800美元免税额度,digital-logistics,跨境电商物流,published
+Type 86 entry,86类申报(T86),digital-logistics,跨境电商物流,published
+reciprocal tariff,对等关税,digital-logistics,跨境电商物流,published
+destination country clearance,目的国清关,digital-logistics,跨境电商物流,published
+customs clearance agent,清关代理,digital-logistics,跨境电商物流,published
+customs detention,海关扣货,digital-logistics,跨境电商物流,published
+customs confiscation,海关没收,digital-logistics,跨境电商物流,published
+UKCA marking,英国UKCA认证,digital-logistics,跨境电商物流,published
+REACH,欧盟化学品注册评估法规(REACH),digital-logistics,跨境电商物流,published
+FCC certification,美国FCC认证,digital-logistics,跨境电商物流,published
+CPC certificate,儿童产品证书(CPC),digital-logistics,跨境电商物流,published
+CPSIA,美国消费品安全改进法案(CPSIA),digital-logistics,跨境电商物流,published
+Prop 65,加州65号提案(Prop 65),digital-logistics,跨境电商物流,published
+declaration of conformity,符合性声明,digital-logistics,跨境电商物流,published
+EPR,生产者责任延伸(EPR),digital-logistics,跨境电商物流,published
+LUCID,德国包装注册(LUCID),digital-logistics,跨境电商物流,published
+VerpackG,德国包装法(VerpackG),digital-logistics,跨境电商物流,published
+EU Battery Regulation,欧盟电池法规,digital-logistics,跨境电商物流,published
+UK Plastic Packaging Tax,英国塑料包装税,digital-logistics,跨境电商物流,published
+Triman logo,法国Triman标识,digital-logistics,跨境电商物流,published
+GDPR,欧盟通用数据保护条例(GDPR),digital-logistics,跨境电商物流,published
+DAC7,欧盟DAC7指令,digital-logistics,跨境电商物流,published
+prohibited and restricted items,禁限运物品,digital-logistics,跨境电商物流,published
+UN38.3,锂电池UN38.3测试,digital-logistics,跨境电商物流,published
+PI965,锂电池空运包装指令PI965,digital-logistics,跨境电商物流,published
+PI967,锂电池随货空运指令PI967,digital-logistics,跨境电商物流,published
+product compliance,产品合规,digital-logistics,跨境电商物流,published
+labeling compliance,标签合规,digital-logistics,跨境电商物流,published
+supervision code 9610,监管代码9610(直购进口),digital-logistics,跨境电商物流,published
+supervision code 1210,监管代码1210(保税备货),digital-logistics,跨境电商物流,published
+supervision code 1039,监管代码1039(市场采购),digital-logistics,跨境电商物流,published
+cross-border e-commerce comprehensive pilot zone,跨境电商综合试验区,digital-logistics,跨境电商物流,published
+last-mile carrier,尾程派送商,digital-logistics,跨境电商物流,published
+USPS,美国邮政(USPS),digital-logistics,跨境电商物流,published
+USPS Ground Advantage,USPS经济地面服务,digital-logistics,跨境电商物流,published
+USPS Priority Mail International,USPS国际优先邮件,digital-logistics,跨境电商物流,published
+First-Class Package International Service,USPS国际经济小包,digital-logistics,跨境电商物流,published
+UPS SurePost,UPS电商末端服务(SurePost),digital-logistics,跨境电商物流,published
+UPS Mail Innovations,UPS邮件创新服务(UMI),digital-logistics,跨境电商物流,published
+FedEx Ground Economy,联邦快递经济地面服务,digital-logistics,跨境电商物流,published
+DHL eCommerce,DHL电商物流,digital-logistics,跨境电商物流,published
+DHL Paket,DHL德国包裹,digital-logistics,跨境电商物流,published
+DPD,DPD快递,digital-logistics,跨境电商物流,published
+Evri,Evri快递(原Hermes),digital-logistics,跨境电商物流,published
+GLS,GLS快递,digital-logistics,跨境电商物流,published
+Royal Mail,英国皇家邮政,digital-logistics,跨境电商物流,published
+PostNL,荷兰邮政(PostNL),digital-logistics,跨境电商物流,published
+La Poste,法国邮政(La Poste),digital-logistics,跨境电商物流,published
+Colissimo,法国Colissimo包裹服务,digital-logistics,跨境电商物流,published
+Chronopost,法国Chronopost快递,digital-logistics,跨境电商物流,published
+Bpost,比利时邮政(Bpost),digital-logistics,跨境电商物流,published
+PostNord,北欧邮政(PostNord),digital-logistics,跨境电商物流,published
+Deutsche Post,德国邮政,digital-logistics,跨境电商物流,published
+Austrian Post,奥地利邮政,digital-logistics,跨境电商物流,published
+Swiss Post,瑞士邮政,digital-logistics,跨境电商物流,published
+Correos,西班牙邮政(Correos),digital-logistics,跨境电商物流,published
+SEUR,西班牙SEUR快递,digital-logistics,跨境电商物流,published
+Poste Italiane,意大利邮政,digital-logistics,跨境电商物流,published
+InPost,波兰InPost快递,digital-logistics,跨境电商物流,published
+Australia Post,澳大利亚邮政,digital-logistics,跨境电商物流,published
+Canada Post,加拿大邮政,digital-logistics,跨境电商物流,published
+Purolator,加拿大Purolator快递,digital-logistics,跨境电商物流,published
+Japan Post,日本邮政,digital-logistics,跨境电商物流,published
+Yu-Pack,日本邮政包裹(Yu-Pack),digital-logistics,跨境电商物流,published
+Korea Post,韩国邮政,digital-logistics,跨境电商物流,published
+iMile,iMile快递,digital-logistics,跨境电商物流,published
+J&T Express,极兔速递,digital-logistics,跨境电商物流,published
+Ninja Van,东南亚Ninja Van快递,digital-logistics,跨境电商物流,published
+Flash Express,泰国Flash快递,digital-logistics,跨境电商物流,published
+Kerry Express,泰国嘉里快递(Kerry Express),digital-logistics,跨境电商物流,published
+Best Express,百世快递(东南亚),digital-logistics,跨境电商物流,published
+JNE,印尼JNE快递,digital-logistics,跨境电商物流,published
 Giao Hang Nhanh,越南GHN快递,digital-logistics,跨境电商物流,pending
 Viettel Post,越南军队邮政(Viettel Post),digital-logistics,跨境电商物流,pending
 proof of delivery,签收凭证(POD),digital-logistics,跨境电商物流,pending

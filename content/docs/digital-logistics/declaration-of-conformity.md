@@ -1,7 +1,7 @@
 ---
 title: "declaration of conformity"
 linkTitle: "符合性声明"
-date: 2026-12-02
+date: 2026-12-03
 type: docs
 subcategory: "跨境电商物流"
 ---
@@ -10,34 +10,36 @@ subcategory: "跨境电商物流"
 
 ## 定义
 
-符合性声明（Declaration of Conformity，简称 DoC）是指制造商或其授权代表依法签发的文件，用以证明其产品符合目标市场适用的相关法律法规、安全标准及指令。在国际货运与进出口贸易中，它是海关及监管机构核验产品合规性的核心单证之一。
+符合性声明（Declaration of Conformity，简称 DoC）是由制造商或其授权代表签署的法律文件，用以证明其产品符合适用的欧盟指令、法规或国际标准。在国际货运与外贸实务中，它是海关清关和市场准入的重要合规证明。
 
 ## 详细说明
 
-- 使用场景：主要用于欧盟 CE 认证、美国 FCC 认证等合规准入管理。当货物在进口国海关申报时，监管部门常要求提交 DoC 以证明产品满足电气安全、环保、电磁兼容等强制性要求。
-- 关键规则或数字：DoC 通常基于产品技术文件（Technical Documentation）和测试报告编写。根据不同国家法规，制造商或进口商通常需在产品投放市场后将其存档保存 5 到 10 年不等，以便随时接受监管抽查。
-- 实务注意事项：货代与外贸人员在发货前必须核对 DoC 上的产品型号、批次及标准是否与实际货物及商业发票完全一致，避免因单证不符导致海关扣货或罚款。
+- 使用场景：广泛应用于欧盟 CE 标志涉及的产品，如电子电器、机械设备、医疗器械、玩具等，海关或市场监管部门在进口查验时常要求提供。
+- 关键规则与数字：DoC 必须包含制造商名称、产品型号、适用的标准指令、签署日期及有效签名等核心要素；通常需依据欧盟法规保存技术文件至少 10 年备查。
+- 实务注意事项：货代在订舱和安排出口前，务必提醒发货人核对 DoC 上的产品信息与实际货物、商业发票及装箱单是否完全一致，避免因证书信息不符导致目的港清关延误或扣货。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 符合性声明 | Declaration of Conformity (DoC) |
-| 制造商声明 | Manufacturer's Declaration |
-| CE 符合性声明 | CE Declaration of Conformity |
-| 符合性证明 | Certificate of Conformity (CoC) |
+| CE标志 | CE Marking / CE Mark |
+| 制造商 | Manufacturer |
+| 授权代表 | Authorized Representative |
+| 适用标准 | Applicable Standards |
 
 ## 相关术语
 
-- `CE marking（CE 标志）`
-- `Certificate of Conformity（符合性证书）`
-- `Commercial Invoice（商业发票）`
-- `Technical Documentation（技术文件）`
+- CE Marking（CE标志）
+- Certificate of Conformity（符合性证书）
+- Type Approval（型式批准）
+- Technical File（技术文件）
+- Customs Clearance（海关清关）
 
 ## 常见误区
 
-- 误区一：认为符合性声明（DoC）就是第三方检测机构出具的检测报告。实际上，DoC 是制造商或进口商自己签署的法律文件，检测报告只是支撑该声明的依据之一。
-- 误区二：认为所有国际货物都需要 DoC。该文件主要针对电子电器、医疗器械、玩具等受强标（CE/FCC等）监管的产品，普通普货通常无需此单证。
+- 误认为 DoC 是第三方检测机构出具的证书，实际上它是由制造商自行签发的自我声明文件。
+- 认为只要有 DoC 就不需要提供第三方测试报告，海关或监管机构在必要时仍有权要求企业出具原始的检测数据以供核实。
 
 ---
 
