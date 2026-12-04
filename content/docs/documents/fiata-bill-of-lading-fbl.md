@@ -1,7 +1,7 @@
 ---
 title: "FIATA Bill of Lading (FBL)"
 linkTitle: "FIATA多式联运提单"
-date: 2026-12-03
+date: 2026-12-04
 type: docs
 subcategory: "单证与合规"
 ---
@@ -10,34 +10,34 @@ subcategory: "单证与合规"
 
 ## 定义
 
-FIATA Bill of Lading（简称 FBL，中文通常译为 FIATA多式联运提单）是由国际货运代理协会联合会（FIATA）统一制定的、可用于全程多式联运的Negotiable（可转让）提单。它兼具货物收据、运输合同证明以及物权凭证的属性，是国际货运代理作为承运人身份签发的重要单证。
+FIATA Bill of Lading (FBL) 意为 FIATA多式联运提单，是由国际货运代理协会联合会（FIATA）制定的、专为货运代理作为多式联运经营人（MTO）使用的可转让综合运输单据。它兼具货物收据、运输契约证明和物权凭证的功能，在国际贸易和物流中享有极高的权威性。
 
 ## 详细说明
 
-- 使用场景：主要适用于门到门或点到点的国际多式联运业务，当货代不以纯代理身份、而是以承运人（NVOCC）身份对全程运输负责时签发。
-- 关键规则或数字：FBL 严格遵循国际商会（ICC）与 FIATA 制定的标准条件，其条款通常符合联合国贸易法委员会（UNCITRAL）关于多式联运货运单据的规定；作为物权凭证，它通常要求全套正本（一般为三份）交齐方可提货。
-- 实务注意事项：签发 FBL 的货代必须具备相应的资质并购买了责任险，因为货代需对全航程中各区段的承运人行为承担无可推卸的履约责任；同时，缮制时必须准确描述货物并确保背书规范。
+- 使用场景：主要适用于跨越海运、陆运、空运及铁路等两种或以上不同运输方式的多式联运业务，特别是由货运代理作为主运承运人统一揽货并签发全程单据的情况。
+- 关键规则：FBL 遵循联合国贸易和发展会议（UNCTAD）与 ICC 制定的多式联运规则。货代作为签约承运人，对全程运输（包括各区段分包承运人）承担严格的责任限制和赔偿义务。
+- 实务注意事项：只有获得 FIATA 成员资格并经国家协会批准的货运代理，才有权印刷和签发正本 FBL；从业者在填制时必须准确核对货物描述、装运地及目的地，避免因单证瑕疵导致银行拒付信用证。
 
 ## 中英对照
 
-| 英文表达 | 中文翻译 |
+| 中文表达 | 英文表达 |
 | :--- | :--- |
-| FIATA Bill of Lading (FBL) | FIATA多式联运提单 |
-| Multimodal Transport Operator (MTO) | 多式联运经营人 |
-| Negotiable Transport Document | 可转让运输单据 |
-| FIATA Multimodal Transport Bill of Lading Conditions | FIATA多式联运提单条款 |
+| FIATA多式联运提单 | FIATA Bill of Lading (FBL) |
+| 多式联运经营人 | Multimodal Transport Operator (MTO) |
+| 货运代理电子提单 | FIATA Multimodal Transport Waybill (FWB) |
+| 协商银行 | Negotiating Bank |
 
 ## 相关术语
 
-- FIATA Forwarders Certificate of Receipt (FCR)（FIATA货运代理收货证明）
+- FIATA Multimodal Transport Waybill (FWB)（FIATA多式联运货运单）
 - Multimodal Transport Bill of Lading (MTBL)（多式联运提单）
-- Non-Vessel Operating Common Carrier (NVOCC)（无船承运人）
 - House Bill of Lading (HBL)（货代提单）
+- FIATA Forwarders Certificate of Receipt (FCR)（FIATA货运代理收货证明）
 
 ## 常见误区
 
-- 认为 FBL 只是普通的货物收据：实际上 FBL 是严格的物权凭证和可转让单据，具有法律效力，持单人享有对货物的控制权。
-- 混淆了 FBL 与 FCR 的性质：FBL 是承运人提单且可转让，而 FCR 仅证明货代已收到货物且通常是不可转让的。
+- 误区一：认为 FBL 只能用于海运。实际上它专门用于多式联运，并不限定必须包含海运区段。
+- 误区二：认为所有货代都可以随意打印和签发 FBL。只有符合资质认证的 FIATA 成员货代才能合法使用带防伪标志的正本 FBL。
 
 ---
 

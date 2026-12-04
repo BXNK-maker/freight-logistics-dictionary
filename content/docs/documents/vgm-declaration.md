@@ -1,7 +1,7 @@
 ---
 title: "VGM Declaration"
 linkTitle: "VGM申报"
-date: 2026-12-03
+date: 2026-12-04
 type: docs
 subcategory: "单证与合规"
 ---
@@ -10,34 +10,36 @@ subcategory: "单证与合规"
 
 ## 定义
 
-VGM申报（Verified Gross Mass Declaration，即核实载货容器总重申报）是指托运人或其授权代表在集装箱装船前，向承运人及港口经营人提交经合法方式核实的集装箱总重量信息的正式程序。它是国际海事组织（IMO）为保障船舶和船员航行安全而强制执行的标准作业环节。
+VGM申报（Verified Gross Mass Declaration，即核实载货容器总重申报）是指托运人在货物装船前，对其交付给承运人的集装箱总重量进行称重并出具正式声明的法定程序。该规定旨在确保船舶配载安全，防止因超载或重量数据不实导致的安全事故。
 
 ## 详细说明
 
-- 使用场景：所有出口集装箱在交付给船舶装载之前，托运人必须完成VGM申报，无此凭证的集装箱不得装船。
-- 关键规则与数字：VGM总重量包含货物重量、包装材料、托盘、衬垫以及集装箱本身的皮重。计算方法有两种：方法一为整箱过磅（称重），方法二为累加货物及相关辅料重量再加上箱皮重。各港口对误差范围有严格规定，超重或未申报将面临延误及罚款。
-- 实务注意事项：托运人应在船公司规定的截VGM时间（Closing Time）前提交数据，数据可由电子数据交换（EDI）或纸质文件传输，签名必须清晰且具备法律效力。
+- 使用场景：适用于所有出口海运集装箱货物，在集装箱进入码头堆场或装船前必须完成。
+- 关键规则或数字：计算公式为“货物净重 + 包装及加固材料重量 + 集装箱皮重”。允许采用两种称重方法：方法一是整箱称重，方法二是累加货物、托盘、包装及箱体皮重。国际海事组织（IMO）规定重量误差不得超过正负5%或1吨（取其较小值）。
+- 实务注意事项：托运人通常需在船公司规定的截VGM时间（Closing Time）前通过EDI或码头系统提交。若未按时申报，集装箱将无法进港或装船，由此产生的滞箱费、移箱费及改港费均由托运人承担。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 核实载货容器总重 | Verified Gross Mass (VGM) |
-| 截VGM时间 | Closing Time for VGM |
-| 衡器称重法（方法一）| Method No. 1 (Weighing) |
-| 计算称重法（方法二）| Method No. 2 (Calculation) |
+| VGM申报 | VGM Declaration |
+| 核实总重 | Verified Gross Mass (VGM) |
+| 称重方法一 | Method 1 (Weighing the packed container) |
+| 称重方法二 | Method 2 (Weighing all contents and container tare) |
+| 截VGM时间 | VGM Closing Time / Cut-off Time |
 
 ## 相关术语
 
 - `SOLAS Convention（国际海上人命安全公约）`
+- `Container Tare Weight（集装箱皮重）`
+- `Shipper（托运人）`
 - `Gross Mass（毛重）`
-- `Tare Weight（皮重）`
-- `Container Weight Verification（集装箱重量验证）`
+- `Terminal Receipt（场站收据）`
 
 ## 常见误区
 
-- 误以为VGM申报只需填写舱单上的货物重量，忽略了集装箱本身的皮重及包装辅料重量。
-- 认为VGM由船代代劳，托运人无需承担法律责任，实际上提供准确VGM是托运人的法定责任。
+- 误认为VGM重量只需要估算即可，忽略了必须通过合法校准的衡器进行实际称重的法律要求。
+- 混淆了提单（B/L）上记载的货物毛重与VGM集装箱总重，导致因未计入集装箱箱体皮重而数据错误。
 
 ---
 

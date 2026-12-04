@@ -1,7 +1,7 @@
 ---
 title: "e-Filing"
 linkTitle: "电子递交"
-date: 2026-12-03
+date: 2026-12-04
 type: docs
 subcategory: "单证与合规"
 ---
@@ -10,34 +10,34 @@ subcategory: "单证与合规"
 
 ## 定义
 
-e-Filing（Electronic Filing，电子递交）是指货运代理人、进出口企业或报关行通过政府海关、港口或相关监管机构的在线数字化平台，以电子化数据形式传输通关及运输单证的行为。它是现代国际物流无纸化通关的核心环节，大幅提升了单据流转效率并降低了人工成本。
+e-Filing（Electronic Filing，电子递交）是指货运代理、进出口企业或报关行通过互联网等电子化渠道，将海关、港口、税务或检验检疫所需的申报数据和单证传输给相关主管当局或运营机构的操作方式。它取代了传统的纸质人工递交，是现代国际物流实现无纸化贸易和关务自动化的核心环节。
 
 ## 详细说明
 
-- 使用场景：主要应用于海关进出口报关申报、检验检疫申请、原产地证申领、舱单传输以及港口码头费用结算等环节。
-- 关键规则与特点：海关及相关监管部门通常设定有严格的电子数据标准（如XML、EDI格式），申报数据必须与实际商业单据（如商业发票、装箱单、提单）保持一致，且系统通常具备7×24小时自动接收与回执功能。
-- 实务注意事项：提交前务必仔细核对HS编码、货重及价值等核心数据，避免因录入错误导致电子审单未过而被海关人工布控查验；同时应妥善保管系统的电子回执（如放行通知书），作为货物提离或装运的凭证。
+- 使用场景：广泛应用于海关进出口报关单预录入、舱单传输、原产地证书申请、退税单证提交以及港口码头（EDI）集装箱进出闸申报等环节。
+- 关键规则与要求：报关数据必须符合海关总署或目的地国家海关的电子数据交换（EDI）标准结构；所有通过e-Filing提交的电子数据通常需要加盖企业电子印章或使用数字签名（CA证书），以确保法律效力。
+- 实务注意事项：提交前必须严格核对商业发票、装箱单与实际货物的匹配性；虽然实现了电子化，但海关或相关部门仍可能要求留存纸质原件备查，企业需按规定妥善归档。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 电子递交 / 电子申报 | e-Filing / Electronic Filing |
-| 电子数据交换 | EDI (Electronic Data Interchange) |
-| 单一窗口 | Single Window |
-| 电子审单 | e-Checking / Electronic Document Review |
+| 电子递交 | e-Filing (Electronic Filing) |
+| 电子数据交换 | Electronic Data Interchange (EDI) |
+| 报关单预录入 | Pre-entry / Customs Declaration e-Filing |
+| 单证无纸化 | Paperless Documentation |
 
 ## 相关术语
 
-- EDI (Electronic Data Interchange，电子数据交换)
-- Single Window (单一窗口)
-- Customs Declaration (海关申报)
-- Paperless Customs Clearance (无纸化通关)
+- Customs Declaration（海关申报）
+- Electronic Data Interchange (EDI)（电子数据交换）
+- Single Window（单一窗口）
+- Paperless Customs Clearance（无纸化通关）
 
 ## 常见误区
 
-- 认为e-Filing就是简单地把纸质文件拍照或扫描成PDF发送给海关。实际上，它通常指将结构化数据通过专用系统接口直接录入并传输给监管部门。
-- 误以为电子递交完成后就可以立即安排提货或装船，忽略了系统返回正式“放行”状态（Release/Customs Clearance）才是合规操作的前提。
+- 误认为e-Filing就是发电子邮件：实际上，e-Filing是通过特定的API、官方申报系统或专业EDI平台进行结构化数据传输，而不是简单地发邮件传扫描件。
+- 误认为电子递交后不需要承担单证审核责任：虽然流程简化了，但虚报、瞒报依然会被系统拦截或事后稽查，企业仍需对传输数据的真实性承担全部法律责任。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Harbin Inland Port"
 linkTitle: "哈尔滨内陆港"
-date: 2026-12-03
+date: 2026-12-04
 type: docs
 subcategory: "干港与内陆港"
 ---
@@ -9,8 +9,33 @@ subcategory: "干港与内陆港"
 > 📖 分类：**运输** / 干港与内陆港　｜　Harbin Inland Port = 哈尔滨内陆港
 
 ## 定义
+哈尔滨内陆港（Harbin Inland Port）是指设在哈尔滨内陆地区的物流枢纽节点，具备海关监管、报关报检、货物集散及仓储等口岸功能。它将沿海港口的通关和物流服务延伸至内陆，方便腹地企业直接办理进出口货物交接。
 
-哈尔滨内陆港（Harbin Inland Port）是指设在黑龙江省哈尔滨市、具备海
+## 详细说明
+- 使用场景：适用于黑龙江及周边地区的外贸企业进行进出口货物集拼、报关和转关运输，特别是通过中欧班列开展对俄及对欧贸易。
+- 关键规则或数字：内陆港通常与大连港、营口港等沿海口岸实现“港口后方化”联动，推行“一次申报、一次查验、一次放行”的通关模式，大幅压缩物流时间和通关成本。
+- 实务注意事项：货物在哈尔滨内陆港办结海关手续后，常以铁海联运或铁路直通运输方式运至沿海或边境口岸出境，发货人需准确掌握转关运输的时效和舱位衔接。
+
+## 中英对照
+
+| 中文表达 | 英文表达 |
+| :--- | :--- |
+| 哈尔滨内陆港 | Harbin Inland Port |
+| 内陆开放口岸 | Inland Open Port |
+| 海关监管场所 | Customs Supervised Workplace |
+| 铁海联运 | Rail-Sea Intermodal Transport |
+| 转关运输 | Customs Transit |
+
+## 相关术语
+- `Dry Port（无水港）`
+- `Bonded Logistics Center（保税物流中心）`
+- `Customs Supervision Zone（海关监管区）`
+- `China-Europe Railway Express（中欧班列）`
+- `Multimodal Transport（多式联运）`
+
+## 常见误区
+- 误认为内陆港可以替代所有沿海港口功能：内陆港不具备船舶靠泊和装卸作业能力，其实质是口岸功能的内陆延伸。
+- 混淆内陆港与普通物流仓库：内陆港必须设有海关监管设施，具备口岸通关和查验资质，而普通仓库不具备此类法定功能。
 
 ---
 

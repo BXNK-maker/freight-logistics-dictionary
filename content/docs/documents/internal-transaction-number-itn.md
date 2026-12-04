@@ -1,7 +1,7 @@
 ---
 title: "Internal Transaction Number (ITN)"
 linkTitle: "内部交易编号"
-date: 2026-12-03
+date: 2026-12-04
 type: docs
 subcategory: "单证与合规"
 ---
@@ -9,37 +9,31 @@ subcategory: "单证与合规"
 > 📖 分类：**单证** / 单证与合规　｜　Internal Transaction Number (ITN) = 内部交易编号
 
 ## 定义
-
-Internal Transaction Number（简称 ITN，中文通常译为“内部交易编号”）是美国人口普查局（U.S. Census Bureau）的自动化出口系统（AES）在成功接受并处理电子出口信息（EEI）后，系统自动生成的一个确认编号。它是证明该票货物已合法向美国海关及边境保护局（CBP）申报出口的重要凭证。
+Internal Transaction Number (ITN，内部交易编号) 是指在美国出口申报过程中，通过自动化出口系统（AES）成功提交出口信息后，系统自动生成的唯一确认编号。该编号用于证明发货人已依法向美国人口普查局和海关与边境保护局完成了合规的出口申报。
 
 ## 详细说明
-
-- 使用场景：ITN 主要用于美国境内的出口货物。当货值超过 2,500 美元，或者货物涉及需要出口许可证的情形时，发货人（或其指定的货代/报关行）必须通过 AES 提交出口申报，系统随后会返回一个 ITN。
-- 关键规则或数字：ITN 通常以字母“A”开头，后面跟有一串数字和日期代码。在没有获得 ITN 或相应的豁免/排除代码之前，承运人（如船公司或航空公司）不得装载货物，否则将面临美国政府的高额罚款。
-- 实务注意事项：货代在安排美国出口订舱和制作提单（B/L）时，通常被要求在规定时间内将 ITN 录入系统或显示在货运单据上。如果因为数据错误导致申报被拒，必须及时修改并重新获取有效的 ITN。
+- 使用场景：主要用于美国出口货物的合规监管。当货物价值超过2,500美元，或需要特定出口许可证时，发货人或其指定的货代必须在AES中提交申报并获取ITN。
+- 关键规则与数字：ITN通常以字母“X”开头，后跟年月日及流水号（例如：X20231015123456）。在舱单传输和海关放行前，承运人或货代必须将此编号录入系统，否则货物将无法合法离境。
+- 实务注意事项：若无需申报（如低价值或特定豁免货物），则需在单据中注明免除申报的原因代码（Exemption Legend），而不是随意编造ITN。
 
 ## 中英对照
 
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文翻译 |
 | :--- | :--- |
-| 内部交易编号 | Internal Transaction Number (ITN) |
-| 自动化出口系统 | Automated Export System (AES) |
-| 电子出口信息 | Electronic Export Information (EEI) |
-| 出口申报 | Export Declaration |
-| 出口许可证 | Export License |
+| Internal Transaction Number (ITN) | 内部交易编号 |
+| Automated Export System (AES) | 自动化出口系统 |
+| Electronic Export Information (EEI) | 电子出口信息 |
+| Export License Exemption | 出口许可证豁免 |
 
 ## 相关术语
-
-- Automated Export System (AES)（自动化出口系统）
-- Electronic Export Information (EEI)（电子出口信息）
-- Destination Control Statement (DCS)（目的地控制声明）
-- Export Control Classification Number (ECCN)（出口管制分类编号）
-- Shipper's Export Declaration (SED)（发货人出口申报单）
+- Automated Export System（自动化出口系统）
+- Electronic Export Information（电子出口信息）
+- Customs-Trade Partnership Against Terrorism（海关商贸反恐伙伴计划）
+- Shippers Export Declaration（出口商申报单）
 
 ## 常见误区
-
-- 误区一：认为 ITN 是由美国海关（CBP）直接签发的。实际上，ITN 是由美国人口普查局的 AES 系统生成的，尽管它服务于海关的监管需要。
-- 误区二：认为所有从美国出口的货物都需要 ITN。只有当货值达到规定标准（如单项商品超过 2500 美元）或涉及管制物品时才需要申报获取 ITN，低值货物或特定情况可享受豁免。
+- 误区一：认为ITN就是海关的放行密码。实际上，ITN仅代表“出口信息已成功提交申报”，并不等同于货物已经获得了海关的最终放行。
+- 误区二：认为所有美国出口货物都需要ITN。价值在2,500美元以下且无须许可证的普通商业货物通常可以免除EEI申报，因此并不强制要求ITN。
 
 ---
 

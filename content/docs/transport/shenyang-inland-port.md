@@ -1,7 +1,7 @@
 ---
 title: "Shenyang Inland Port"
 linkTitle: "沈阳内陆港"
-date: 2026-12-03
+date: 2026-12-04
 type: docs
 subcategory: "干港与内陆港"
 ---
@@ -9,31 +9,7 @@ subcategory: "干港与内陆港"
 > 📖 分类：**运输** / 干港与内陆港　｜　Shenyang Inland Port = 沈阳内陆港
 
 ## 定义
-沈阳内陆港（Shenyang Inland Port）是指设在沈阳内陆地区的物流枢纽节点，本质上是海港功能向内陆的延伸。它在属地直接办理报关、报检、订舱及签发提单等口岸业务，使内陆企业能够在家门口享受与沿海港口同等的通关和服务。
-
-## 详细说明
-- 使用场景：适用于东北地区开展进出口贸易的企业，特别是重型机械、汽车零部件、农产品等货物的属地化集散与通关。
-- 关键规则与运作：依托海关特殊监管区或保税物流中心，实现“一次申报、一次查验、一次放行”；常与大连港、营口港等沿海大港联动，通过海铁联运实现无缝衔接。
-- 实务注意事项：需提前确认货物是否属于内陆港海关的查验和受理范围；关注铁海联运班列的班期及截单时间，避免因内陆段运输延误错过沿海大船。
-
-## 中英对照
-
-| 中文表达 | 英文表达 |
-| :--- | :--- |
-| 沈阳内陆港 | Shenyang Inland Port |
-| 海铁联运 | Sea-Rail Intermodal Transportation |
-| 属地报关 | Declaration at Origin / Local Customs Clearance |
-| 陆锁港 | Dry Port |
-
-## 相关术语
-- Dry Port（无水港/内陆港）
-- Intermodal Transport（多式联运）
-- Customs Supervision Zone（海关监管区）
-- Through Bill of Lading（全程提单）
-
-## 常见误区
-- 误认为内陆港可以停靠远洋货轮，实际上它不具备水路运输功能，主要依靠铁路和公路与沿海港口相连。
-- 认为内陆港只能做内贸物流，实际上它具备完整的进出口国际口岸功能，可直接办理国际货物的海关业务。
+沈阳内陆港（Shenyang Inland Port）是指设在沈阳内陆地区的物流枢纽，它将海港
 
 ---
 
