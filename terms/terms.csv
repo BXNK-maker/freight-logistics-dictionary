@@ -12968,10 +12968,10 @@ Full Inspection,全面检验,documents,单证与合规,published
 Inspection Notice,海关查验通知,documents,单证与合规,published
 X-Ray Inspection,X光机查验,documents,单证与合规,published
 ATA Issuing Association,ATA单证册出证机构,documents,单证与合规,published
-ATA Guarantee Chain,ATA国际担保链,documents,单证与合规,pending
-Guaranteeing Association,担保协会,documents,单证与合规,pending
-General List,货物总清单,documents,单证与合规,pending
-Carnet Counterfoil,单证册存根,documents,单证与合规,pending
+ATA Guarantee Chain,ATA国际担保链,documents,单证与合规,published
+Guaranteeing Association,担保协会,documents,单证与合规,published
+General List,货物总清单,documents,单证与合规,published
+Carnet Counterfoil,单证册存根,documents,单证与合规,published
 Carnet Replacement,单证册补发,documents,单证与合规,published
 Carnet Claim,单证册索赔,documents,单证与合规,published
 Temporary Exportation,暂时出口,documents,单证与合规,published
@@ -13068,102 +13068,102 @@ Luobei Port,萝北口岸,transport,干港与内陆港,published
 Suibin Port,绥滨口岸,transport,干港与内陆港,published
 Mishan Port,密山口岸,transport,干港与内陆港,published
 Hulin Port,虎林口岸,transport,干港与内陆港,published
-Raohe Port,饶河口岸,transport,干港与内陆港,pending
-Dongning Port,东宁口岸,transport,干港与内陆港,pending
-Hunchun Port,珲春口岸,transport,干港与内陆港,pending
-Quanhe Port,圈河口岸,transport,干港与内陆港,pending
-Ji'an Port,集安口岸,transport,干港与内陆港,pending
-Kaishantun Port,开山屯口岸,transport,干港与内陆港,pending
-Sanhe Port,三合口岸,transport,干港与内陆港,pending
-Nanping Port,南坪口岸,transport,干港与内陆港,pending
-Changbai Port,长白口岸,transport,干港与内陆港,pending
-Linjiang Port,临江口岸,transport,干港与内陆港,pending
-Youyiguan Port (Friendship Pass),友谊关口岸,transport,干港与内陆港,pending
-Dongxing Port,东兴口岸,transport,干港与内陆港,pending
-Shuikou Port,水口口岸,transport,干港与内陆港,pending
-Longbang Port,龙邦口岸,transport,干港与内陆港,pending
-Aidian Port,爱店口岸,transport,干港与内陆港,pending
-Mohan Port,磨憨口岸,transport,干港与内陆港,pending
-Ruili Port,瑞丽口岸,transport,干港与内陆港,pending
-Hekou Port,河口口岸,transport,干港与内陆港,pending
-Tianbao Port,天保口岸,transport,干港与内陆港,pending
-Tianpeng Port,田蓬口岸,transport,干港与内陆港,pending
-Houqiao Port,猴桥口岸,transport,干港与内陆港,pending
-Daluo Port,打洛口岸,transport,干港与内陆港,pending
-Qingshuihe Port,孟定清水河口岸,transport,干港与内陆港,pending
-Yadong Port,亚东口岸,transport,干港与内陆港,pending
-Zhangmu Port,樟木口岸,transport,干港与内陆港,pending
-Gyirong Port,吉隆口岸,transport,干港与内陆港,pending
-Pulan Port,普兰口岸,transport,干港与内陆港,pending
-Almaty Railway Hub,阿拉木图铁路枢纽,transport,干港与内陆港,pending
-Khorgos Gateway Dry Port (Kazakhstan),霍尔果斯东门干港（哈萨克斯坦）,transport,干港与内陆港,pending
-Altynkol Railway Station,阿尔滕科尔铁路站,transport,干港与内陆港,pending
-Astana Railway Terminal,阿斯塔纳铁路货运站,transport,干港与内陆港,pending
-Shymkent Railway Terminal,奇姆肯特铁路货运站,transport,干港与内陆港,pending
-Karaganda Railway Terminal,卡拉干达铁路货运站,transport,干港与内陆港,pending
-Kostanay Railway Terminal,科斯塔奈铁路货运站,transport,干港与内陆港,pending
-Pavlodar Railway Terminal,巴甫洛达尔铁路货运站,transport,干港与内陆港,pending
-Semey Railway Terminal,塞梅伊铁路货运站,transport,干港与内陆港,pending
-Aktobe Railway Terminal,阿克托别铁路货运站,transport,干港与内陆港,pending
-Atyrau Railway Terminal,阿特劳铁路货运站,transport,干港与内陆港,pending
-Turkistan Railway Terminal,突厥斯坦铁路货运站,transport,干港与内陆港,pending
-Tashkent Chukursay ICD,塔什干丘库尔赛内陆集装箱堆场,transport,干港与内陆港,pending
-Navoi Logistics Center,纳沃伊物流中心,transport,干港与内陆港,pending
-Angren ICD,安格连内陆集装箱堆场,transport,干港与内陆港,pending
-Termez Cargo Terminal,铁尔梅兹货运站,transport,干港与内陆港,pending
-Samarkand ICD,撒马尔罕内陆集装箱堆场,transport,干港与内陆港,pending
-Bukhara ICD,布哈拉内陆集装箱堆场,transport,干港与内陆港,pending
-Mary Railway Terminal,马雷铁路货运站,transport,干港与内陆港,pending
-Turkmenabat Railway Terminal,土库曼纳巴德铁路货运站,transport,干港与内陆港,pending
-Khujand Railway Terminal,苦盏铁路货运站,transport,干港与内陆港,pending
-Duisburg Intermodal Terminal (DIT),杜伊斯堡多式联运码头,transport,干港与内陆港,pending
-Logport Duisburg,杜伊斯堡洛格波特物流园区,transport,干港与内陆港,pending
-Ruhr Rail Terminal (RRT),鲁尔铁路码头,transport,干港与内陆港,pending
-Neuss Hafen,诺伊斯港,transport,干港与内陆港,pending
-Cologne Niehl Terminal,科隆尼尔码头,transport,干港与内陆港,pending
-Cologne Gereon Terminal,科隆格雷翁码头,transport,干港与内陆港,pending
-Bonn Port,波恩港,transport,干港与内陆港,pending
-Düsseldorf Port,杜塞尔多夫港,transport,干港与内陆港,pending
-Leverkusen Port,勒沃库森港,transport,干港与内陆港,pending
-Wesseling Port,韦瑟林港,transport,干港与内陆港,pending
-Krefeld Port,克雷费尔德港,transport,干港与内陆港,pending
-Mülheim Port,米尔海姆港,transport,干港与内陆港,pending
-Gelsenkirchen Port,盖尔森基兴港,transport,干港与内陆港,pending
-Hamm Port,哈姆港,transport,干港与内陆港,pending
-Dortmund Port,多特蒙德港,transport,干港与内陆港,pending
-Hagen Port,哈根港,transport,干港与内陆港,pending
-Datteln Terminal,达特尔恩码头,transport,干港与内陆港,pending
-Wesel Port,韦塞尔港,transport,干港与内陆港,pending
-Emmerich Port,埃梅里希港,transport,干港与内陆港,pending
-Rheinberg-Orsoy Port,莱茵贝格奥尔索伊港,transport,干港与内陆港,pending
-Kaiserslautern Rail Terminal,凯泽斯劳滕铁路码头,transport,干港与内陆港,pending
-Ludwigshafen Port,路德维希港,transport,干港与内陆港,pending
-Mannheim Port,曼海姆港,transport,干港与内陆港,pending
-Karlsruhe Port,卡尔斯鲁厄港,transport,干港与内陆港,pending
-Heilbronn Port,海尔布隆港,transport,干港与内陆港,pending
-Stuttgart Neckar Port,斯图加特内卡港,transport,干港与内陆港,pending
-Germersheim Port,格默斯海姆港,transport,干港与内陆港,pending
-Koblenz Port,科布伦茨港,transport,干港与内陆港,pending
-Trier Port,特里尔港,transport,干港与内陆港,pending
-Frankfurt Osthafen,法兰克福东港,transport,干港与内陆港,pending
-Frankfurt Griesheim Terminal,法兰克福格里塞姆码头,transport,干港与内陆港,pending
-Mainz Port,美因茨港,transport,干港与内陆港,pending
-Aschaffenburg Port,阿沙芬堡港,transport,干港与内陆港,pending
-Würzburg Port,维尔茨堡港,transport,干港与内陆港,pending
-Bamberg Port,班贝格港,transport,干港与内陆港,pending
-Nürnberg Hafen,纽伦堡港,transport,干港与内陆港,pending
-Regensburg Port,雷根斯堡港,transport,干港与内陆港,pending
-Passau Port,帕绍港,transport,干港与内陆港,pending
-Straubing Port,施特劳宾港,transport,干港与内陆港,pending
-Deggendorf Port,代根多夫港,transport,干港与内陆港,pending
-Hannover-Lehrte Terminal,汉诺威莱尔特码头,transport,干港与内陆港,pending
-Magdeburg Rothensee Terminal,马格德堡罗滕塞码头,transport,干港与内陆港,pending
-Halle Terminal,哈勒码头,transport,干港与内陆港,pending
-Leipzig Plaußig Terminal,莱比锡普劳西希码头,transport,干港与内陆港,pending
-Gera Terminal,格拉码头,transport,干港与内陆港,pending
-Erfurt Terminal,埃尔福特码头,transport,干港与内陆港,pending
-Riesa Terminal,里萨码头,transport,干港与内陆港,pending
-Chemnitz Terminal,开姆尼茨码头,transport,干港与内陆港,pending
+Raohe Port,饶河口岸,transport,干港与内陆港,published
+Dongning Port,东宁口岸,transport,干港与内陆港,published
+Hunchun Port,珲春口岸,transport,干港与内陆港,published
+Quanhe Port,圈河口岸,transport,干港与内陆港,published
+Ji'an Port,集安口岸,transport,干港与内陆港,published
+Kaishantun Port,开山屯口岸,transport,干港与内陆港,published
+Sanhe Port,三合口岸,transport,干港与内陆港,published
+Nanping Port,南坪口岸,transport,干港与内陆港,published
+Changbai Port,长白口岸,transport,干港与内陆港,published
+Linjiang Port,临江口岸,transport,干港与内陆港,published
+Youyiguan Port (Friendship Pass),友谊关口岸,transport,干港与内陆港,published
+Dongxing Port,东兴口岸,transport,干港与内陆港,published
+Shuikou Port,水口口岸,transport,干港与内陆港,published
+Longbang Port,龙邦口岸,transport,干港与内陆港,published
+Aidian Port,爱店口岸,transport,干港与内陆港,published
+Mohan Port,磨憨口岸,transport,干港与内陆港,published
+Ruili Port,瑞丽口岸,transport,干港与内陆港,published
+Hekou Port,河口口岸,transport,干港与内陆港,published
+Tianbao Port,天保口岸,transport,干港与内陆港,published
+Tianpeng Port,田蓬口岸,transport,干港与内陆港,published
+Houqiao Port,猴桥口岸,transport,干港与内陆港,published
+Daluo Port,打洛口岸,transport,干港与内陆港,published
+Qingshuihe Port,孟定清水河口岸,transport,干港与内陆港,published
+Yadong Port,亚东口岸,transport,干港与内陆港,published
+Zhangmu Port,樟木口岸,transport,干港与内陆港,published
+Gyirong Port,吉隆口岸,transport,干港与内陆港,published
+Pulan Port,普兰口岸,transport,干港与内陆港,published
+Almaty Railway Hub,阿拉木图铁路枢纽,transport,干港与内陆港,published
+Khorgos Gateway Dry Port (Kazakhstan),霍尔果斯东门干港（哈萨克斯坦）,transport,干港与内陆港,published
+Altynkol Railway Station,阿尔滕科尔铁路站,transport,干港与内陆港,published
+Astana Railway Terminal,阿斯塔纳铁路货运站,transport,干港与内陆港,published
+Shymkent Railway Terminal,奇姆肯特铁路货运站,transport,干港与内陆港,published
+Karaganda Railway Terminal,卡拉干达铁路货运站,transport,干港与内陆港,published
+Kostanay Railway Terminal,科斯塔奈铁路货运站,transport,干港与内陆港,published
+Pavlodar Railway Terminal,巴甫洛达尔铁路货运站,transport,干港与内陆港,published
+Semey Railway Terminal,塞梅伊铁路货运站,transport,干港与内陆港,published
+Aktobe Railway Terminal,阿克托别铁路货运站,transport,干港与内陆港,published
+Atyrau Railway Terminal,阿特劳铁路货运站,transport,干港与内陆港,published
+Turkistan Railway Terminal,突厥斯坦铁路货运站,transport,干港与内陆港,published
+Tashkent Chukursay ICD,塔什干丘库尔赛内陆集装箱堆场,transport,干港与内陆港,published
+Navoi Logistics Center,纳沃伊物流中心,transport,干港与内陆港,published
+Angren ICD,安格连内陆集装箱堆场,transport,干港与内陆港,published
+Termez Cargo Terminal,铁尔梅兹货运站,transport,干港与内陆港,published
+Samarkand ICD,撒马尔罕内陆集装箱堆场,transport,干港与内陆港,published
+Bukhara ICD,布哈拉内陆集装箱堆场,transport,干港与内陆港,published
+Mary Railway Terminal,马雷铁路货运站,transport,干港与内陆港,published
+Turkmenabat Railway Terminal,土库曼纳巴德铁路货运站,transport,干港与内陆港,published
+Khujand Railway Terminal,苦盏铁路货运站,transport,干港与内陆港,published
+Duisburg Intermodal Terminal (DIT),杜伊斯堡多式联运码头,transport,干港与内陆港,published
+Logport Duisburg,杜伊斯堡洛格波特物流园区,transport,干港与内陆港,published
+Ruhr Rail Terminal (RRT),鲁尔铁路码头,transport,干港与内陆港,published
+Neuss Hafen,诺伊斯港,transport,干港与内陆港,published
+Cologne Niehl Terminal,科隆尼尔码头,transport,干港与内陆港,published
+Cologne Gereon Terminal,科隆格雷翁码头,transport,干港与内陆港,published
+Bonn Port,波恩港,transport,干港与内陆港,published
+Düsseldorf Port,杜塞尔多夫港,transport,干港与内陆港,published
+Leverkusen Port,勒沃库森港,transport,干港与内陆港,published
+Wesseling Port,韦瑟林港,transport,干港与内陆港,published
+Krefeld Port,克雷费尔德港,transport,干港与内陆港,published
+Mülheim Port,米尔海姆港,transport,干港与内陆港,published
+Gelsenkirchen Port,盖尔森基兴港,transport,干港与内陆港,published
+Hamm Port,哈姆港,transport,干港与内陆港,published
+Dortmund Port,多特蒙德港,transport,干港与内陆港,published
+Hagen Port,哈根港,transport,干港与内陆港,published
+Datteln Terminal,达特尔恩码头,transport,干港与内陆港,published
+Wesel Port,韦塞尔港,transport,干港与内陆港,published
+Emmerich Port,埃梅里希港,transport,干港与内陆港,published
+Rheinberg-Orsoy Port,莱茵贝格奥尔索伊港,transport,干港与内陆港,published
+Kaiserslautern Rail Terminal,凯泽斯劳滕铁路码头,transport,干港与内陆港,published
+Ludwigshafen Port,路德维希港,transport,干港与内陆港,published
+Mannheim Port,曼海姆港,transport,干港与内陆港,published
+Karlsruhe Port,卡尔斯鲁厄港,transport,干港与内陆港,published
+Heilbronn Port,海尔布隆港,transport,干港与内陆港,published
+Stuttgart Neckar Port,斯图加特内卡港,transport,干港与内陆港,published
+Germersheim Port,格默斯海姆港,transport,干港与内陆港,published
+Koblenz Port,科布伦茨港,transport,干港与内陆港,published
+Trier Port,特里尔港,transport,干港与内陆港,published
+Frankfurt Osthafen,法兰克福东港,transport,干港与内陆港,published
+Frankfurt Griesheim Terminal,法兰克福格里塞姆码头,transport,干港与内陆港,published
+Mainz Port,美因茨港,transport,干港与内陆港,published
+Aschaffenburg Port,阿沙芬堡港,transport,干港与内陆港,published
+Würzburg Port,维尔茨堡港,transport,干港与内陆港,published
+Bamberg Port,班贝格港,transport,干港与内陆港,published
+Nürnberg Hafen,纽伦堡港,transport,干港与内陆港,published
+Regensburg Port,雷根斯堡港,transport,干港与内陆港,published
+Passau Port,帕绍港,transport,干港与内陆港,published
+Straubing Port,施特劳宾港,transport,干港与内陆港,published
+Deggendorf Port,代根多夫港,transport,干港与内陆港,published
+Hannover-Lehrte Terminal,汉诺威莱尔特码头,transport,干港与内陆港,published
+Magdeburg Rothensee Terminal,马格德堡罗滕塞码头,transport,干港与内陆港,published
+Halle Terminal,哈勒码头,transport,干港与内陆港,published
+Leipzig Plaußig Terminal,莱比锡普劳西希码头,transport,干港与内陆港,published
+Gera Terminal,格拉码头,transport,干港与内陆港,published
+Erfurt Terminal,埃尔福特码头,transport,干港与内陆港,published
+Riesa Terminal,里萨码头,transport,干港与内陆港,published
+Chemnitz Terminal,开姆尼茨码头,transport,干港与内陆港,published
 Berlin BEHALA Terminal,柏林贝哈拉货运码头,transport,干港与内陆港,pending
 Port of Vienna (Freudenau),维也纳港（弗罗伊登瑙）,transport,干港与内陆港,pending
 Linz Port,林茨港,transport,干港与内陆港,pending
