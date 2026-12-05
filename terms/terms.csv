@@ -13364,106 +13364,106 @@ Colón Free Zone Logistics Hub,科隆自由区物流枢纽,transport,干港与�
 Kasumbalesa Border and Dry Port,卡松巴莱萨边境干港,transport,干港与内陆港,published
 New Kapiri Mposhi Terminal,新卡皮里姆波希站,transport,干港与内陆港,published
 Nakonde Border Terminal,纳孔德边境站,transport,干港与内陆港,published
-Chirundu One-Stop Border Post,奇伦杜一站式边境站,transport,干港与内陆港,pending
+Chirundu One-Stop Border Post,奇伦杜一站式边境站,transport,干港与内陆港,published
 Beitbridge Border Terminal,贝特布里奇边境站,transport,干港与内陆港,pending
-City Deep ICD (Johannesburg),约翰内斯堡城深内陆集装箱堆场,transport,干港与内陆港,pending
-Kaserne Terminal (Johannesburg),约翰内斯堡卡瑟内码头,transport,干港与内陆港,pending
+City Deep ICD (Johannesburg),约翰内斯堡城深内陆集装箱堆场,transport,干港与内陆港,published
+Kaserne Terminal (Johannesburg),约翰内斯堡卡瑟内码头,transport,干港与内陆港,published
 Nairobi ICD Embakasi,内罗毕恩巴卡西内陆集装箱堆场,transport,干港与内陆港,pending
-Naivasha ICD,奈瓦沙内陆集装箱堆场,transport,干港与内陆港,pending
-Eldoret ICD,埃尔多雷特内陆集装箱堆场,transport,干港与内陆港,pending
-Nalukolongo Dry Port (Kampala),坎帕拉纳卢科隆戈干港,transport,干港与内陆港,pending
-Malaba One-Stop Border Post,马拉巴一站式边境站,transport,干港与内陆港,pending
-Busia One-Stop Border Post,布西亚一站式边境站,transport,干港与内陆港,pending
-Isaka Dry Port,伊萨卡干港,transport,干港与内陆港,pending
-Kigali Logistics Platform,基加利物流平台,transport,干港与内陆港,pending
-Kality Dry Port (Addis Ababa),亚的斯亚贝巴卡利提干港,transport,干港与内陆港,pending
-Modjo Dry Port,莫霍干港,transport,干港与内陆港,pending
-Boankra Inland Port,博安克拉内陆港,transport,干港与内陆港,pending
-Kaduna Inland Dry Port,卡杜纳内陆干港,transport,干港与内陆港,pending
-Kano Inland Dry Port,卡诺内陆干港,transport,干港与内陆港,pending
-Ibadan Inland Dry Port,伊巴丹内陆干港,transport,干港与内陆港,pending
-Isiala-Ngwa Inland Dry Port,伊西亚拉恩瓜内陆干港,transport,干港与内陆港,pending
-Ferkessédougou Dry Port,费尔凯塞杜古干港,transport,干港与内陆港,pending
-Kanengo ICD (Lilongwe),利隆圭卡嫩戈内陆集装箱堆场,transport,干港与内陆港,pending
-Tunduma One-Stop Border Post,通杜马一站式边境站,transport,干港与内陆港,pending
-Master Invoice,主发票,freight-finance,结算与信用管理,pending
-House Invoice,分发票,freight-finance,结算与信用管理,pending
-Monthly Statement,月结对账单,freight-finance,结算与信用管理,pending
-Credit Note Request,贷记单申请,freight-finance,结算与信用管理,pending
-Invoice Reconciliation,发票核对,freight-finance,结算与信用管理,pending
-Billing Instruction,开票指示,freight-finance,结算与信用管理,pending
-Invoice Party,发票抬头方,freight-finance,结算与信用管理,pending
-Bill-To Party,收单方,freight-finance,结算与信用管理,pending
-Prepaid Freight Shipment,预付运费货物,freight-finance,结算与信用管理,pending
-Collect Freight Shipment,到付运费货物,freight-finance,结算与信用管理,pending
-Credit Terms,信用条款,freight-finance,结算与信用管理,pending
-Net 30 Terms,30天净付账期,freight-finance,结算与信用管理,pending
-Net 60 Terms,60天净付账期,freight-finance,结算与信用管理,pending
-Credit Period,信用期限,freight-finance,结算与信用管理,pending
-Due Date,付款到期日,freight-finance,结算与信用管理,pending
-Invoice Date,开票日期,freight-finance,结算与信用管理,pending
-Billing Cycle,账单周期,freight-finance,结算与信用管理,pending
-Month-End Closing,月末关账,freight-finance,结算与信用管理,pending
-Cut-Off Date,结算截数日,freight-finance,结算与信用管理,pending
-Partial Payment,部分付款,freight-finance,结算与信用管理,pending
-Receipt Acknowledgement,收款确认,freight-finance,结算与信用管理,pending
-Bank Transfer,银行转账,freight-finance,结算与信用管理,pending
-Cross-Border Remittance,跨境汇款,freight-finance,结算与信用管理,pending
-Beneficiary Bank,收款银行,freight-finance,结算与信用管理,pending
-Outstanding Balance,未清余额,freight-finance,结算与信用管理,pending
-Unbilled Revenue,未开单收入,freight-finance,结算与信用管理,pending
-Accrued Freight,应计运费,freight-finance,结算与信用管理,pending
-Freight Accrual,运费计提,freight-finance,结算与信用管理,pending
-Back Charge,追补收费,freight-finance,结算与信用管理,pending
-Retroactive Billing,追溯开单,freight-finance,结算与信用管理,pending
-Invoice Amendment,发票更正,freight-finance,结算与信用管理,pending
-Rate Discrepancy,运价差异,freight-finance,结算与信用管理,pending
-Weight Discrepancy Claim,计费重量差异申诉,freight-finance,结算与信用管理,pending
-Rate Confirmation,运价确认,freight-finance,结算与信用管理,pending
-Fuel Adjustment Factor,燃油调整附加费,freight-finance,结算与信用管理,pending
-Emergency Bunker Surcharge,应急燃油附加费,freight-finance,结算与信用管理,pending
-Congestion Surcharge,拥堵附加费,freight-finance,结算与信用管理,pending
-Port Congestion Surcharge,港口拥堵附加费,freight-finance,结算与信用管理,pending
-Canal Transit Surcharge,运河通行附加费,freight-finance,结算与信用管理,pending
-Panama Canal Surcharge,巴拿马运河附加费,freight-finance,结算与信用管理,pending
-Suez Canal Surcharge,苏伊士运河附加费,freight-finance,结算与信用管理,pending
-Piracy Risk Surcharge,海盗风险附加费,freight-finance,结算与信用管理,pending
-Low Water Surcharge,枯水附加费,freight-finance,结算与信用管理,pending
-IMDG Surcharge,国际危规附加费,freight-finance,结算与信用管理,pending
-Reefer Electricity Surcharge,冷藏箱电费附加,freight-finance,结算与信用管理,pending
-Bill of Lading Fee,签单费,freight-finance,结算与信用管理,pending
-Telex Release Fee,电放费,freight-finance,结算与信用管理,pending
-Surrender Fee,放单费,freight-finance,结算与信用管理,pending
-Split Bill Fee,拆单费,freight-finance,结算与信用管理,pending
-Sealing Fee,封条费,freight-finance,结算与信用管理,pending
-Container Cleaning Fee,集装箱清洗费,freight-finance,结算与信用管理,pending
-Washing Fee,洗箱费,freight-finance,结算与信用管理,pending
-Customs Inspection Fee,海关查验费,freight-finance,结算与信用管理,pending
-Radiation Inspection Fee,辐射检测费,freight-finance,结算与信用管理,pending
-Agency Fee,代理费,freight-finance,结算与信用管理,pending
-Handling Fee,操作费,freight-finance,结算与信用管理,pending
-Service Charge,服务费,freight-finance,结算与信用管理,pending
-Administrative Fee,手续费,freight-finance,结算与信用管理,pending
-Mooring Fee,系解缆费,freight-finance,结算与信用管理,pending
-Lighterage Fee,驳运费,freight-finance,结算与信用管理,pending
-Stevedoring Charge,装卸费,freight-finance,结算与信用管理,pending
-Delivery Order Fee,提货单费,freight-finance,结算与信用管理,pending
-Forklift Charge,叉车作业费,freight-finance,结算与信用管理,pending
-Palletization Fee,打托费,freight-finance,结算与信用管理,pending
-Strapping Fee,打包带费,freight-finance,结算与信用管理,pending
-Labelling Fee,贴标费,freight-finance,结算与信用管理,pending
-Sorting Fee,分拣费,freight-finance,结算与信用管理,pending
-Weighing Fee,过磅费,freight-finance,结算与信用管理,pending
-Late Booking Fee,迟订舱费,freight-finance,结算与信用管理,pending
-Cross Rate,交叉汇率,freight-finance,结算与信用管理,pending
-Base Currency,基准货币,freight-finance,结算与信用管理,pending
-Quote Currency,报价货币,freight-finance,结算与信用管理,pending
-Invoice Currency,发票计价货币,freight-finance,结算与信用管理,pending
-Pricing Currency,定价货币,freight-finance,结算与信用管理,pending
-Reporting Currency,列报货币,freight-finance,结算与信用管理,pending
-Local Currency,当地货币,freight-finance,结算与信用管理,pending
-Convertible Currency,可自由兑换货币,freight-finance,结算与信用管理,pending
-Foreign Exchange Exposure,外汇敞口,freight-finance,结算与信用管理,pending
+Naivasha ICD,奈瓦沙内陆集装箱堆场,transport,干港与内陆港,published
+Eldoret ICD,埃尔多雷特内陆集装箱堆场,transport,干港与内陆港,published
+Nalukolongo Dry Port (Kampala),坎帕拉纳卢科隆戈干港,transport,干港与内陆港,published
+Malaba One-Stop Border Post,马拉巴一站式边境站,transport,干港与内陆港,published
+Busia One-Stop Border Post,布西亚一站式边境站,transport,干港与内陆港,published
+Isaka Dry Port,伊萨卡干港,transport,干港与内陆港,published
+Kigali Logistics Platform,基加利物流平台,transport,干港与内陆港,published
+Kality Dry Port (Addis Ababa),亚的斯亚贝巴卡利提干港,transport,干港与内陆港,published
+Modjo Dry Port,莫霍干港,transport,干港与内陆港,published
+Boankra Inland Port,博安克拉内陆港,transport,干港与内陆港,published
+Kaduna Inland Dry Port,卡杜纳内陆干港,transport,干港与内陆港,published
+Kano Inland Dry Port,卡诺内陆干港,transport,干港与内陆港,published
+Ibadan Inland Dry Port,伊巴丹内陆干港,transport,干港与内陆港,published
+Isiala-Ngwa Inland Dry Port,伊西亚拉恩瓜内陆干港,transport,干港与内陆港,published
+Ferkessédougou Dry Port,费尔凯塞杜古干港,transport,干港与内陆港,published
+Kanengo ICD (Lilongwe),利隆圭卡嫩戈内陆集装箱堆场,transport,干港与内陆港,published
+Tunduma One-Stop Border Post,通杜马一站式边境站,transport,干港与内陆港,published
+Master Invoice,主发票,freight-finance,结算与信用管理,published
+House Invoice,分发票,freight-finance,结算与信用管理,published
+Monthly Statement,月结对账单,freight-finance,结算与信用管理,published
+Credit Note Request,贷记单申请,freight-finance,结算与信用管理,published
+Invoice Reconciliation,发票核对,freight-finance,结算与信用管理,published
+Billing Instruction,开票指示,freight-finance,结算与信用管理,published
+Invoice Party,发票抬头方,freight-finance,结算与信用管理,published
+Bill-To Party,收单方,freight-finance,结算与信用管理,published
+Prepaid Freight Shipment,预付运费货物,freight-finance,结算与信用管理,published
+Collect Freight Shipment,到付运费货物,freight-finance,结算与信用管理,published
+Credit Terms,信用条款,freight-finance,结算与信用管理,published
+Net 30 Terms,30天净付账期,freight-finance,结算与信用管理,published
+Net 60 Terms,60天净付账期,freight-finance,结算与信用管理,published
+Credit Period,信用期限,freight-finance,结算与信用管理,published
+Due Date,付款到期日,freight-finance,结算与信用管理,published
+Invoice Date,开票日期,freight-finance,结算与信用管理,published
+Billing Cycle,账单周期,freight-finance,结算与信用管理,published
+Month-End Closing,月末关账,freight-finance,结算与信用管理,published
+Cut-Off Date,结算截数日,freight-finance,结算与信用管理,published
+Partial Payment,部分付款,freight-finance,结算与信用管理,published
+Receipt Acknowledgement,收款确认,freight-finance,结算与信用管理,published
+Bank Transfer,银行转账,freight-finance,结算与信用管理,published
+Cross-Border Remittance,跨境汇款,freight-finance,结算与信用管理,published
+Beneficiary Bank,收款银行,freight-finance,结算与信用管理,published
+Outstanding Balance,未清余额,freight-finance,结算与信用管理,published
+Unbilled Revenue,未开单收入,freight-finance,结算与信用管理,published
+Accrued Freight,应计运费,freight-finance,结算与信用管理,published
+Freight Accrual,运费计提,freight-finance,结算与信用管理,published
+Back Charge,追补收费,freight-finance,结算与信用管理,published
+Retroactive Billing,追溯开单,freight-finance,结算与信用管理,published
+Invoice Amendment,发票更正,freight-finance,结算与信用管理,published
+Rate Discrepancy,运价差异,freight-finance,结算与信用管理,published
+Weight Discrepancy Claim,计费重量差异申诉,freight-finance,结算与信用管理,published
+Rate Confirmation,运价确认,freight-finance,结算与信用管理,published
+Fuel Adjustment Factor,燃油调整附加费,freight-finance,结算与信用管理,published
+Emergency Bunker Surcharge,应急燃油附加费,freight-finance,结算与信用管理,published
+Congestion Surcharge,拥堵附加费,freight-finance,结算与信用管理,published
+Port Congestion Surcharge,港口拥堵附加费,freight-finance,结算与信用管理,published
+Canal Transit Surcharge,运河通行附加费,freight-finance,结算与信用管理,published
+Panama Canal Surcharge,巴拿马运河附加费,freight-finance,结算与信用管理,published
+Suez Canal Surcharge,苏伊士运河附加费,freight-finance,结算与信用管理,published
+Piracy Risk Surcharge,海盗风险附加费,freight-finance,结算与信用管理,published
+Low Water Surcharge,枯水附加费,freight-finance,结算与信用管理,published
+IMDG Surcharge,国际危规附加费,freight-finance,结算与信用管理,published
+Reefer Electricity Surcharge,冷藏箱电费附加,freight-finance,结算与信用管理,published
+Bill of Lading Fee,签单费,freight-finance,结算与信用管理,published
+Telex Release Fee,电放费,freight-finance,结算与信用管理,published
+Surrender Fee,放单费,freight-finance,结算与信用管理,published
+Split Bill Fee,拆单费,freight-finance,结算与信用管理,published
+Sealing Fee,封条费,freight-finance,结算与信用管理,published
+Container Cleaning Fee,集装箱清洗费,freight-finance,结算与信用管理,published
+Washing Fee,洗箱费,freight-finance,结算与信用管理,published
+Customs Inspection Fee,海关查验费,freight-finance,结算与信用管理,published
+Radiation Inspection Fee,辐射检测费,freight-finance,结算与信用管理,published
+Agency Fee,代理费,freight-finance,结算与信用管理,published
+Handling Fee,操作费,freight-finance,结算与信用管理,published
+Service Charge,服务费,freight-finance,结算与信用管理,published
+Administrative Fee,手续费,freight-finance,结算与信用管理,published
+Mooring Fee,系解缆费,freight-finance,结算与信用管理,published
+Lighterage Fee,驳运费,freight-finance,结算与信用管理,published
+Stevedoring Charge,装卸费,freight-finance,结算与信用管理,published
+Delivery Order Fee,提货单费,freight-finance,结算与信用管理,published
+Forklift Charge,叉车作业费,freight-finance,结算与信用管理,published
+Palletization Fee,打托费,freight-finance,结算与信用管理,published
+Strapping Fee,打包带费,freight-finance,结算与信用管理,published
+Labelling Fee,贴标费,freight-finance,结算与信用管理,published
+Sorting Fee,分拣费,freight-finance,结算与信用管理,published
+Weighing Fee,过磅费,freight-finance,结算与信用管理,published
+Late Booking Fee,迟订舱费,freight-finance,结算与信用管理,published
+Cross Rate,交叉汇率,freight-finance,结算与信用管理,published
+Base Currency,基准货币,freight-finance,结算与信用管理,published
+Quote Currency,报价货币,freight-finance,结算与信用管理,published
+Invoice Currency,发票计价货币,freight-finance,结算与信用管理,published
+Pricing Currency,定价货币,freight-finance,结算与信用管理,published
+Reporting Currency,列报货币,freight-finance,结算与信用管理,published
+Local Currency,当地货币,freight-finance,结算与信用管理,published
+Convertible Currency,可自由兑换货币,freight-finance,结算与信用管理,published
+Foreign Exchange Exposure,外汇敞口,freight-finance,结算与信用管理,published
 Exchange Rate Fluctuation,汇率波动,freight-finance,结算与信用管理,pending
 FX Volatility,外汇波动率,freight-finance,结算与信用管理,pending
 FX Forward,外汇远期交易,freight-finance,结算与信用管理,pending

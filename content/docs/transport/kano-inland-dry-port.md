@@ -1,7 +1,7 @@
 ---
 title: "Kano Inland Dry Port"
 linkTitle: "卡诺内陆干港"
-date: 2026-12-04
+date: 2026-12-05
 type: docs
 subcategory: "干港与内陆港"
 ---
@@ -9,31 +9,30 @@ subcategory: "干港与内陆港"
 > 📖 分类：**运输** / 干港与内陆港　｜　Kano Inland Dry Port = 卡诺内陆干港
 
 ## 定义
-卡诺内陆干港（Kano Inland Dry Port）是位于尼日利亚北部商业重镇卡诺的内陆物流枢纽，通常也被称为货运场站或无水港。它将海港的通关、查验、仓储和装卸等核心功能直接延伸至内陆腹地，使当地企业能够在本地直接完成进出口货物的全套海关手续。
+卡诺内陆干港（Kano Inland Dry Port）位于尼日利亚北部商业重镇卡诺，是该国重要的无水港及海关监管货运枢纽。它将沿海港口的清关、装卸和仓储功能延伸至内陆，方便腹地货主就近处理进出口货物。
 
 ## 详细说明
-- 使用场景：适用于进出尼日利亚北部及萨赫勒地区（Sahel）的集装箱货物，外贸企业和货代可在此办理属地报关和提还箱。
-- 关键规则与运作：该港通过铁路和公路与拉各斯等沿海主要海港相连，进口货物在沿海海港卸船后，可直接以海关转关（In-transit）模式铁路/公路运输至卡诺干港进行终点清关。
-- 实务注意事项：由于尼日利亚北部基础设施面临挑战，货代在安排至卡诺干港的运输时，需密切关注铁路运力、公路路况以及内陆海关查验的时效，提前核算滞箱费（Demurrage）和滞期费风险。
+- 使用场景：适用于进出尼日利亚北部及周边萨赫勒地区的集装箱货物，买卖双方可直接在卡诺办理报关和提货手续，无需在拉各斯等海港滞留。
+- 关键规则或数字：作为国际多式联运的重要节点，该干港通过铁路和公路与拉各斯港等主要海港相连；货物可凭提单直接签发至卡诺（Through Bill of Lading）。
+- 实务注意事项：由于内陆运输易受路况和通关效率影响，需提前确认船公司是否支持签发至卡诺的延伸条款，并关注当地海关查验政策，避免产生超期滞箱费（Demurrage & Detention）。
 
 ## 中英对照
-
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文表达 |
 | :--- | :--- |
-| 卡诺内陆干港 | Kano Inland Dry Port |
-| 内陆集装箱堆场 | Inland Container Depot (ICD) |
-| 转关运输 | Transit Transport / Custom Transit |
-| 属地清关 | Inland Clearance / Local Customs Clearance |
+| Kano Inland Dry Port | 卡诺内陆干港 |
+| Dry Port / Inland Container Depot (ICD) | 内陆干港 / 内陆集装箱货运站 |
+| Through Bill of Lading (TBL) | 全程提单 |
+| Multimodal Transport | 多式联运 |
 
 ## 相关术语
-- Inland Container Depot（内陆集装箱堆场）
-- Customs Transit（海关转关）
-- Bill of Lading（提单）
-- Demurrage and Detention（滞箱费与滞期费）
+- Inland Container Depot (ICD)（内陆集装箱货运站）
+- Through Bill of Lading (TBL)（全程提单）
+- Multimodal Transport (多式联运)
+- Customs Clearance (海关清关)
 
 ## 常见误区
-- 误以为卡诺内陆干港拥有独立出海口：实际上它不临海，所有海运集装箱必须通过沿海港口中转并通过陆运或铁运到达。
-- 认为在干港只能提货不能交货：卡诺干港具备双向功能，当地出口商同样可以在此完成报关并交纳重箱，直接拼箱或装车出海。
+- 认为干港只具备普通仓库功能：实际上卡诺内陆干港具备完整的海关监管职能，可以直接完成报关、纳税和查验。
+- 混淆海运费与干港延伸费：货物延伸至内陆干港通常会产生额外的前/后程内陆运输费，需在订舱时与货代确认清楚。
 
 ---
 

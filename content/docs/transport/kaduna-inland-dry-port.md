@@ -1,7 +1,7 @@
 ---
 title: "Kaduna Inland Dry Port"
 linkTitle: "卡杜纳内陆干港"
-date: 2026-12-04
+date: 2026-12-05
 type: docs
 subcategory: "干港与内陆港"
 ---
@@ -10,35 +10,34 @@ subcategory: "干港与内陆港"
 
 ## 定义
 
-Kaduna Inland Dry Port（卡杜纳内陆干港）是尼日利亚首个内陆干港，位于北部卡杜纳州，被赋予海港同等的海关清关功能。它将沿海港口的物流和清关服务直接延伸至内陆腹地，方便进出口货物在属地直接完成查验与提货。
+卡杜纳内陆干港（Kaduna Inland Dry Port，简称KIDP）是尼日利亚首个内陆干港，位于北部卡杜纳州。它相当于海港在内陆地区的延伸，具备报关、检验检疫、货物存储及集装箱装卸等综合海关口岸功能。
 
 ## 详细说明
 
-- 使用场景：主要用于尼日利亚北部及周边内陆国家（如尼日尔等）的进出口货物的属地清关、集散拼箱与仓储转运。
-- 关键规则或数字：作为经国际承认的内陆港口，该港拥有独立的港口代码（如 NIGKD），海关、检验检疫等口岸查验单位常驻现场办公，实现与拉各斯等主要海港的信息互通。
-- 实务注意事项：货代在操作时，可直接将提单（B/L）目的地签至 Kaduna，但需提前确认船公司是否提供对应的内陆延伸服务（Through Bill of Lading），并注意评估从沿海港口铁路或公路转运至内陆的运输时效与路况风险。
+- 使用场景：主要服务于尼日利亚北部及周边内陆国家（如尼日尔等）的进出口货物。货主可以直接在卡杜纳办理货物的清关和提货手续，无需在拉各斯等沿海港口滞留。
+- 关键规则或数字：作为经国际认证的保税内陆枢纽，该港与拉各斯港（如Apapa港）通过铁路和公路走廊紧密相连，能够有效分流沿海港口的货物拥堵压力。
+- 实务注意事项：在操作该港口过境或进口货物时，必须准确提供提单（B/L）上的最终目的地代码，并密切关注尼日利亚海关（NCS）关于内陆转关（Transit）的最新电子申报政策，以防产生滞箱费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 卡杜纳内陆干港 | Kaduna Inland Dry Port |
-| 内陆集装箱堆场 | Inland Container Depot (ICD) |
-| 属地清关 | Inland Clearance / Local Customs Clearance |
-| 联合运输提单 | Through Bill of Lading |
+| 卡杜纳内陆干港 | Kaduna Inland Dry Port (KIDP) |
+| 内陆干港 / 旱码头 | Inland Dry Port (IDP) |
+| 转关运输 / 舱单传输 | Transit Transport / Manifest Transmission |
+| 尼日利亚海关总署 | Nigeria Customs Service (NCS) |
 
 ## 相关术语
 
-- Inland Container Depot（内陆集装箱堆场）
-- Through Bill of Lading（联运提单）
-- Customs Clearance（海关清关）
-- Container Freight Station（集装箱货运站）
-- Port of Destination（目的港）
+- Inland Container Depot (ICD)（内陆集装箱 depot）
+- Bill of Lading (B/L)（提单）
+- Customs Clearance (海关清关)
+- Multimodal Transport (多式联运)
 
 ## 常见误区
 
-- 误认为内陆干港只是普通的仓库：实际上它具备官方口岸性质，可以直接办理海关查验和纳税放行手续，相当于把海港“搬”到了内陆。
-- 忽略内陆段运输成本和时效：部分货代以为货物到港后即可轻松提货，未将从沿海到卡杜纳的铁路或公路拖车费以及潜在的拥堵滞箱费计入整体预算。
+- 误区一：认为内陆干港只能存放空箱。实际上它具备完整的海关监管和查验功能，可直接处理重箱的进口清关与出口报关。
+- 误区二：认为货物到达卡杜纳干港后不需要再支付任何海运费用。通常海运费仅涵盖至沿海卸货港，从沿海港口到内陆干港的转运费（Inland Haulage）需要单独计算。
 
 ---
 

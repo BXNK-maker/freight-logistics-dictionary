@@ -1,7 +1,7 @@
 ---
 title: "Nalukolongo Dry Port (Kampala)"
 linkTitle: "坎帕拉纳卢科隆戈干港"
-date: 2026-12-04
+date: 2026-12-05
 type: docs
 subcategory: "干港与内陆港"
 ---
@@ -9,31 +9,31 @@ subcategory: "干港与内陆港"
 > 📖 分类：**运输** / 干港与内陆港　｜　Nalukolongo Dry Port (Kampala) = 坎帕拉纳卢科隆戈干港
 
 ## 定义
-坎帕拉纳卢科隆戈干港（Nalukolongo Dry Port）是位于乌干达首都坎帕拉的重要内陆集装箱货运站和物流枢纽。它主要承担东非大通道上经肯尼亚蒙巴萨港转运至乌干达及周边内陆国家货物的清关、仓储和集散功能。
+坎帕拉纳卢科隆戈干港（Nalukolongo Dry Port）是位于乌干达首都坎帕拉的重要内陆集装箱货运站和物流枢纽。该设施主要用于处理进出东非内陆国家乌干达的集装箱货物，有效缓解了主要海港的拥堵并提升了区域内陆运输效率。
 
 ## 详细说明
-- 使用场景：广泛应用于中国及全球经海运至蒙巴萨港后，通过铁路或公路转关至乌干达的进出口货物的多式联运操作中。
-- 关键规则或数字：作为内陆清关点（ICD），货物在沿海港口卸船后可直接以保税铁海联运方式转运至该干港完成最终查验与清关，有效缓解沿海港口拥堵。
-- 实务注意事项：由于地处东非内陆，转运环节较多，操作时必须确保提单（B/L）或运单上的最终目的地准确标注为Kampala（Nalukolongo），并密切关注蒙巴萨至坎帕拉的铁路或公路运输时效及沿途海关监管要求。
+- 使用场景：广泛应用于经由肯尼亚蒙巴萨港（Port of Mombasa）或坦桑尼亚达累斯萨拉姆港（Port of Dar es Salaam）转运至乌干达及周边内陆地区的国际集装箱货物清关、拆箱和分拨。
+- 关键规则或数字：作为铁路和公路多式联运的交汇点，该干港通常实行海关监管作业，允许货物在到达最终目的地前在指定场站进行保税存储和报关查验。
+- 实务注意事项：货代人员在安排至该干港的运输时，需密切关注东非北部走廊（Northern Corridor）的公路及铁路通行状况，并提前准备好东非共同体（EAC）电子区域过境货物保证系统（ETRNS）所需的文件，以避免产生高昂的滞箱费和滞期费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 坎帕拉纳卢科隆戈干港 | Nalukolongo Dry Port (Kampala) |
-| 内陆集装箱货运站 | Inland Container Depot (ICD) |
-| 铁海联运 | Rail-Sea Intermodal Transport |
-| 转关运输 | Customs Transit |
+| 内陆集装箱 depot | Inland Container Depot (ICD) |
+| 北部走廊过境货物 | Northern Corridor Transit Cargo |
+| 铁路多式联运 | Rail Multimodal Transport |
 
 ## 相关术语
-- Inland Container Depot（内陆集装箱货运站）
-- Customs Transit（转关运输）
-- Multimodal Transport（多式联运）
-- Bill of Lading（提单）
+- Inland Container Depot (ICD)（内陆集装箱 depot）
+- Northern Corridor（北部走廊）
+- Bill of Lading (B/L)（提单）
+- Customs Clearance（海关清关）
 
 ## 常见误区
-- 误认为货物抵达蒙巴萨港后即完成所有清关流程，忽略了从海港到内陆干港的长途转关和属地清关需求。
-- 将内陆干港等同于海港，误以为可以直接在纳卢科隆戈干港提取散货或办理海运订舱，实际上这里主要处理集装箱的转运、拆箱及内陆清关。
+- 误认为纳卢科隆戈干港拥有独立的出海口，事实上它是一个完全依赖周边海港通过铁路或公路进行跨境陆运连接的内陆场站。
+- 混淆了普通商业仓储与该干港的保税监管功能，导致未能在海关规定时限内完成转关和清关手续。
 
 ---
 

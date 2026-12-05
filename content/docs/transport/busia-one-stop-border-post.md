@@ -1,7 +1,7 @@
 ---
 title: "Busia One-Stop Border Post"
 linkTitle: "布西亚一站式边境站"
-date: 2026-12-04
+date: 2026-12-05
 type: docs
 subcategory: "干港与内陆港"
 ---
@@ -10,13 +10,13 @@ subcategory: "干港与内陆港"
 
 ## 定义
 
-Busia One-Stop Border Post（中文：布西亚一站式边境站，简称 Busia OSBP）是位于乌干达与肯尼亚边境的重要陆路口岸物流枢纽。该设施将两国边境检查机构整合在同一区域办公，供进出口货物和过境车辆一次性办妥两国出入境及海关手续。
+Busia One-Stop Border Post（布西亚一站式边境站，简称 Busia OSBP）是位于肯尼亚和乌干达边境的重要陆路通关枢纽。它将两国海关、边防及检验检疫机构整合在同一个办公区域内，实现跨境货运车辆“一次报关、一次查验、一次放行”。
 
 ## 详细说明
 
-- 使用场景：适用于通过东非北部走廊（Northern Corridor）从肯尼亚蒙巴萨港经陆路运往乌干达及卢旺达、刚果金等内陆国家的跨境公路货运。
-- 关键规则或数字：实施“一次申报、联合查验”模式，将原本需要分别在两国边境排队两次的通关流程合并，显著减少跨境滞留时间。
-- 实务注意事项：司机在抵达前必须备齐提单、商业发票、装箱单及东非共同体海关文件（CDEx）；虽然大幅提速，但仍需注意两国对特定农产品、危险品及超载车辆的联合查验合规要求。
+- 使用场景：广泛应用于东非共同体（EAC）北线走廊的公路货运中，是连接蒙巴萨港至乌干达及内陆国家的核心物流节点。
+- 关键规则或数字：通过整合查验流程，该边境站将卡车平均通关时间从过去的几天大幅缩短至数小时甚至几分钟，显著降低了跨境物流成本。
+- 实务注意事项：货代与司机在抵达前必须备齐两国的电子过境文件、货运单据及原产地证明；虽然是一站式办理，但仍需遵守肯尼亚与乌干达各自对特定敏感货物的进口禁令及检疫要求。
 
 ## 中英对照
 
@@ -24,21 +24,22 @@ Busia One-Stop Border Post（中文：布西亚一站式边境站，简称 Busia
 | :--- | :--- |
 | 布西亚一站式边境站 | Busia One-Stop Border Post (Busia OSBP) |
 | 一站式边境站 | One-Stop Border Post (OSBP) |
-| 北部走廊 | Northern Corridor |
-| 东非共同体海关文件 | East Africa Community Customs Document |
-| 联合查验 | Joint Verification / Joint Inspection |
+| 北线走廊 | Northern Corridor |
+| 东非共同体 | East African Community (EAC) |
+| 跨境货运 | Cross-border Freight Transport |
 
 ## 相关术语
 
-- Malaba One-Stop Border Post（马拉巴一站式边境站）
-- Northern Corridor Transit and Transport Agreement（北部走廊过境运输协定）
-- Electronic Cargo Tracking System（电子货物追踪系统，简称 ECTS）
-- Single Customs Territory（单一关境区，简称 SCT）
+- Customs of Clearance（海关清关）
+- Border Control（边境管制）
+- Transit Cargo（过境货物）
+- Northern Corridor（北线走廊）
+- Electronic Cargo Tracking System (ECTS)（电子货物追踪系统）
 
 ## 常见误区
 
-- 认为车辆只需办理乌干达或肯尼亚单边海关手续即可通关；实际上仍需遵循两国各自的税收与检验检疫政策，只是在物理空间和流程上实现了合并办理。
-- 误以为 OSBP 可以完全免除海关查验；它只是简化了查验流程并缩短了排队时间，高风险货物仍会被指令进行联合查验。
+- 误区一：认为一站式边境站只需要办理乌干达一侧的进口手续即可。实际上，司机和货物仍需依次完成出境国（如肯尼亚）的核销和入境国（如乌干达）的申报，只是在同一个物理场所有序办理。
+- 误区二：认为 OSBP 可以完全免除海关查验。虽然通关效率大幅提升，但对于高风险货物或文件不全的货车，两国执法人员仍会联合或单独进行物理查验。
 
 ---
 

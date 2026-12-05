@@ -1,7 +1,7 @@
 ---
 title: "City Deep ICD (Johannesburg)"
 linkTitle: "约翰内斯堡城深内陆集装箱堆场"
-date: 2026-12-04
+date: 2026-12-05
 type: docs
 subcategory: "干港与内陆港"
 ---
@@ -10,34 +10,34 @@ subcategory: "干港与内陆港"
 
 ## 定义
 
-City Deep ICD (Johannesburg) 意为约翰内斯堡城深内陆集装箱堆场（ICD 全称：Inland Container Depot）。它是南非乃至非洲大陆最大的内陆集装箱货运场站之一，主要承担海运集装箱在内陆的分拨、报关和集散功能。
+City Deep ICD 全称为 City Deep Inland Container Depot（约翰内斯堡城深内陆集装箱堆场），是非洲最大的内陆集装箱干港（Dry Port）。该堆场位于南非经济中心约翰内斯堡，具备完整的口岸联检与海关监管功能，进出口货物可通过海铁联运直接在此办理清关、提箱与还箱手续。
 
 ## 详细说明
 
-- 使用场景：广泛应用于发往南非内陆及周边国家的拼箱（LCL）和整箱（FCL）货物运输，海运货物在德班港（Port of Durban）卸船后，通常通过铁路或公路转运至此进行清关和拆箱。
-- 关键规则与数字：该场站距离南非经济中心约堡市区较近，是连接主要港口与内陆消费市场的重要物流枢纽；由于吞吐量巨大，常年面临一定的交通拥堵和提柜排队现象。
-- 实务注意事项：在签发多式联运提单（Multimodal Bill of Lading）时，若目的地为内陆，应明确以 City Deep 为交货地；报关时需提前准备好南非税务局（SARS）要求的清关文件，避免货物到达堆场后产生高额的滞箱费（Demurrage）和仓储费（Storage）。
+- **使用场景**：主要服务于南非豪登省（Gauteng）及周边内陆国家（如津巴布韦、博茨瓦纳等）的进出口贸易。外贸企业常通过签发全程海铁联运提单，将货物从德班港（Port of Durban）经铁路直运至 City Deep 交付。
+- **关键规则与运作**：由南非国家运输集团旗下的铁路公司 Transnet Freight Rail 运营，距德班港约 600 公里，连接着关键的 Natcor 铁路货运走廊。该堆场拥有专属的联合国港口代码（UN/LOCODE: ZACDP / 关联代码 ZAJNB），享有与海港等同的海关报关口岸地位。
+- **实务注意事项**：由于南非铁路运力偶发短缺、电气化设施故障或线路维护，海铁转运时效波动较大（通常需 5-14 天不等）。订舱时需明确海运提单的目的地交货条款（Place of Delivery），并密切监控免堆期（Free Storage）与滞箱费（Demurrage & Detention）起算点，避免产生高额内陆堆存与滞期罚金。
 
 ## 中英对照
 
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文含义 |
 | :--- | :--- |
-| 约翰内斯堡城深内陆集装箱堆场 | City Deep ICD (Johannesburg) |
-| 内陆集装箱堆场 | Inland Container Depot (ICD) |
-| 多式联运 | Multimodal Transport |
-| 滞箱费 | Demurrage |
+| Inland Container Depot (ICD) | 内陆集装箱堆场 / 干港 |
+| Through Bill of Lading (TBL) | 全程提单 / 多式联运提单 |
+| Rail Bonded Transit | 铁路保税转运 |
+| Inland Demurrage & Storage | 内陆滞箱费与堆存费 |
 
 ## 相关术语
 
+- Dry Port（内陆干港）
 - Port of Durban（德班港）
-- Inland Container Depot (ICD)（内陆集装箱堆场）
-- Multimodal Bill of Lading (MBL)（多式联运提单）
-- Customs Clearance（海关清关）
+- Transnet（南非国家运输集团）
+- Through Bill of Lading（全程提单）
 
 ## 常见误区
 
-- 误认为 City Deep 是一个海港：部分新手货代会将其当成可以直接靠泊海轮的港口，实际上它是一个纯粹的内陆场站，所有货物必须通过海运到港后再转运至此。
-- 忽略内陆转运的时效风险：低估了从德班港到约堡城深的铁路或公路转运时间及潜在罢工风险，导致向客户承诺的交货期过于乐观。
+- **误区一：认为 City Deep 只是普通商业仓库堆场**。实际上它是南非官方指定的内陆一类口岸，具备法定海关保税监管资质，集装箱可直接在此完成申报与放行，无需在德班等海港清关。
+- **误区二：误以为铁路联运到 City Deep 始终比卡车陆运更快、更省**。虽然铁路单箱运费通常低于公路运输，但受限于南非铁路运转效率与拥堵情况，高货值或交期紧的货物，从业者往往更倾向于在德班港完成清关后采用卡车直运（Road Haulage）至约堡。
 
 ---
 
