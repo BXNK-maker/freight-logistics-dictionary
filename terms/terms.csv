@@ -13365,10 +13365,10 @@ Kasumbalesa Border and Dry Port,卡松巴莱萨边境干港,transport,干港与�
 New Kapiri Mposhi Terminal,新卡皮里姆波希站,transport,干港与内陆港,published
 Nakonde Border Terminal,纳孔德边境站,transport,干港与内陆港,published
 Chirundu One-Stop Border Post,奇伦杜一站式边境站,transport,干港与内陆港,published
-Beitbridge Border Terminal,贝特布里奇边境站,transport,干港与内陆港,pending
+Beitbridge Border Terminal,贝特布里奇边境站,transport,干港与内陆港,published
 City Deep ICD (Johannesburg),约翰内斯堡城深内陆集装箱堆场,transport,干港与内陆港,published
 Kaserne Terminal (Johannesburg),约翰内斯堡卡瑟内码头,transport,干港与内陆港,published
-Nairobi ICD Embakasi,内罗毕恩巴卡西内陆集装箱堆场,transport,干港与内陆港,pending
+Nairobi ICD Embakasi,内罗毕恩巴卡西内陆集装箱堆场,transport,干港与内陆港,published
 Naivasha ICD,奈瓦沙内陆集装箱堆场,transport,干港与内陆港,published
 Eldoret ICD,埃尔多雷特内陆集装箱堆场,transport,干港与内陆港,published
 Nalukolongo Dry Port (Kampala),坎帕拉纳卢科隆戈干港,transport,干港与内陆港,published
@@ -13464,104 +13464,104 @@ Reporting Currency,列报货币,freight-finance,结算与信用管理,published
 Local Currency,当地货币,freight-finance,结算与信用管理,published
 Convertible Currency,可自由兑换货币,freight-finance,结算与信用管理,published
 Foreign Exchange Exposure,外汇敞口,freight-finance,结算与信用管理,published
-Exchange Rate Fluctuation,汇率波动,freight-finance,结算与信用管理,pending
-FX Volatility,外汇波动率,freight-finance,结算与信用管理,pending
-FX Forward,外汇远期交易,freight-finance,结算与信用管理,pending
-FX Option,外汇期权,freight-finance,结算与信用管理,pending
-Currency Mismatch,币种错配,freight-finance,结算与信用管理,pending
-Exchange Rate Clause,汇率条款,freight-finance,结算与信用管理,pending
-Transfer Risk,转移风险,freight-finance,结算与信用管理,pending
-Inconvertibility Risk,兑换风险,freight-finance,结算与信用管理,pending
-Exchange Gain,汇兑收益,freight-finance,结算与信用管理,pending
-Exchange Loss,汇兑损失,freight-finance,结算与信用管理,pending
-Middle Rate,中间汇率,freight-finance,结算与信用管理,pending
-Buying Rate,买入价,freight-finance,结算与信用管理,pending
-Selling Rate,卖出价,freight-finance,结算与信用管理,pending
-Official Rate,官方汇率,freight-finance,结算与信用管理,pending
-Reference Rate,参考汇率,freight-finance,结算与信用管理,pending
-Par Value,货币平价,freight-finance,结算与信用管理,pending
-Managed Float Rate,管理浮动汇率,freight-finance,结算与信用管理,pending
-Pegged Exchange Rate,钉住汇率,freight-finance,结算与信用管理,pending
-Currency Basket,货币篮子,freight-finance,结算与信用管理,pending
-Multi-Currency Billing,多币种计费,freight-finance,结算与信用管理,pending
-Currency Revaluation,货币重估,freight-finance,结算与信用管理,pending
-Foreign Exchange Purchase,购汇,freight-finance,结算与信用管理,pending
-Credit Policy,信用政策,freight-finance,结算与信用管理,pending
-Credit Assessment,信用评估,freight-finance,结算与信用管理,pending
-Credit Rating,信用评级,freight-finance,结算与信用管理,pending
-Credit Scoring,信用评分,freight-finance,结算与信用管理,pending
-Credit Check,信用审查,freight-finance,结算与信用管理,pending
-Credit Investigation,资信调查,freight-finance,结算与信用管理,pending
-Credit Standing,信用状况,freight-finance,结算与信用管理,pending
-Creditworthiness,偿付能力,freight-finance,结算与信用管理,pending
-Customer Credit Profile,客户信用档案,freight-finance,结算与信用管理,pending
-Trade Credit,商业信用,freight-finance,结算与信用管理,pending
-Credit Insurance,信用保险,freight-finance,结算与信用管理,pending
-Accounts Receivable,应收账款,freight-finance,结算与信用管理,pending
-Accounts Payable,应付账款,freight-finance,结算与信用管理,pending
-Aging Bucket,账龄区间,freight-finance,结算与信用管理,pending
-Overdue Account,逾期账款,freight-finance,结算与信用管理,pending
-Delinquency,账款拖欠,freight-finance,结算与信用管理,pending
-Payment Default,付款违约,freight-finance,结算与信用管理,pending
-Bad Debt,坏账,freight-finance,结算与信用管理,pending
-Write-Off,账款核销,freight-finance,结算与信用管理,pending
-Debt Collection,债务催收,freight-finance,结算与信用管理,pending
-Collection Letter,催收函,freight-finance,结算与信用管理,pending
-Final Demand,最后催告函,freight-finance,结算与信用管理,pending
-Dunning Notice,催款通知,freight-finance,结算与信用管理,pending
-Payment Reminder,付款提醒,freight-finance,结算与信用管理,pending
-Credit Hold,信用冻结,freight-finance,结算与信用管理,pending
-Stop Credit,停止赊账,freight-finance,结算与信用管理,pending
-Account Suspension,账户暂停,freight-finance,结算与信用管理,pending
-Blacklist,信用黑名单,freight-finance,结算与信用管理,pending
-Credit Review,信用复审,freight-finance,结算与信用管理,pending
-Counterparty Risk,交易对手风险,freight-finance,结算与信用管理,pending
-Late Payment Penalty,逾期违约金,freight-finance,结算与信用管理,pending
-Installment Payment Agreement,分期还款协议,freight-finance,结算与信用管理,pending
-Debt Restructuring,债务重组,freight-finance,结算与信用管理,pending
-Legal Collection Notice,法务催告函,freight-finance,结算与信用管理,pending
-Payment Follow-Up,回款跟进,freight-finance,结算与信用管理,pending
-Cash Collection Forecast,回款预测,freight-finance,结算与信用管理,pending
-Bad Debt Recovery,坏账收回,freight-finance,结算与信用管理,pending
-Duty Deferment Account,关税递延账户,freight-finance,结算与信用管理,pending
-Red Clause Credit,预支条款信用证,freight-finance,结算与信用管理,pending
-Stale Credit,过期信用证,freight-finance,结算与信用管理,pending
-Guarantee Validity,保函有效期,freight-finance,结算与信用管理,pending
-Expiry Date of Guarantee,保函到期日,freight-finance,结算与信用管理,pending
-Guarantor,担保人,freight-finance,结算与信用管理,pending
-Suretyship,保证担保,freight-finance,结算与信用管理,pending
-Joint and Several Liability,连带责任担保,freight-finance,结算与信用管理,pending
-Cash Margin,现金保证金,freight-finance,结算与信用管理,pending
-Collateral,抵押物,freight-finance,结算与信用管理,pending
-Pledge,质押,freight-finance,结算与信用管理,pending
-Mortgage,抵押,freight-finance,结算与信用管理,pending
-Lien,留置权,freight-finance,结算与信用管理,pending
-Receivables Pledge Financing,应收账款质押融资,freight-finance,结算与信用管理,pending
-Freight Invoice Financing,运费发票融资,freight-finance,结算与信用管理,pending
-Bill of Lading Financing,提单融资,freight-finance,结算与信用管理,pending
-Cargo Financing,货物融资,freight-finance,结算与信用管理,pending
-Goods Pledge Financing,货押融资,freight-finance,结算与信用管理,pending
-Dynamic Pledge Financing,动态质押融资,freight-finance,结算与信用管理,pending
-Static Pledge Financing,静态质押融资,freight-finance,结算与信用管理,pending
-Floating Charge on Inventory,存货浮动抵押,freight-finance,结算与信用管理,pending
-Export Credit,出口信贷,freight-finance,结算与信用管理,pending
-Discounting of Drafts,汇票贴现,freight-finance,结算与信用管理,pending
-Pre-Shipment Finance,装运前融资,freight-finance,结算与信用管理,pending
-Post-Shipment Finance,装运后融资,freight-finance,结算与信用管理,pending
-Vendor Financing,供应商融资,freight-finance,结算与信用管理,pending
-Dealer Financing,经销商融资,freight-finance,结算与信用管理,pending
-Channel Financing,渠道融资,freight-finance,结算与信用管理,pending
-Asset-Based Lending,资产支持贷款,freight-finance,结算与信用管理,pending
-Freight Derivatives,运费衍生品,freight-finance,结算与信用管理,pending
-Demurrage Free Days,滞港免费期,freight-finance,结算与信用管理,pending
-Detention Free Days,滞箱免费期,freight-finance,结算与信用管理,pending
-Maximum Free Days,最长免费天数,freight-finance,结算与信用管理,pending
-Detention Rate,滞箱费率,freight-finance,结算与信用管理,pending
-Sliding Scale Demurrage,阶梯式滞期费,freight-finance,结算与信用管理,pending
-Tiered Detention Rate,阶梯式滞箱费率,freight-finance,结算与信用管理,pending
-Detention Invoice,滞箱费账单,freight-finance,结算与信用管理,pending
-Fee Waiver Request,费用减免申请,freight-finance,结算与信用管理,pending
-Goodwill Waiver,通融减免,freight-finance,结算与信用管理,pending
+Exchange Rate Fluctuation,汇率波动,freight-finance,结算与信用管理,published
+FX Volatility,外汇波动率,freight-finance,结算与信用管理,published
+FX Forward,外汇远期交易,freight-finance,结算与信用管理,published
+FX Option,外汇期权,freight-finance,结算与信用管理,published
+Currency Mismatch,币种错配,freight-finance,结算与信用管理,published
+Exchange Rate Clause,汇率条款,freight-finance,结算与信用管理,published
+Transfer Risk,转移风险,freight-finance,结算与信用管理,published
+Inconvertibility Risk,兑换风险,freight-finance,结算与信用管理,published
+Exchange Gain,汇兑收益,freight-finance,结算与信用管理,published
+Exchange Loss,汇兑损失,freight-finance,结算与信用管理,published
+Middle Rate,中间汇率,freight-finance,结算与信用管理,published
+Buying Rate,买入价,freight-finance,结算与信用管理,published
+Selling Rate,卖出价,freight-finance,结算与信用管理,published
+Official Rate,官方汇率,freight-finance,结算与信用管理,published
+Reference Rate,参考汇率,freight-finance,结算与信用管理,published
+Par Value,货币平价,freight-finance,结算与信用管理,published
+Managed Float Rate,管理浮动汇率,freight-finance,结算与信用管理,published
+Pegged Exchange Rate,钉住汇率,freight-finance,结算与信用管理,published
+Currency Basket,货币篮子,freight-finance,结算与信用管理,published
+Multi-Currency Billing,多币种计费,freight-finance,结算与信用管理,published
+Currency Revaluation,货币重估,freight-finance,结算与信用管理,published
+Foreign Exchange Purchase,购汇,freight-finance,结算与信用管理,published
+Credit Policy,信用政策,freight-finance,结算与信用管理,published
+Credit Assessment,信用评估,freight-finance,结算与信用管理,published
+Credit Rating,信用评级,freight-finance,结算与信用管理,published
+Credit Scoring,信用评分,freight-finance,结算与信用管理,published
+Credit Check,信用审查,freight-finance,结算与信用管理,published
+Credit Investigation,资信调查,freight-finance,结算与信用管理,published
+Credit Standing,信用状况,freight-finance,结算与信用管理,published
+Creditworthiness,偿付能力,freight-finance,结算与信用管理,published
+Customer Credit Profile,客户信用档案,freight-finance,结算与信用管理,published
+Trade Credit,商业信用,freight-finance,结算与信用管理,published
+Credit Insurance,信用保险,freight-finance,结算与信用管理,published
+Accounts Receivable,应收账款,freight-finance,结算与信用管理,published
+Accounts Payable,应付账款,freight-finance,结算与信用管理,published
+Aging Bucket,账龄区间,freight-finance,结算与信用管理,published
+Overdue Account,逾期账款,freight-finance,结算与信用管理,published
+Delinquency,账款拖欠,freight-finance,结算与信用管理,published
+Payment Default,付款违约,freight-finance,结算与信用管理,published
+Bad Debt,坏账,freight-finance,结算与信用管理,published
+Write-Off,账款核销,freight-finance,结算与信用管理,published
+Debt Collection,债务催收,freight-finance,结算与信用管理,published
+Collection Letter,催收函,freight-finance,结算与信用管理,published
+Final Demand,最后催告函,freight-finance,结算与信用管理,published
+Dunning Notice,催款通知,freight-finance,结算与信用管理,published
+Payment Reminder,付款提醒,freight-finance,结算与信用管理,published
+Credit Hold,信用冻结,freight-finance,结算与信用管理,published
+Stop Credit,停止赊账,freight-finance,结算与信用管理,published
+Account Suspension,账户暂停,freight-finance,结算与信用管理,published
+Blacklist,信用黑名单,freight-finance,结算与信用管理,published
+Credit Review,信用复审,freight-finance,结算与信用管理,published
+Counterparty Risk,交易对手风险,freight-finance,结算与信用管理,published
+Late Payment Penalty,逾期违约金,freight-finance,结算与信用管理,published
+Installment Payment Agreement,分期还款协议,freight-finance,结算与信用管理,published
+Debt Restructuring,债务重组,freight-finance,结算与信用管理,published
+Legal Collection Notice,法务催告函,freight-finance,结算与信用管理,published
+Payment Follow-Up,回款跟进,freight-finance,结算与信用管理,published
+Cash Collection Forecast,回款预测,freight-finance,结算与信用管理,published
+Bad Debt Recovery,坏账收回,freight-finance,结算与信用管理,published
+Duty Deferment Account,关税递延账户,freight-finance,结算与信用管理,published
+Red Clause Credit,预支条款信用证,freight-finance,结算与信用管理,published
+Stale Credit,过期信用证,freight-finance,结算与信用管理,published
+Guarantee Validity,保函有效期,freight-finance,结算与信用管理,published
+Expiry Date of Guarantee,保函到期日,freight-finance,结算与信用管理,published
+Guarantor,担保人,freight-finance,结算与信用管理,published
+Suretyship,保证担保,freight-finance,结算与信用管理,published
+Joint and Several Liability,连带责任担保,freight-finance,结算与信用管理,published
+Cash Margin,现金保证金,freight-finance,结算与信用管理,published
+Collateral,抵押物,freight-finance,结算与信用管理,published
+Pledge,质押,freight-finance,结算与信用管理,published
+Mortgage,抵押,freight-finance,结算与信用管理,published
+Lien,留置权,freight-finance,结算与信用管理,published
+Receivables Pledge Financing,应收账款质押融资,freight-finance,结算与信用管理,published
+Freight Invoice Financing,运费发票融资,freight-finance,结算与信用管理,published
+Bill of Lading Financing,提单融资,freight-finance,结算与信用管理,published
+Cargo Financing,货物融资,freight-finance,结算与信用管理,published
+Goods Pledge Financing,货押融资,freight-finance,结算与信用管理,published
+Dynamic Pledge Financing,动态质押融资,freight-finance,结算与信用管理,published
+Static Pledge Financing,静态质押融资,freight-finance,结算与信用管理,published
+Floating Charge on Inventory,存货浮动抵押,freight-finance,结算与信用管理,published
+Export Credit,出口信贷,freight-finance,结算与信用管理,published
+Discounting of Drafts,汇票贴现,freight-finance,结算与信用管理,published
+Pre-Shipment Finance,装运前融资,freight-finance,结算与信用管理,published
+Post-Shipment Finance,装运后融资,freight-finance,结算与信用管理,published
+Vendor Financing,供应商融资,freight-finance,结算与信用管理,published
+Dealer Financing,经销商融资,freight-finance,结算与信用管理,published
+Channel Financing,渠道融资,freight-finance,结算与信用管理,published
+Asset-Based Lending,资产支持贷款,freight-finance,结算与信用管理,published
+Freight Derivatives,运费衍生品,freight-finance,结算与信用管理,published
+Demurrage Free Days,滞港免费期,freight-finance,结算与信用管理,published
+Detention Free Days,滞箱免费期,freight-finance,结算与信用管理,published
+Maximum Free Days,最长免费天数,freight-finance,结算与信用管理,published
+Detention Rate,滞箱费率,freight-finance,结算与信用管理,published
+Sliding Scale Demurrage,阶梯式滞期费,freight-finance,结算与信用管理,published
+Tiered Detention Rate,阶梯式滞箱费率,freight-finance,结算与信用管理,published
+Detention Invoice,滞箱费账单,freight-finance,结算与信用管理,published
+Fee Waiver Request,费用减免申请,freight-finance,结算与信用管理,published
+Goodwill Waiver,通融减免,freight-finance,结算与信用管理,published
 Port Storage Charge,港口堆存费,freight-finance,结算与信用管理,pending
 Container Yard Storage Charge,堆场堆存费,freight-finance,结算与信用管理,pending
 Container Freight Station Charge,货运站操作费,freight-finance,结算与信用管理,pending
