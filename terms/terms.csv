@@ -13562,106 +13562,106 @@ Tiered Detention Rate,阶梯式滞箱费率,freight-finance,结算与信用管�
 Detention Invoice,滞箱费账单,freight-finance,结算与信用管理,published
 Fee Waiver Request,费用减免申请,freight-finance,结算与信用管理,published
 Goodwill Waiver,通融减免,freight-finance,结算与信用管理,published
-Port Storage Charge,港口堆存费,freight-finance,结算与信用管理,pending
-Container Yard Storage Charge,堆场堆存费,freight-finance,结算与信用管理,pending
-Container Freight Station Charge,货运站操作费,freight-finance,结算与信用管理,pending
-Warehouse Storage Charge,仓库存储费,freight-finance,结算与信用管理,pending
-Quay Rent,码头堆租,freight-finance,结算与信用管理,pending
-Ground Rent,场地租金,freight-finance,结算与信用管理,pending
-Overstay Surcharge,超期滞留附加费,freight-finance,结算与信用管理,pending
-Idle Container Fee,空箱滞留费,freight-finance,结算与信用管理,pending
-Empty Container Handling Charge,空箱操作费,freight-finance,结算与信用管理,pending
-Container Damage Charge,集装箱破损费,freight-finance,结算与信用管理,pending
-Container Repair Estimate,修箱估价单,freight-finance,结算与信用管理,pending
-Container Survey Report,验箱报告,freight-finance,结算与信用管理,pending
-Demurrage Calculation,滞期费计算,freight-finance,结算与信用管理,pending
-Demurrage Dispute,滞期费争议,freight-finance,结算与信用管理,pending
-Detention Dispute,滞箱费争议,freight-finance,结算与信用管理,pending
-Demurrage Cap,滞期费封顶,freight-finance,结算与信用管理,pending
-Value Added Tax,增值税,freight-finance,结算与信用管理,pending
-Ordinary VAT Invoice,增值税普通发票,freight-finance,结算与信用管理,pending
-Input VAT,进项税额,freight-finance,结算与信用管理,pending
-Output VAT,销项税额,freight-finance,结算与信用管理,pending
-VAT Refund,增值税退税,freight-finance,结算与信用管理,pending
-Tax Rebate Rate,退税率,freight-finance,结算与信用管理,pending
-Import VAT Deferment,进口增值税递延,freight-finance,结算与信用管理,pending
-Tax Identification Number,纳税人识别号,freight-finance,结算与信用管理,pending
-Unified Social Credit Code,统一社会信用代码,freight-finance,结算与信用管理,pending
-Payment on Behalf,代付款项,freight-finance,结算与信用管理,pending
-Collection on Behalf,代收款项,freight-finance,结算与信用管理,pending
-Disbursement,垫付费用,freight-finance,结算与信用管理,pending
-Out-of-Pocket Expenses,代垫杂费,freight-finance,结算与信用管理,pending
-Advance and Recovery,垫款与追偿,freight-finance,结算与信用管理,pending
-Agency Advance,代理垫款,freight-finance,结算与信用管理,pending
-Destination Charges Collection,目的地费用代收,freight-finance,结算与信用管理,pending
-Marine Insurance,海上保险,insurance-claims,海上保险与理赔,pending
-Ocean Marine Cargo Insurance,海洋运输货物保险,insurance-claims,海上保险与理赔,pending
-Land Transportation Cargo Insurance,陆上运输货物保险,insurance-claims,海上保险与理赔,pending
-Air Transportation Cargo Insurance,航空运输货物保险,insurance-claims,海上保险与理赔,pending
-Through Transportation Insurance,联运货物保险,insurance-claims,海上保险与理赔,pending
-China Insurance Clauses (CIC),中国保险条款,insurance-claims,海上保险与理赔,pending
-Hull Policy,船舶保险单,insurance-claims,海上保险与理赔,pending
-Port Risk Policy,港口保险单,insurance-claims,海上保险与理赔,pending
-Insurance Slip,承保条,insurance-claims,海上保险与理赔,pending
-Insurer,保险人,insurance-claims,海上保险与理赔,pending
-Return of Premium,保险费退费,insurance-claims,海上保险与理赔,pending
-Facultative Reinsurance,临时分保,insurance-claims,海上保险与理赔,pending
-Endorsement,批单,insurance-claims,海上保险与理赔,pending
-Period of Cover,保险期间,insurance-claims,海上保险与理赔,pending
-Inception Date,起保日期,insurance-claims,海上保险与理赔,pending
-Attachment,责任开始,insurance-claims,海上保险与理赔,pending
-Extended Cover,扩展承保,insurance-claims,海上保险与理赔,pending
-Void Policy,无效保单,insurance-claims,海上保险与理赔,pending
-Null and Void,自始无效,insurance-claims,海上保险与理赔,pending
-Waiver,弃权,insurance-claims,海上保险与理赔,pending
-Negligence,过失,insurance-claims,海上保险与理赔,pending
-Exclusion Clause,除外条款,insurance-claims,海上保险与理赔,pending
-Consequential Loss,间接损失,insurance-claims,海上保险与理赔,pending
-Loss of Market,市场损失,insurance-claims,海上保险与理赔,pending
-Delay in Voyage,航程延迟损失,insurance-claims,海上保险与理赔,pending
-Depreciation,贬值,insurance-claims,海上保险与理赔,pending
-Free of All Average,单独海损不赔,insurance-claims,海上保险与理赔,pending
-Additional Risk,附加险,insurance-claims,海上保险与理赔,pending
-Institute War Risks Clauses (Cargo),协会货物战争险条款,insurance-claims,海上保险与理赔,pending
-Institute War and Strikes Clauses,协会战争与罢工险条款,insurance-claims,海上保险与理赔,pending
-Institute Commodity Trades Clauses,协会大宗商品贸易条款,insurance-claims,海上保险与理赔,pending
-Institute Coal Trade Clauses,协会煤炭贸易条款,insurance-claims,海上保险与理赔,pending
-Nuclear Weapons Exclusion Clause,核武器除外条款,insurance-claims,海上保险与理赔,pending
-Transit Clause,运输条款（风险终止条款）,insurance-claims,海上保险与理赔,pending
-Continuation of Journey Clause,续运条款,insurance-claims,海上保险与理赔,pending
-Suing and Labouring Clause,施救费用条款,insurance-claims,海上保险与理赔,pending
-Notice of Claim Clause,索赔通知条款,insurance-claims,海上保险与理赔,pending
-Claims Control Clause,理赔控制条款,insurance-claims,海上保险与理赔,pending
-Institute Voyage Clauses (Hulls),协会船舶航次条款,insurance-claims,海上保险与理赔,pending
-Extraordinary Sacrifice,非常牺牲,insurance-claims,海上保险与理赔,pending
-Extraordinary Expenditure,非常费用,insurance-claims,海上保险与理赔,pending
-Jettison of Cargo,抛弃货物,insurance-claims,海上保险与理赔,pending
-Non-Separation Agreement,不分离协议,insurance-claims,海上保险与理赔,pending
-Average Adjustment,海损理算,insurance-claims,海上保险与理赔,pending
-Association of Average Adjusters,海损理算师协会,insurance-claims,海上保险与理赔,pending
-Professional Salvor,专业救助人,insurance-claims,海上保险与理赔,pending
-Salvage Vessel,救助船舶,insurance-claims,海上保险与理赔,pending
-Lloyd's Open Form (LOF),劳氏救助格式合同,insurance-claims,海上保险与理赔,pending
-Special Compensation P&I Clauses (SCOPIC),特殊补偿保赔条款,insurance-claims,海上保险与理赔,pending
-Salvage Security,救助担保金,insurance-claims,海上保险与理赔,pending
-Salvage Bond,救助担保书,insurance-claims,海上保险与理赔,pending
-Salvage Arbitration,救助仲裁,insurance-claims,海上保险与理赔,pending
-Property Salvage,财产救助,insurance-claims,海上保险与理赔,pending
-Assistance,救助协助,insurance-claims,海上保险与理赔,pending
-International Convention on Salvage 1989,1989年国际救助公约,insurance-claims,海上保险与理赔,pending
-Derelict,遗弃船舶,insurance-claims,海上保险与理赔,pending
-Flotsam,海上漂浮物,insurance-claims,海上保险与理赔,pending
-Jetsam,投弃入海货物,insurance-claims,海上保险与理赔,pending
-Wreck,沉船残骸,insurance-claims,海上保险与理赔,pending
-Wreck Removal Cost,沉船清除费用,insurance-claims,海上保险与理赔,pending
-Direct Action Agreement,直接诉讼协议,insurance-claims,海上保险与理赔,pending
-Certificate of Entry,保赔入会证书,insurance-claims,海上保险与理赔,pending
-Entered Vessel,入会船舶,insurance-claims,海上保险与理赔,pending
-Club Rules,保赔协会章程,insurance-claims,海上保险与理赔,pending
-P&I Cover,保赔责任范围,insurance-claims,海上保险与理赔,pending
-Letter of Guarantee,担保函,insurance-claims,海上保险与理赔,pending
-Calls,保赔会费,insurance-claims,海上保险与理赔,pending
-Advance Call,预付会费,insurance-claims,海上保险与理赔,pending
+Port Storage Charge,港口堆存费,freight-finance,结算与信用管理,published
+Container Yard Storage Charge,堆场堆存费,freight-finance,结算与信用管理,published
+Container Freight Station Charge,货运站操作费,freight-finance,结算与信用管理,published
+Warehouse Storage Charge,仓库存储费,freight-finance,结算与信用管理,published
+Quay Rent,码头堆租,freight-finance,结算与信用管理,published
+Ground Rent,场地租金,freight-finance,结算与信用管理,published
+Overstay Surcharge,超期滞留附加费,freight-finance,结算与信用管理,published
+Idle Container Fee,空箱滞留费,freight-finance,结算与信用管理,published
+Empty Container Handling Charge,空箱操作费,freight-finance,结算与信用管理,published
+Container Damage Charge,集装箱破损费,freight-finance,结算与信用管理,published
+Container Repair Estimate,修箱估价单,freight-finance,结算与信用管理,published
+Container Survey Report,验箱报告,freight-finance,结算与信用管理,published
+Demurrage Calculation,滞期费计算,freight-finance,结算与信用管理,published
+Demurrage Dispute,滞期费争议,freight-finance,结算与信用管理,published
+Detention Dispute,滞箱费争议,freight-finance,结算与信用管理,published
+Demurrage Cap,滞期费封顶,freight-finance,结算与信用管理,published
+Value Added Tax,增值税,freight-finance,结算与信用管理,published
+Ordinary VAT Invoice,增值税普通发票,freight-finance,结算与信用管理,published
+Input VAT,进项税额,freight-finance,结算与信用管理,published
+Output VAT,销项税额,freight-finance,结算与信用管理,published
+VAT Refund,增值税退税,freight-finance,结算与信用管理,published
+Tax Rebate Rate,退税率,freight-finance,结算与信用管理,published
+Import VAT Deferment,进口增值税递延,freight-finance,结算与信用管理,published
+Tax Identification Number,纳税人识别号,freight-finance,结算与信用管理,published
+Unified Social Credit Code,统一社会信用代码,freight-finance,结算与信用管理,published
+Payment on Behalf,代付款项,freight-finance,结算与信用管理,published
+Collection on Behalf,代收款项,freight-finance,结算与信用管理,published
+Disbursement,垫付费用,freight-finance,结算与信用管理,published
+Out-of-Pocket Expenses,代垫杂费,freight-finance,结算与信用管理,published
+Advance and Recovery,垫款与追偿,freight-finance,结算与信用管理,published
+Agency Advance,代理垫款,freight-finance,结算与信用管理,published
+Destination Charges Collection,目的地费用代收,freight-finance,结算与信用管理,published
+Marine Insurance,海上保险,insurance-claims,海上保险与理赔,published
+Ocean Marine Cargo Insurance,海洋运输货物保险,insurance-claims,海上保险与理赔,published
+Land Transportation Cargo Insurance,陆上运输货物保险,insurance-claims,海上保险与理赔,published
+Air Transportation Cargo Insurance,航空运输货物保险,insurance-claims,海上保险与理赔,published
+Through Transportation Insurance,联运货物保险,insurance-claims,海上保险与理赔,published
+China Insurance Clauses (CIC),中国保险条款,insurance-claims,海上保险与理赔,published
+Hull Policy,船舶保险单,insurance-claims,海上保险与理赔,published
+Port Risk Policy,港口保险单,insurance-claims,海上保险与理赔,published
+Insurance Slip,承保条,insurance-claims,海上保险与理赔,published
+Insurer,保险人,insurance-claims,海上保险与理赔,published
+Return of Premium,保险费退费,insurance-claims,海上保险与理赔,published
+Facultative Reinsurance,临时分保,insurance-claims,海上保险与理赔,published
+Endorsement,批单,insurance-claims,海上保险与理赔,published
+Period of Cover,保险期间,insurance-claims,海上保险与理赔,published
+Inception Date,起保日期,insurance-claims,海上保险与理赔,published
+Attachment,责任开始,insurance-claims,海上保险与理赔,published
+Extended Cover,扩展承保,insurance-claims,海上保险与理赔,published
+Void Policy,无效保单,insurance-claims,海上保险与理赔,published
+Null and Void,自始无效,insurance-claims,海上保险与理赔,published
+Waiver,弃权,insurance-claims,海上保险与理赔,published
+Negligence,过失,insurance-claims,海上保险与理赔,published
+Exclusion Clause,除外条款,insurance-claims,海上保险与理赔,published
+Consequential Loss,间接损失,insurance-claims,海上保险与理赔,published
+Loss of Market,市场损失,insurance-claims,海上保险与理赔,published
+Delay in Voyage,航程延迟损失,insurance-claims,海上保险与理赔,published
+Depreciation,贬值,insurance-claims,海上保险与理赔,published
+Free of All Average,单独海损不赔,insurance-claims,海上保险与理赔,published
+Additional Risk,附加险,insurance-claims,海上保险与理赔,published
+Institute War Risks Clauses (Cargo),协会货物战争险条款,insurance-claims,海上保险与理赔,published
+Institute War and Strikes Clauses,协会战争与罢工险条款,insurance-claims,海上保险与理赔,published
+Institute Commodity Trades Clauses,协会大宗商品贸易条款,insurance-claims,海上保险与理赔,published
+Institute Coal Trade Clauses,协会煤炭贸易条款,insurance-claims,海上保险与理赔,published
+Nuclear Weapons Exclusion Clause,核武器除外条款,insurance-claims,海上保险与理赔,published
+Transit Clause,运输条款（风险终止条款）,insurance-claims,海上保险与理赔,published
+Continuation of Journey Clause,续运条款,insurance-claims,海上保险与理赔,published
+Suing and Labouring Clause,施救费用条款,insurance-claims,海上保险与理赔,published
+Notice of Claim Clause,索赔通知条款,insurance-claims,海上保险与理赔,published
+Claims Control Clause,理赔控制条款,insurance-claims,海上保险与理赔,published
+Institute Voyage Clauses (Hulls),协会船舶航次条款,insurance-claims,海上保险与理赔,published
+Extraordinary Sacrifice,非常牺牲,insurance-claims,海上保险与理赔,published
+Extraordinary Expenditure,非常费用,insurance-claims,海上保险与理赔,published
+Jettison of Cargo,抛弃货物,insurance-claims,海上保险与理赔,published
+Non-Separation Agreement,不分离协议,insurance-claims,海上保险与理赔,published
+Average Adjustment,海损理算,insurance-claims,海上保险与理赔,published
+Association of Average Adjusters,海损理算师协会,insurance-claims,海上保险与理赔,published
+Professional Salvor,专业救助人,insurance-claims,海上保险与理赔,published
+Salvage Vessel,救助船舶,insurance-claims,海上保险与理赔,published
+Lloyd's Open Form (LOF),劳氏救助格式合同,insurance-claims,海上保险与理赔,published
+Special Compensation P&I Clauses (SCOPIC),特殊补偿保赔条款,insurance-claims,海上保险与理赔,published
+Salvage Security,救助担保金,insurance-claims,海上保险与理赔,published
+Salvage Bond,救助担保书,insurance-claims,海上保险与理赔,published
+Salvage Arbitration,救助仲裁,insurance-claims,海上保险与理赔,published
+Property Salvage,财产救助,insurance-claims,海上保险与理赔,published
+Assistance,救助协助,insurance-claims,海上保险与理赔,published
+International Convention on Salvage 1989,1989年国际救助公约,insurance-claims,海上保险与理赔,published
+Derelict,遗弃船舶,insurance-claims,海上保险与理赔,published
+Flotsam,海上漂浮物,insurance-claims,海上保险与理赔,published
+Jetsam,投弃入海货物,insurance-claims,海上保险与理赔,published
+Wreck,沉船残骸,insurance-claims,海上保险与理赔,published
+Wreck Removal Cost,沉船清除费用,insurance-claims,海上保险与理赔,published
+Direct Action Agreement,直接诉讼协议,insurance-claims,海上保险与理赔,published
+Certificate of Entry,保赔入会证书,insurance-claims,海上保险与理赔,published
+Entered Vessel,入会船舶,insurance-claims,海上保险与理赔,published
+Club Rules,保赔协会章程,insurance-claims,海上保险与理赔,published
+P&I Cover,保赔责任范围,insurance-claims,海上保险与理赔,published
+Letter of Guarantee,担保函,insurance-claims,海上保险与理赔,published
+Calls,保赔会费,insurance-claims,海上保险与理赔,published
+Advance Call,预付会费,insurance-claims,海上保险与理赔,published
 Supplementary Call,补充会费,insurance-claims,海上保险与理赔,pending
 Release Call,了结会费,insurance-claims,海上保险与理赔,pending
 Bunker Spill Liability,燃油泄漏污染责任,insurance-claims,海上保险与理赔,pending
