@@ -14061,106 +14061,106 @@ mixed reality,混合现实,digital-logistics,物流科技与数字化,published
 operations research,运筹学,digital-logistics,物流科技与数字化,published
 optimization solver,优化求解器,digital-logistics,物流科技与数字化,published
 heuristic algorithm,启发式算法,digital-logistics,物流科技与数字化,published
-metaheuristic,元启发式算法,digital-logistics,物流科技与数字化,pending
-dynamic programming,动态规划,digital-logistics,物流科技与数字化,pending
-ant colony optimization,蚁群优化算法,digital-logistics,物流科技与数字化,pending
-process mining,流程挖掘,digital-logistics,物流科技与数字化,pending
-supply chain control tower,供应链控制塔,digital-logistics,物流科技与数字化,pending
-flight tracking,航班跟踪,digital-logistics,物流科技与数字化,pending
-container visibility,集装箱可视化,digital-logistics,物流科技与数字化,pending
-supply chain risk monitoring,供应链风险监控,digital-logistics,物流科技与数字化,pending
-electronic proof of delivery,电子交货凭证,digital-logistics,物流科技与数字化,pending
-telemetry,遥测,digital-logistics,物流科技与数字化,pending
-cold chain visibility,冷链可视化,digital-logistics,物流科技与数字化,pending
-IoT tracking,物联网跟踪,digital-logistics,物流科技与数字化,pending
-supply chain analytics,供应链分析,digital-logistics,物流科技与数字化,pending
-logistics analytics,物流分析,digital-logistics,物流科技与数字化,pending
-predictive alerting,预测性告警,digital-logistics,物流科技与数字化,pending
-e-commerce fulfillment,电商履约,digital-logistics,物流科技与数字化,pending
-fulfillment network,履约网络,digital-logistics,物流科技与数字化,pending
-order routing,订单路由,digital-logistics,物流科技与数字化,pending
-order splitting,订单拆分,digital-logistics,物流科技与数字化,pending
-inventory allocation,库存分配,digital-logistics,物流科技与数字化,pending
-safety stock optimization,安全库存优化,digital-logistics,物流科技与数字化,pending
-inventory optimization,库存优化,digital-logistics,物流科技与数字化,pending
-barcode scanning,条码扫描,digital-logistics,物流科技与数字化,pending
-packaging automation,包装自动化,digital-logistics,物流科技与数字化,pending
-cubing and weighing,体积称量,digital-logistics,物流科技与数字化,pending
-parcel shop,代收网点,digital-logistics,物流科技与数字化,pending
-PUDO point,自提投递点,digital-logistics,物流科技与数字化,pending
-routing engine,路径规划引擎,digital-logistics,物流科技与数字化,pending
-time window constraint,时间窗约束,digital-logistics,物流科技与数字化,pending
-gig economy delivery,零工经济配送,digital-logistics,物流科技与数字化,pending
-hyperlocal delivery,超本地配送,digital-logistics,物流科技与数字化,pending
-quick commerce,即时零售配送,digital-logistics,物流科技与数字化,pending
-first attempt delivery rate,首次投递成功率,digital-logistics,物流科技与数字化,pending
-unattended delivery,无人值守投递,digital-logistics,物流科技与数字化,pending
-geocoding,地理编码,digital-logistics,物流科技与数字化,pending
-address verification,地址校验,digital-logistics,物流科技与数字化,pending
-stop sequencing,停靠点排序,digital-logistics,物流科技与数字化,pending
-automatic dispatch,自动调度,digital-logistics,物流科技与数字化,pending
-3D load planning,三维装载规划,digital-logistics,物流科技与数字化,pending
-parcel sorting automation,包裹自动分拣,digital-logistics,物流科技与数字化,pending
-automated sorting,自动分拣,digital-logistics,物流科技与数字化,pending
-parcel singulation,包裹单件分离,digital-logistics,物流科技与数字化,pending
-loop sorter,环形分拣机,digital-logistics,物流科技与数字化,pending
-e-cargo bike,电动货运自行车,digital-logistics,物流科技与数字化,pending
-electric delivery van,电动配送车,digital-logistics,物流科技与数字化,pending
-tote-to-person,料箱到人,digital-logistics,物流科技与数字化,pending
-case-to-person,整箱到人,digital-logistics,物流科技与数字化,pending
-pallet shuttle system,托盘穿梭车系统,digital-logistics,物流科技与数字化,pending
-intelligent warehouse,智能仓库,digital-logistics,物流科技与数字化,pending
-robotic mobile fulfillment,机器人移动履约,digital-logistics,物流科技与数字化,pending
-bin picking robot,料箱拣选机器人,digital-logistics,物流科技与数字化,pending
-bin picking,料箱拣选,digital-logistics,物流科技与数字化,pending
-machine vision,机器视觉,digital-logistics,物流科技与数字化,pending
-depth camera,深度相机,digital-logistics,物流科技与数字化,pending
-multi-robot coordination,多机器人协同,digital-logistics,物流科技与数字化,pending
-sortation robot,分拣机器人,digital-logistics,物流科技与数字化,pending
-humanoid robot,人形机器人,digital-logistics,物流科技与数字化,pending
-gripper,机器人夹爪,digital-logistics,物流科技与数字化,pending
-end effector,末端执行器,digital-logistics,物流科技与数字化,pending
-magnetic guidance,磁导引,digital-logistics,物流科技与数字化,pending
-laser guidance,激光导引,digital-logistics,物流科技与数字化,pending
-natural feature navigation,免标记自然导航,digital-logistics,物流科技与数字化,pending
-safety laser scanner,安全激光扫描仪,digital-logistics,物流科技与数字化,pending
-automated quality inspection,自动质检,digital-logistics,物流科技与数字化,pending
-battery swap,换电,digital-logistics,物流科技与数字化,pending
-inventory drone,盘点无人机,digital-logistics,物流科技与数字化,pending
-automated loading system,自动装车系统,digital-logistics,物流科技与数字化,pending
-exoskeleton,外骨骼机器人,digital-logistics,物流科技与数字化,pending
-wearable device,可穿戴设备,digital-logistics,物流科技与数字化,pending
-cargo airship,货运飞艇,digital-logistics,物流科技与数字化,pending
-hybrid airship,混合式飞艇,digital-logistics,物流科技与数字化,pending
-hyperloop,超级高铁,digital-logistics,物流科技与数字化,pending
-hyperloop cargo,超级高铁货运,digital-logistics,物流科技与数字化,pending
-vacuum tube transport,真空管道运输,digital-logistics,物流科技与数字化,pending
-underground freight transportation,地下货运系统,digital-logistics,物流科技与数字化,pending
-underground logistics,地下物流,digital-logistics,物流科技与数字化,pending
-smart highway,智能公路,digital-logistics,物流科技与数字化,pending
-electrified road,电气化公路,digital-logistics,物流科技与数字化,pending
-dynamic wireless charging,动态无线充电,digital-logistics,物流科技与数字化,pending
-maglev freight,磁悬浮货运,digital-logistics,物流科技与数字化,pending
-personal rapid transit,个人快速交通,digital-logistics,物流科技与数字化,pending
-automated people mover,自动旅客捷运系统,digital-logistics,物流科技与数字化,pending
-high-altitude platform station,高空平台系统,digital-logistics,物流科技与数字化,pending
-autonomous rail rapid transit,智轨列车,digital-logistics,物流科技与数字化,pending
-electronic product code,电子产品编码,digital-logistics,物流科技与数字化,pending
-artificial intelligence,人工智能,digital-logistics,物流科技与数字化,pending
-digital platform,数字平台,digital-logistics,物流科技与数字化,pending
-smart freight,智能货运,digital-logistics,物流科技与数字化,pending
-IMO Assembly,IMO 大会,trade-terms,海事法规公约,pending
-IMO Council,IMO 理事会,trade-terms,海事法规公约,pending
-Maritime Safety Committee (MSC),海上安全委员会,trade-terms,海事法规公约,pending
-Marine Environment Protection Committee (MEPC),海洋环境保护委员会,trade-terms,海事法规公约,pending
-Sub-Committee on Ship Design and Construction (SDC),船舶设计与建造分委会,trade-terms,海事法规公约,pending
-Sub-Committee on Navigation Communications and Search and Rescue (NCSR),航行通信与搜救分委会,trade-terms,海事法规公约,pending
-Sub-Committee on Pollution Prevention and Response (PPR),防污染与响应分委会,trade-terms,海事法规公约,pending
-Sub-Committee on Carriage of Cargoes and Containers (CCC),货物运输与集装箱分委会,trade-terms,海事法规公约,pending
-Sub-Committee on Ship Systems and Equipment (SSE),船舶系统与设备分委会,trade-terms,海事法规公约,pending
-Sub-Committee on Human Element Training and Watchkeeping (HTW),人的因素培训与值班分委会,trade-terms,海事法规公约,pending
-Sub-Committee on Implementation of IMO Instruments (III),IMO 文件实施分委会,trade-terms,海事法规公约,pending
-IMO Circulars,IMO 通函,trade-terms,海事法规公约,pending
+metaheuristic,元启发式算法,digital-logistics,物流科技与数字化,published
+dynamic programming,动态规划,digital-logistics,物流科技与数字化,published
+ant colony optimization,蚁群优化算法,digital-logistics,物流科技与数字化,published
+process mining,流程挖掘,digital-logistics,物流科技与数字化,published
+supply chain control tower,供应链控制塔,digital-logistics,物流科技与数字化,published
+flight tracking,航班跟踪,digital-logistics,物流科技与数字化,published
+container visibility,集装箱可视化,digital-logistics,物流科技与数字化,published
+supply chain risk monitoring,供应链风险监控,digital-logistics,物流科技与数字化,published
+electronic proof of delivery,电子交货凭证,digital-logistics,物流科技与数字化,published
+telemetry,遥测,digital-logistics,物流科技与数字化,published
+cold chain visibility,冷链可视化,digital-logistics,物流科技与数字化,published
+IoT tracking,物联网跟踪,digital-logistics,物流科技与数字化,published
+supply chain analytics,供应链分析,digital-logistics,物流科技与数字化,published
+logistics analytics,物流分析,digital-logistics,物流科技与数字化,published
+predictive alerting,预测性告警,digital-logistics,物流科技与数字化,published
+e-commerce fulfillment,电商履约,digital-logistics,物流科技与数字化,published
+fulfillment network,履约网络,digital-logistics,物流科技与数字化,published
+order routing,订单路由,digital-logistics,物流科技与数字化,published
+order splitting,订单拆分,digital-logistics,物流科技与数字化,published
+inventory allocation,库存分配,digital-logistics,物流科技与数字化,published
+safety stock optimization,安全库存优化,digital-logistics,物流科技与数字化,published
+inventory optimization,库存优化,digital-logistics,物流科技与数字化,published
+barcode scanning,条码扫描,digital-logistics,物流科技与数字化,published
+packaging automation,包装自动化,digital-logistics,物流科技与数字化,published
+cubing and weighing,体积称量,digital-logistics,物流科技与数字化,published
+parcel shop,代收网点,digital-logistics,物流科技与数字化,published
+PUDO point,自提投递点,digital-logistics,物流科技与数字化,published
+routing engine,路径规划引擎,digital-logistics,物流科技与数字化,published
+time window constraint,时间窗约束,digital-logistics,物流科技与数字化,published
+gig economy delivery,零工经济配送,digital-logistics,物流科技与数字化,published
+hyperlocal delivery,超本地配送,digital-logistics,物流科技与数字化,published
+quick commerce,即时零售配送,digital-logistics,物流科技与数字化,published
+first attempt delivery rate,首次投递成功率,digital-logistics,物流科技与数字化,published
+unattended delivery,无人值守投递,digital-logistics,物流科技与数字化,published
+geocoding,地理编码,digital-logistics,物流科技与数字化,published
+address verification,地址校验,digital-logistics,物流科技与数字化,published
+stop sequencing,停靠点排序,digital-logistics,物流科技与数字化,published
+automatic dispatch,自动调度,digital-logistics,物流科技与数字化,published
+3D load planning,三维装载规划,digital-logistics,物流科技与数字化,published
+parcel sorting automation,包裹自动分拣,digital-logistics,物流科技与数字化,published
+automated sorting,自动分拣,digital-logistics,物流科技与数字化,published
+parcel singulation,包裹单件分离,digital-logistics,物流科技与数字化,published
+loop sorter,环形分拣机,digital-logistics,物流科技与数字化,published
+e-cargo bike,电动货运自行车,digital-logistics,物流科技与数字化,published
+electric delivery van,电动配送车,digital-logistics,物流科技与数字化,published
+tote-to-person,料箱到人,digital-logistics,物流科技与数字化,published
+case-to-person,整箱到人,digital-logistics,物流科技与数字化,published
+pallet shuttle system,托盘穿梭车系统,digital-logistics,物流科技与数字化,published
+intelligent warehouse,智能仓库,digital-logistics,物流科技与数字化,published
+robotic mobile fulfillment,机器人移动履约,digital-logistics,物流科技与数字化,published
+bin picking robot,料箱拣选机器人,digital-logistics,物流科技与数字化,published
+bin picking,料箱拣选,digital-logistics,物流科技与数字化,published
+machine vision,机器视觉,digital-logistics,物流科技与数字化,published
+depth camera,深度相机,digital-logistics,物流科技与数字化,published
+multi-robot coordination,多机器人协同,digital-logistics,物流科技与数字化,published
+sortation robot,分拣机器人,digital-logistics,物流科技与数字化,published
+humanoid robot,人形机器人,digital-logistics,物流科技与数字化,published
+gripper,机器人夹爪,digital-logistics,物流科技与数字化,published
+end effector,末端执行器,digital-logistics,物流科技与数字化,published
+magnetic guidance,磁导引,digital-logistics,物流科技与数字化,published
+laser guidance,激光导引,digital-logistics,物流科技与数字化,published
+natural feature navigation,免标记自然导航,digital-logistics,物流科技与数字化,published
+safety laser scanner,安全激光扫描仪,digital-logistics,物流科技与数字化,published
+automated quality inspection,自动质检,digital-logistics,物流科技与数字化,published
+battery swap,换电,digital-logistics,物流科技与数字化,published
+inventory drone,盘点无人机,digital-logistics,物流科技与数字化,published
+automated loading system,自动装车系统,digital-logistics,物流科技与数字化,published
+exoskeleton,外骨骼机器人,digital-logistics,物流科技与数字化,published
+wearable device,可穿戴设备,digital-logistics,物流科技与数字化,published
+cargo airship,货运飞艇,digital-logistics,物流科技与数字化,published
+hybrid airship,混合式飞艇,digital-logistics,物流科技与数字化,published
+hyperloop,超级高铁,digital-logistics,物流科技与数字化,published
+hyperloop cargo,超级高铁货运,digital-logistics,物流科技与数字化,published
+vacuum tube transport,真空管道运输,digital-logistics,物流科技与数字化,published
+underground freight transportation,地下货运系统,digital-logistics,物流科技与数字化,published
+underground logistics,地下物流,digital-logistics,物流科技与数字化,published
+smart highway,智能公路,digital-logistics,物流科技与数字化,published
+electrified road,电气化公路,digital-logistics,物流科技与数字化,published
+dynamic wireless charging,动态无线充电,digital-logistics,物流科技与数字化,published
+maglev freight,磁悬浮货运,digital-logistics,物流科技与数字化,published
+personal rapid transit,个人快速交通,digital-logistics,物流科技与数字化,published
+automated people mover,自动旅客捷运系统,digital-logistics,物流科技与数字化,published
+high-altitude platform station,高空平台系统,digital-logistics,物流科技与数字化,published
+autonomous rail rapid transit,智轨列车,digital-logistics,物流科技与数字化,published
+electronic product code,电子产品编码,digital-logistics,物流科技与数字化,published
+artificial intelligence,人工智能,digital-logistics,物流科技与数字化,published
+digital platform,数字平台,digital-logistics,物流科技与数字化,published
+smart freight,智能货运,digital-logistics,物流科技与数字化,published
+IMO Assembly,IMO 大会,trade-terms,海事法规公约,published
+IMO Council,IMO 理事会,trade-terms,海事法规公约,published
+Maritime Safety Committee (MSC),海上安全委员会,trade-terms,海事法规公约,published
+Marine Environment Protection Committee (MEPC),海洋环境保护委员会,trade-terms,海事法规公约,published
+Sub-Committee on Ship Design and Construction (SDC),船舶设计与建造分委会,trade-terms,海事法规公约,published
+Sub-Committee on Navigation Communications and Search and Rescue (NCSR),航行通信与搜救分委会,trade-terms,海事法规公约,published
+Sub-Committee on Pollution Prevention and Response (PPR),防污染与响应分委会,trade-terms,海事法规公约,published
+Sub-Committee on Carriage of Cargoes and Containers (CCC),货物运输与集装箱分委会,trade-terms,海事法规公约,published
+Sub-Committee on Ship Systems and Equipment (SSE),船舶系统与设备分委会,trade-terms,海事法规公约,published
+Sub-Committee on Human Element Training and Watchkeeping (HTW),人的因素培训与值班分委会,trade-terms,海事法规公约,published
+Sub-Committee on Implementation of IMO Instruments (III),IMO 文件实施分委会,trade-terms,海事法规公约,published
+IMO Circulars,IMO 通函,trade-terms,海事法规公约,published
 IMO Resolutions,IMO 决议,trade-terms,海事法规公约,pending
 SOLAS 1974,1974 年国际海上人命安全公约,trade-terms,海事法规公约,pending
 SOLAS Protocol of 1978,1978 年 SOLAS 议定书,trade-terms,海事法规公约,pending
