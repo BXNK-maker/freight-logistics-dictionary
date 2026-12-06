@@ -13961,106 +13961,106 @@ Scalability,可扩展性,digital-logistics,物流科技与数字化,published
 Container,容器,digital-logistics,物流科技与数字化,published
 Docker,Docker容器平台,digital-logistics,物流科技与数字化,published
 Kubernetes,Kubernetes容器编排系统,digital-logistics,物流科技与数字化,published
-Data Encryption,数据加密,digital-logistics,物流科技与数字化,pending
-TLS,传输层安全协议,digital-logistics,物流科技与数字化,pending
-VPN,虚拟专用网络,digital-logistics,物流科技与数字化,pending
-Firewall,防火墙,digital-logistics,物流科技与数字化,pending
-DDoS Attack,分布式拒绝服务攻击,digital-logistics,物流科技与数字化,pending
-Two-Factor Authentication,双因素认证,digital-logistics,物流科技与数字化,pending
-Penetration Testing,渗透测试,digital-logistics,物流科技与数字化,pending
-Vulnerability Scanning,漏洞扫描,digital-logistics,物流科技与数字化,pending
-Data Backup,数据备份,digital-logistics,物流科技与数字化,pending
-Load Balancer,负载均衡器,digital-logistics,物流科技与数字化,pending
-High Availability,高可用性,digital-logistics,物流科技与数字化,pending
-RTO,恢复时间目标,digital-logistics,物流科技与数字化,pending
-RPO,恢复点目标,digital-logistics,物流科技与数字化,pending
-autonomous truck,无人卡车,digital-logistics,物流科技与数字化,pending
-driverless truck,无驾驶员卡车,digital-logistics,物流科技与数字化,pending
-automated driving system,自动驾驶系统,digital-logistics,物流科技与数字化,pending
-SAE automation level,SAE自动驾驶分级,digital-logistics,物流科技与数字化,pending
-teleoperation,遥操作,digital-logistics,物流科技与数字化,pending
-teleoperations center,远程驾驶中心,digital-logistics,物流科技与数字化,pending
-remote driving,远程驾驶,digital-logistics,物流科技与数字化,pending
-remote assistance,远程协助,digital-logistics,物流科技与数字化,pending
-autonomous delivery vehicle,自动驾驶配送车,digital-logistics,物流科技与数字化,pending
-autonomous ship,自主航行船舶,digital-logistics,物流科技与数字化,pending
-maritime autonomous surface ship,海上自主水面船舶,digital-logistics,物流科技与数字化,pending
-unmanned cargo ship,无人货船,digital-logistics,物流科技与数字化,pending
-autonomous navigation,自主导航,digital-logistics,物流科技与数字化,pending
-autonomous train,自主列车,digital-logistics,物流科技与数字化,pending
-driverless metro,无人驾驶地铁,digital-logistics,物流科技与数字化,pending
-autonomous bus,自动驾驶巴士,digital-logistics,物流科技与数字化,pending
-autonomous yard tractor,自动驾驶场内牵引车,digital-logistics,物流科技与数字化,pending
-autonomous haul truck,矿用无人驾驶卡车,digital-logistics,物流科技与数字化,pending
-automated parking,自动泊车,digital-logistics,物流科技与数字化,pending
-automated valet parking,自动代客泊车,digital-logistics,物流科技与数字化,pending
-smart parking,智慧停车,digital-logistics,物流科技与数字化,pending
-SLAM,同步定位与地图构建,digital-logistics,物流科技与数字化,pending
-RTK positioning,RTK定位,digital-logistics,物流科技与数字化,pending
-obstacle detection,障碍物检测,digital-logistics,物流科技与数字化,pending
-obstacle avoidance,避障,digital-logistics,物流科技与数字化,pending
-connected vehicle,网联汽车,digital-logistics,物流科技与数字化,pending
-connected truck,网联卡车,digital-logistics,物流科技与数字化,pending
-V2X,车联网,digital-logistics,物流科技与数字化,pending
-UAV logistics,无人机物流,digital-logistics,物流科技与数字化,pending
-cargo drone,货运无人机,digital-logistics,物流科技与数字化,pending
-drone swarm,无人机集群,digital-logistics,物流科技与数字化,pending
-drone port,无人机机场,digital-logistics,物流科技与数字化,pending
-cargo eVTOL,货运电动垂直起降飞行器,digital-logistics,物流科技与数字化,pending
-urban air mobility,城市空中交通,digital-logistics,物流科技与数字化,pending
-advanced air mobility,先进空中交通,digital-logistics,物流科技与数字化,pending
-unmanned traffic management,无人机交通管理,digital-logistics,物流科技与数字化,pending
-air taxi,空中出租车,digital-logistics,物流科技与数字化,pending
-unmanned gate,无人闸口,digital-logistics,物流科技与数字化,pending
-automated gate system,自动闸口系统,digital-logistics,物流科技与数字化,pending
-smart gate,智能闸口,digital-logistics,物流科技与数字化,pending
-container number recognition,集装箱箱号识别,digital-logistics,物流科技与数字化,pending
-weigh-in-motion,动态称重,digital-logistics,物流科技与数字化,pending
-electronic seal,电子铅封,digital-logistics,物流科技与数字化,pending
-container scanning,集装箱扫描,digital-logistics,物流科技与数字化,pending
-customs automation,海关自动化,digital-logistics,物流科技与数字化,pending
-vessel traffic management system,船舶交通管理系统,digital-logistics,物流科技与数字化,pending
-automated mooring,自动系泊,digital-logistics,物流科技与数字化,pending
-remote-controlled crane,远程遥控起重机,digital-logistics,物流科技与数字化,pending
-quay crane automation,岸桥自动化,digital-logistics,物流科技与数字化,pending
-automated RTG,自动化轮胎式龙门吊,digital-logistics,物流科技与数字化,pending
-IGV,智能引导运输车,digital-logistics,物流科技与数字化,pending
-anti-collision system,防碰撞系统,digital-logistics,物流科技与数字化,pending
-digital yard,数字场站,digital-logistics,物流科技与数字化,pending
-connected container,联网集装箱,digital-logistics,物流科技与数字化,pending
-container tracking device,集装箱跟踪器,digital-logistics,物流科技与数字化,pending
-cold chain IoT monitoring,冷链物联网监控,digital-logistics,物流科技与数字化,pending
-electronic cargo tracking,电子货物跟踪,digital-logistics,物流科技与数字化,pending
-digital thread,数字线程,digital-logistics,物流科技与数字化,pending
-digital shadow,数字影子,digital-logistics,物流科技与数字化,pending
-cyber-physical system,信息物理系统,digital-logistics,物流科技与数字化,pending
-physical internet,物理互联网,digital-logistics,物流科技与数字化,pending
-virtual commissioning,虚拟调试,digital-logistics,物流科技与数字化,pending
-virtual testing,虚拟测试,digital-logistics,物流科技与数字化,pending
-discrete event simulation,离散事件仿真,digital-logistics,物流科技与数字化,pending
-agent-based simulation,基于智能体的仿真,digital-logistics,物流科技与数字化,pending
-Monte Carlo simulation,蒙特卡罗仿真,digital-logistics,物流科技与数字化,pending
-scenario simulation,情景仿真,digital-logistics,物流科技与数字化,pending
-what-if analysis,假设分析,digital-logistics,物流科技与数字化,pending
-capacity planning,产能规划,digital-logistics,物流科技与数字化,pending
-throughput analysis,吞吐量分析,digital-logistics,物流科技与数字化,pending
-bottleneck analysis,瓶颈分析,digital-logistics,物流科技与数字化,pending
-queueing theory,排队论,digital-logistics,物流科技与数字化,pending
-warehouse simulation,仓库仿真,digital-logistics,物流科技与数字化,pending
-logistics simulation,物流仿真,digital-logistics,物流科技与数字化,pending
-traffic simulation,交通仿真,digital-logistics,物流科技与数字化,pending
-material flow simulation,物料流仿真,digital-logistics,物流科技与数字化,pending
-real-time simulation,实时仿真,digital-logistics,物流科技与数字化,pending
-hardware-in-the-loop,硬件在环,digital-logistics,物流科技与数字化,pending
-physics engine,物理引擎,digital-logistics,物流科技与数字化,pending
-synthetic data,合成数据,digital-logistics,物流科技与数字化,pending
-sim-to-real,仿真到现实迁移,digital-logistics,物流科技与数字化,pending
-3D visualization,三维可视化,digital-logistics,物流科技与数字化,pending
-virtual reality training,虚拟现实培训,digital-logistics,物流科技与数字化,pending
-mixed reality,混合现实,digital-logistics,物流科技与数字化,pending
-operations research,运筹学,digital-logistics,物流科技与数字化,pending
-optimization solver,优化求解器,digital-logistics,物流科技与数字化,pending
-heuristic algorithm,启发式算法,digital-logistics,物流科技与数字化,pending
+Data Encryption,数据加密,digital-logistics,物流科技与数字化,published
+TLS,传输层安全协议,digital-logistics,物流科技与数字化,published
+VPN,虚拟专用网络,digital-logistics,物流科技与数字化,published
+Firewall,防火墙,digital-logistics,物流科技与数字化,published
+DDoS Attack,分布式拒绝服务攻击,digital-logistics,物流科技与数字化,published
+Two-Factor Authentication,双因素认证,digital-logistics,物流科技与数字化,published
+Penetration Testing,渗透测试,digital-logistics,物流科技与数字化,published
+Vulnerability Scanning,漏洞扫描,digital-logistics,物流科技与数字化,published
+Data Backup,数据备份,digital-logistics,物流科技与数字化,published
+Load Balancer,负载均衡器,digital-logistics,物流科技与数字化,published
+High Availability,高可用性,digital-logistics,物流科技与数字化,published
+RTO,恢复时间目标,digital-logistics,物流科技与数字化,published
+RPO,恢复点目标,digital-logistics,物流科技与数字化,published
+autonomous truck,无人卡车,digital-logistics,物流科技与数字化,published
+driverless truck,无驾驶员卡车,digital-logistics,物流科技与数字化,published
+automated driving system,自动驾驶系统,digital-logistics,物流科技与数字化,published
+SAE automation level,SAE自动驾驶分级,digital-logistics,物流科技与数字化,published
+teleoperation,遥操作,digital-logistics,物流科技与数字化,published
+teleoperations center,远程驾驶中心,digital-logistics,物流科技与数字化,published
+remote driving,远程驾驶,digital-logistics,物流科技与数字化,published
+remote assistance,远程协助,digital-logistics,物流科技与数字化,published
+autonomous delivery vehicle,自动驾驶配送车,digital-logistics,物流科技与数字化,published
+autonomous ship,自主航行船舶,digital-logistics,物流科技与数字化,published
+maritime autonomous surface ship,海上自主水面船舶,digital-logistics,物流科技与数字化,published
+unmanned cargo ship,无人货船,digital-logistics,物流科技与数字化,published
+autonomous navigation,自主导航,digital-logistics,物流科技与数字化,published
+autonomous train,自主列车,digital-logistics,物流科技与数字化,published
+driverless metro,无人驾驶地铁,digital-logistics,物流科技与数字化,published
+autonomous bus,自动驾驶巴士,digital-logistics,物流科技与数字化,published
+autonomous yard tractor,自动驾驶场内牵引车,digital-logistics,物流科技与数字化,published
+autonomous haul truck,矿用无人驾驶卡车,digital-logistics,物流科技与数字化,published
+automated parking,自动泊车,digital-logistics,物流科技与数字化,published
+automated valet parking,自动代客泊车,digital-logistics,物流科技与数字化,published
+smart parking,智慧停车,digital-logistics,物流科技与数字化,published
+SLAM,同步定位与地图构建,digital-logistics,物流科技与数字化,published
+RTK positioning,RTK定位,digital-logistics,物流科技与数字化,published
+obstacle detection,障碍物检测,digital-logistics,物流科技与数字化,published
+obstacle avoidance,避障,digital-logistics,物流科技与数字化,published
+connected vehicle,网联汽车,digital-logistics,物流科技与数字化,published
+connected truck,网联卡车,digital-logistics,物流科技与数字化,published
+V2X,车联网,digital-logistics,物流科技与数字化,published
+UAV logistics,无人机物流,digital-logistics,物流科技与数字化,published
+cargo drone,货运无人机,digital-logistics,物流科技与数字化,published
+drone swarm,无人机集群,digital-logistics,物流科技与数字化,published
+drone port,无人机机场,digital-logistics,物流科技与数字化,published
+cargo eVTOL,货运电动垂直起降飞行器,digital-logistics,物流科技与数字化,published
+urban air mobility,城市空中交通,digital-logistics,物流科技与数字化,published
+advanced air mobility,先进空中交通,digital-logistics,物流科技与数字化,published
+unmanned traffic management,无人机交通管理,digital-logistics,物流科技与数字化,published
+air taxi,空中出租车,digital-logistics,物流科技与数字化,published
+unmanned gate,无人闸口,digital-logistics,物流科技与数字化,published
+automated gate system,自动闸口系统,digital-logistics,物流科技与数字化,published
+smart gate,智能闸口,digital-logistics,物流科技与数字化,published
+container number recognition,集装箱箱号识别,digital-logistics,物流科技与数字化,published
+weigh-in-motion,动态称重,digital-logistics,物流科技与数字化,published
+electronic seal,电子铅封,digital-logistics,物流科技与数字化,published
+container scanning,集装箱扫描,digital-logistics,物流科技与数字化,published
+customs automation,海关自动化,digital-logistics,物流科技与数字化,published
+vessel traffic management system,船舶交通管理系统,digital-logistics,物流科技与数字化,published
+automated mooring,自动系泊,digital-logistics,物流科技与数字化,published
+remote-controlled crane,远程遥控起重机,digital-logistics,物流科技与数字化,published
+quay crane automation,岸桥自动化,digital-logistics,物流科技与数字化,published
+automated RTG,自动化轮胎式龙门吊,digital-logistics,物流科技与数字化,published
+IGV,智能引导运输车,digital-logistics,物流科技与数字化,published
+anti-collision system,防碰撞系统,digital-logistics,物流科技与数字化,published
+digital yard,数字场站,digital-logistics,物流科技与数字化,published
+connected container,联网集装箱,digital-logistics,物流科技与数字化,published
+container tracking device,集装箱跟踪器,digital-logistics,物流科技与数字化,published
+cold chain IoT monitoring,冷链物联网监控,digital-logistics,物流科技与数字化,published
+electronic cargo tracking,电子货物跟踪,digital-logistics,物流科技与数字化,published
+digital thread,数字线程,digital-logistics,物流科技与数字化,published
+digital shadow,数字影子,digital-logistics,物流科技与数字化,published
+cyber-physical system,信息物理系统,digital-logistics,物流科技与数字化,published
+physical internet,物理互联网,digital-logistics,物流科技与数字化,published
+virtual commissioning,虚拟调试,digital-logistics,物流科技与数字化,published
+virtual testing,虚拟测试,digital-logistics,物流科技与数字化,published
+discrete event simulation,离散事件仿真,digital-logistics,物流科技与数字化,published
+agent-based simulation,基于智能体的仿真,digital-logistics,物流科技与数字化,published
+Monte Carlo simulation,蒙特卡罗仿真,digital-logistics,物流科技与数字化,published
+scenario simulation,情景仿真,digital-logistics,物流科技与数字化,published
+what-if analysis,假设分析,digital-logistics,物流科技与数字化,published
+capacity planning,产能规划,digital-logistics,物流科技与数字化,published
+throughput analysis,吞吐量分析,digital-logistics,物流科技与数字化,published
+bottleneck analysis,瓶颈分析,digital-logistics,物流科技与数字化,published
+queueing theory,排队论,digital-logistics,物流科技与数字化,published
+warehouse simulation,仓库仿真,digital-logistics,物流科技与数字化,published
+logistics simulation,物流仿真,digital-logistics,物流科技与数字化,published
+traffic simulation,交通仿真,digital-logistics,物流科技与数字化,published
+material flow simulation,物料流仿真,digital-logistics,物流科技与数字化,published
+real-time simulation,实时仿真,digital-logistics,物流科技与数字化,published
+hardware-in-the-loop,硬件在环,digital-logistics,物流科技与数字化,published
+physics engine,物理引擎,digital-logistics,物流科技与数字化,published
+synthetic data,合成数据,digital-logistics,物流科技与数字化,published
+sim-to-real,仿真到现实迁移,digital-logistics,物流科技与数字化,published
+3D visualization,三维可视化,digital-logistics,物流科技与数字化,published
+virtual reality training,虚拟现实培训,digital-logistics,物流科技与数字化,published
+mixed reality,混合现实,digital-logistics,物流科技与数字化,published
+operations research,运筹学,digital-logistics,物流科技与数字化,published
+optimization solver,优化求解器,digital-logistics,物流科技与数字化,published
+heuristic algorithm,启发式算法,digital-logistics,物流科技与数字化,published
 metaheuristic,元启发式算法,digital-logistics,物流科技与数字化,pending
 dynamic programming,动态规划,digital-logistics,物流科技与数字化,pending
 ant colony optimization,蚁群优化算法,digital-logistics,物流科技与数字化,pending
