@@ -13765,7 +13765,7 @@ Bona Fide,善意诚信,insurance-claims,海上保险与理赔,published
 Truckload Spot Market,整车现货市场,digital-logistics,物流科技与数字化,published
 Freight Rate Management,运价管理,digital-logistics,物流科技与数字化,published
 Freight Booking Platform,货运订舱平台,digital-logistics,物流科技与数字化,published
-Carrier Verification,承运商资质核验,digital-logistics,物流科技与数字化,pending
+Carrier Verification,承运商资质核验,digital-logistics,物流科技与数字化,published
 FMCSA Registration,美国联邦机动车安全管理局注册,digital-logistics,物流科技与数字化,published
 Carrier Compliance,承运商合规管理,digital-logistics,物流科技与数字化,published
 Double Broking,二次转包,digital-logistics,物流科技与数字化,published
@@ -13862,105 +13862,105 @@ Data Mining,数据挖掘,digital-logistics,物流科技与数字化,published
 Data Lake,数据湖,digital-logistics,物流科技与数字化,published
 Data Warehouse,数据仓库,digital-logistics,物流科技与数字化,published
 Data Pipeline,数据管道,digital-logistics,物流科技与数字化,published
-ETL,抽取转换加载,digital-logistics,物流科技与数字化,pending
-Real-Time Data Processing,实时数据处理,digital-logistics,物流科技与数字化,pending
-Batch Processing,批处理,digital-logistics,物流科技与数字化,pending
-Stream Computing,流式计算,digital-logistics,物流科技与数字化,pending
-Apache Kafka,Kafka消息中间件,digital-logistics,物流科技与数字化,pending
-Apache Spark,Spark大数据计算引擎,digital-logistics,物流科技与数字化,pending
-Apache Flink,Flink流处理引擎,digital-logistics,物流科技与数字化,pending
-Time Series Data,时间序列数据,digital-logistics,物流科技与数字化,pending
-Data Visualization,数据可视化,digital-logistics,物流科技与数字化,pending
-Business Intelligence,商业智能,digital-logistics,物流科技与数字化,pending
-KPI Dashboard,关键绩效指标看板,digital-logistics,物流科技与数字化,pending
-Freight Analytics,货运数据分析,digital-logistics,物流科技与数字化,pending
-Lane Analytics,运输线路分析,digital-logistics,物流科技与数字化,pending
-Carrier Analytics,承运商数据分析,digital-logistics,物流科技与数字化,pending
-Alert Management,告警管理,digital-logistics,物流科技与数字化,pending
-Machine Learning,机器学习,digital-logistics,物流科技与数字化,pending
-Training Data,训练数据,digital-logistics,物流科技与数字化,pending
-Object Detection,目标检测,digital-logistics,物流科技与数字化,pending
-Image Recognition,图像识别,digital-logistics,物流科技与数字化,pending
-Invoice OCR,发票光学识别,digital-logistics,物流科技与数字化,pending
-Agentic Workflow,智能体工作流,digital-logistics,物流科技与数字化,pending
-Retrieval-Augmented Generation,检索增强生成,digital-logistics,物流科技与数字化,pending
-Prompt Engineering,提示词工程,digital-logistics,物流科技与数字化,pending
-AI Copilot,人工智能副驾驶助手,digital-logistics,物流科技与数字化,pending
-Chatbot,聊天机器人,digital-logistics,物流科技与数字化,pending
-Sentiment Analysis,情感分析,digital-logistics,物流科技与数字化,pending
-Speech Recognition,语音识别,digital-logistics,物流科技与数字化,pending
-Machine Translation,机器翻译,digital-logistics,物流科技与数字化,pending
-AI Route Optimization,人工智能路径优化,digital-logistics,物流科技与数字化,pending
-AI Pricing Engine,人工智能定价引擎,digital-logistics,物流科技与数字化,pending
-Automated Quoting,自动报价,digital-logistics,物流科技与数字化,pending
-Capacity Forecasting,运力预测,digital-logistics,物流科技与数字化,pending
-Autonomous Last-Mile Delivery,无人末端配送,digital-logistics,物流科技与数字化,pending
-Delivery Robot,配送机器人,digital-logistics,物流科技与数字化,pending
-AutoStore立体仓储系统,AutoStore立体仓储系统,digital-logistics,物流科技与数字化,pending
-Robotics-as-a-Service,机器人即服务,digital-logistics,物流科技与数字化,pending
-Network Optimization Model,网络优化模型,digital-logistics,物流科技与数字化,pending
-Mathematical Optimization,数学优化,digital-logistics,物流科技与数字化,pending
-Load Optimization Algorithm,装载优化算法,digital-logistics,物流科技与数字化,pending
-Slot Booking System,预约排班系统,digital-logistics,物流科技与数字化,pending
-Warehouse Slotting,库位优化,digital-logistics,物流科技与数字化,pending
-API,应用程序接口,digital-logistics,物流科技与数字化,pending
-SOAP,简单对象访问协议,digital-logistics,物流科技与数字化,pending
-GraphQL,GraphQL查询语言,digital-logistics,物流科技与数字化,pending
-Webhook,网络钩子,digital-logistics,物流科技与数字化,pending
-HTTP,超文本传输协议,digital-logistics,物流科技与数字化,pending
-HTTPS,安全超文本传输协议,digital-logistics,物流科技与数字化,pending
-JSON,JSON数据格式,digital-logistics,物流科技与数字化,pending
-XML,XML标记语言,digital-logistics,物流科技与数字化,pending
-API Endpoint,接口端点,digital-logistics,物流科技与数字化,pending
-API Gateway,接口网关,digital-logistics,物流科技与数字化,pending
-API Rate Limiting,接口限流,digital-logistics,物流科技与数字化,pending
-API Versioning,接口版本管理,digital-logistics,物流科技与数字化,pending
-OpenAPI Specification,OpenAPI接口规范,digital-logistics,物流科技与数字化,pending
-SDK,软件开发工具包,digital-logistics,物流科技与数字化,pending
-Sandbox Environment,沙箱测试环境,digital-logistics,物流科技与数字化,pending
-API Response Time,接口响应时间,digital-logistics,物流科技与数字化,pending
-Latency,延迟,digital-logistics,物流科技与数字化,pending
-Idempotency,幂等性,digital-logistics,物流科技与数字化,pending
-Microservices,微服务架构,digital-logistics,物流科技与数字化,pending
-Integration Platform as a Service,集成平台即服务,digital-logistics,物流科技与数字化,pending
-System Integration,系统集成,digital-logistics,物流科技与数字化,pending
-Single Sign-On,单点登录,digital-logistics,物流科技与数字化,pending
-OAuth 2.0,OAuth 2.0授权框架,digital-logistics,物流科技与数字化,pending
-JWT,JSON网络令牌,digital-logistics,物流科技与数字化,pending
-EDI Standard,EDI标准,digital-logistics,物流科技与数字化,pending
-VDA Standard,德国汽车工业协会EDI标准,digital-logistics,物流科技与数字化,pending
-Message Type,报文类型,digital-logistics,物流科技与数字化,pending
-Segment,EDI字段段,digital-logistics,物流科技与数字化,pending
-Element,EDI数据元,digital-logistics,物流科技与数字化,pending
-EDI 856,EDI 856发货通知报文,digital-logistics,物流科技与数字化,pending
-EDI 947,EDI 947仓库库存调整通知报文,digital-logistics,物流科技与数字化,pending
-EDI 999,EDI 999实施确认报文,digital-logistics,物流科技与数字化,pending
-EDI 309,EDI 309海关舱单申报报文,digital-logistics,物流科技与数字化,pending
-EDI 310,EDI 310海运发票报文,digital-logistics,物流科技与数字化,pending
-ORDERS,EDIFACT订单报文,digital-logistics,物流科技与数字化,pending
-DESADV,EDIFACT发货通知报文,digital-logistics,物流科技与数字化,pending
-RECADV,EDIFACT收货通知报文,digital-logistics,物流科技与数字化,pending
-REMADV,EDIFACT汇款通知报文,digital-logistics,物流科技与数字化,pending
-DELFOR,EDIFACT交付计划报文,digital-logistics,物流科技与数字化,pending
-DELJIT,EDIFACT准时交付计划报文,digital-logistics,物流科技与数字化,pending
-PRICAT,EDIFACT价格目录报文,digital-logistics,物流科技与数字化,pending
-IFCSUM,EDIFACT货运汇总报文,digital-logistics,物流科技与数字化,pending
-IFTMBF,EDIFACT确认预订报文,digital-logistics,物流科技与数字化,pending
-IFTMCS,EDIFACT装运说明报文,digital-logistics,物流科技与数字化,pending
-COPARN,EDIFACT集装箱通告报文,digital-logistics,物流科技与数字化,pending
-COPRAR,EDIFACT装卸指令报文,digital-logistics,物流科技与数字化,pending
-BAPLIE,EDIFACT船舶积载计划报文,digital-logistics,物流科技与数字化,pending
-CODECO,EDIFACT集装箱进出堆场报告报文,digital-logistics,物流科技与数字化,pending
-VERMAS,EDIFACT核实总重报文,digital-logistics,物流科技与数字化,pending
-Cloud Computing,云计算,digital-logistics,物流科技与数字化,pending
-SaaS,软件即服务,digital-logistics,物流科技与数字化,pending
-PaaS,平台即服务,digital-logistics,物流科技与数字化,pending
-IaaS,基础设施即服务,digital-logistics,物流科技与数字化,pending
-Public Cloud,公有云,digital-logistics,物流科技与数字化,pending
-Scalability,可扩展性,digital-logistics,物流科技与数字化,pending
-Container,容器,digital-logistics,物流科技与数字化,pending
-Docker,Docker容器平台,digital-logistics,物流科技与数字化,pending
-Kubernetes,Kubernetes容器编排系统,digital-logistics,物流科技与数字化,pending
+ETL,抽取转换加载,digital-logistics,物流科技与数字化,published
+Real-Time Data Processing,实时数据处理,digital-logistics,物流科技与数字化,published
+Batch Processing,批处理,digital-logistics,物流科技与数字化,published
+Stream Computing,流式计算,digital-logistics,物流科技与数字化,published
+Apache Kafka,Kafka消息中间件,digital-logistics,物流科技与数字化,published
+Apache Spark,Spark大数据计算引擎,digital-logistics,物流科技与数字化,published
+Apache Flink,Flink流处理引擎,digital-logistics,物流科技与数字化,published
+Time Series Data,时间序列数据,digital-logistics,物流科技与数字化,published
+Data Visualization,数据可视化,digital-logistics,物流科技与数字化,published
+Business Intelligence,商业智能,digital-logistics,物流科技与数字化,published
+KPI Dashboard,关键绩效指标看板,digital-logistics,物流科技与数字化,published
+Freight Analytics,货运数据分析,digital-logistics,物流科技与数字化,published
+Lane Analytics,运输线路分析,digital-logistics,物流科技与数字化,published
+Carrier Analytics,承运商数据分析,digital-logistics,物流科技与数字化,published
+Alert Management,告警管理,digital-logistics,物流科技与数字化,published
+Machine Learning,机器学习,digital-logistics,物流科技与数字化,published
+Training Data,训练数据,digital-logistics,物流科技与数字化,published
+Object Detection,目标检测,digital-logistics,物流科技与数字化,published
+Image Recognition,图像识别,digital-logistics,物流科技与数字化,published
+Invoice OCR,发票光学识别,digital-logistics,物流科技与数字化,published
+Agentic Workflow,智能体工作流,digital-logistics,物流科技与数字化,published
+Retrieval-Augmented Generation,检索增强生成,digital-logistics,物流科技与数字化,published
+Prompt Engineering,提示词工程,digital-logistics,物流科技与数字化,published
+AI Copilot,人工智能副驾驶助手,digital-logistics,物流科技与数字化,published
+Chatbot,聊天机器人,digital-logistics,物流科技与数字化,published
+Sentiment Analysis,情感分析,digital-logistics,物流科技与数字化,published
+Speech Recognition,语音识别,digital-logistics,物流科技与数字化,published
+Machine Translation,机器翻译,digital-logistics,物流科技与数字化,published
+AI Route Optimization,人工智能路径优化,digital-logistics,物流科技与数字化,published
+AI Pricing Engine,人工智能定价引擎,digital-logistics,物流科技与数字化,published
+Automated Quoting,自动报价,digital-logistics,物流科技与数字化,published
+Capacity Forecasting,运力预测,digital-logistics,物流科技与数字化,published
+Autonomous Last-Mile Delivery,无人末端配送,digital-logistics,物流科技与数字化,published
+Delivery Robot,配送机器人,digital-logistics,物流科技与数字化,published
+AutoStore立体仓储系统,AutoStore立体仓储系统,digital-logistics,物流科技与数字化,published
+Robotics-as-a-Service,机器人即服务,digital-logistics,物流科技与数字化,published
+Network Optimization Model,网络优化模型,digital-logistics,物流科技与数字化,published
+Mathematical Optimization,数学优化,digital-logistics,物流科技与数字化,published
+Load Optimization Algorithm,装载优化算法,digital-logistics,物流科技与数字化,published
+Slot Booking System,预约排班系统,digital-logistics,物流科技与数字化,published
+Warehouse Slotting,库位优化,digital-logistics,物流科技与数字化,published
+API,应用程序接口,digital-logistics,物流科技与数字化,published
+SOAP,简单对象访问协议,digital-logistics,物流科技与数字化,published
+GraphQL,GraphQL查询语言,digital-logistics,物流科技与数字化,published
+Webhook,网络钩子,digital-logistics,物流科技与数字化,published
+HTTP,超文本传输协议,digital-logistics,物流科技与数字化,published
+HTTPS,安全超文本传输协议,digital-logistics,物流科技与数字化,published
+JSON,JSON数据格式,digital-logistics,物流科技与数字化,published
+XML,XML标记语言,digital-logistics,物流科技与数字化,published
+API Endpoint,接口端点,digital-logistics,物流科技与数字化,published
+API Gateway,接口网关,digital-logistics,物流科技与数字化,published
+API Rate Limiting,接口限流,digital-logistics,物流科技与数字化,published
+API Versioning,接口版本管理,digital-logistics,物流科技与数字化,published
+OpenAPI Specification,OpenAPI接口规范,digital-logistics,物流科技与数字化,published
+SDK,软件开发工具包,digital-logistics,物流科技与数字化,published
+Sandbox Environment,沙箱测试环境,digital-logistics,物流科技与数字化,published
+API Response Time,接口响应时间,digital-logistics,物流科技与数字化,published
+Latency,延迟,digital-logistics,物流科技与数字化,published
+Idempotency,幂等性,digital-logistics,物流科技与数字化,published
+Microservices,微服务架构,digital-logistics,物流科技与数字化,published
+Integration Platform as a Service,集成平台即服务,digital-logistics,物流科技与数字化,published
+System Integration,系统集成,digital-logistics,物流科技与数字化,published
+Single Sign-On,单点登录,digital-logistics,物流科技与数字化,published
+OAuth 2.0,OAuth 2.0授权框架,digital-logistics,物流科技与数字化,published
+JWT,JSON网络令牌,digital-logistics,物流科技与数字化,published
+EDI Standard,EDI标准,digital-logistics,物流科技与数字化,published
+VDA Standard,德国汽车工业协会EDI标准,digital-logistics,物流科技与数字化,published
+Message Type,报文类型,digital-logistics,物流科技与数字化,published
+Segment,EDI字段段,digital-logistics,物流科技与数字化,published
+Element,EDI数据元,digital-logistics,物流科技与数字化,published
+EDI 856,EDI 856发货通知报文,digital-logistics,物流科技与数字化,published
+EDI 947,EDI 947仓库库存调整通知报文,digital-logistics,物流科技与数字化,published
+EDI 999,EDI 999实施确认报文,digital-logistics,物流科技与数字化,published
+EDI 309,EDI 309海关舱单申报报文,digital-logistics,物流科技与数字化,published
+EDI 310,EDI 310海运发票报文,digital-logistics,物流科技与数字化,published
+ORDERS,EDIFACT订单报文,digital-logistics,物流科技与数字化,published
+DESADV,EDIFACT发货通知报文,digital-logistics,物流科技与数字化,published
+RECADV,EDIFACT收货通知报文,digital-logistics,物流科技与数字化,published
+REMADV,EDIFACT汇款通知报文,digital-logistics,物流科技与数字化,published
+DELFOR,EDIFACT交付计划报文,digital-logistics,物流科技与数字化,published
+DELJIT,EDIFACT准时交付计划报文,digital-logistics,物流科技与数字化,published
+PRICAT,EDIFACT价格目录报文,digital-logistics,物流科技与数字化,published
+IFCSUM,EDIFACT货运汇总报文,digital-logistics,物流科技与数字化,published
+IFTMBF,EDIFACT确认预订报文,digital-logistics,物流科技与数字化,published
+IFTMCS,EDIFACT装运说明报文,digital-logistics,物流科技与数字化,published
+COPARN,EDIFACT集装箱通告报文,digital-logistics,物流科技与数字化,published
+COPRAR,EDIFACT装卸指令报文,digital-logistics,物流科技与数字化,published
+BAPLIE,EDIFACT船舶积载计划报文,digital-logistics,物流科技与数字化,published
+CODECO,EDIFACT集装箱进出堆场报告报文,digital-logistics,物流科技与数字化,published
+VERMAS,EDIFACT核实总重报文,digital-logistics,物流科技与数字化,published
+Cloud Computing,云计算,digital-logistics,物流科技与数字化,published
+SaaS,软件即服务,digital-logistics,物流科技与数字化,published
+PaaS,平台即服务,digital-logistics,物流科技与数字化,published
+IaaS,基础设施即服务,digital-logistics,物流科技与数字化,published
+Public Cloud,公有云,digital-logistics,物流科技与数字化,published
+Scalability,可扩展性,digital-logistics,物流科技与数字化,published
+Container,容器,digital-logistics,物流科技与数字化,published
+Docker,Docker容器平台,digital-logistics,物流科技与数字化,published
+Kubernetes,Kubernetes容器编排系统,digital-logistics,物流科技与数字化,published
 Data Encryption,数据加密,digital-logistics,物流科技与数字化,pending
 TLS,传输层安全协议,digital-logistics,物流科技与数字化,pending
 VPN,虚拟专用网络,digital-logistics,物流科技与数字化,pending
