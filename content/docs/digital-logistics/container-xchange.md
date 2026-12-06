@@ -1,7 +1,7 @@
 ---
 title: "Container XChange集装箱交易平台"
 linkTitle: "Container XChange集装箱交易平台"
-date: 2026-12-05
+date: 2026-12-06
 type: docs
 subcategory: "物流科技与数字化"
 ---
@@ -9,35 +9,32 @@ subcategory: "物流科技与数字化"
 > 📖 分类：**物流数字化** / 物流科技与数字化　｜　Container XChange集装箱交易平台 = Container XChange集装箱交易平台
 
 ## 定义
-
-Container XChange集装箱交易平台是一个全球知名的中性在线物流平台，专注于集装箱的租赁、买卖和管理服务。它通过数字化手段连接用箱方、箱东和物流服务商，提高全球集装箱周转效率并降低空箱调拨成本。
+Container XChange 是一个全球领先的集装箱物流中立在线平台，旨在连接集装箱的所有者、使用者以及租赁方。该平台通过数字化匹配供需，帮助货代和物流企业高效完成集装箱的买卖、单程租赁（One-Way Lease）和资产管理。
 
 ## 详细说明
-
-- 使用场景：广泛应用于班轮公司、货运代理、无船承运人（NVOCC）及贸易商在处理单程箱（One-way Free Use）、闲置集装箱买卖以及异地还箱时的供需匹配。
-- 关键规则或数字：平台汇集了全球数百个国家的数千家认证企业，支持标准干货箱、冷藏箱、特种箱等多种箱型，并提供基于信用评级和标准化合同的交易保障机制。
-- 实务注意事项：在平台上租箱时，务必仔细核对免费用箱期（Detention Free Time）、异地还箱点（Drop-off Location）以及箱况标准（IICL标准），避免产生高额的超期费或修箱争议。
+- 使用场景：主要用于解决全球集装箱短缺或过剩的问题，特别是处理空箱调拨（SOC/COC）以及单程箱的异地还箱需求。
+- 关键规则与数字：平台汇聚了全球数千家航运和物流企业，覆盖全球主要港口和内陆点。交易双方需通过平台进行资质认证、信用评级查询及线上结算，保障交易安全。
+- 实务注意事项：在平台上租箱或买箱时，务必仔细核对集装箱的堆场提箱费（Pick-up charges）、免用箱期（Free time）、箱况标准以及最终还箱点（Drop-off location），避免产生高额的超期费或异地还箱附加费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 集装箱交易平台 | Container Trading and Leasing Platform |
-| 单程箱 / 免费用箱 | One-way Free Use / One-way Box |
-| 异地还箱费 | Drop-off Fee |
-| 集装箱租赁合同 | Container Lease Agreement |
+| Container XChange集装箱交易平台 | Container XChange |
+| 单程租赁 | One-Way Lease |
+| 货主自有箱 | Shipper's Own Container (SOC) |
+| 提箱费 | Pick-up Charge |
+| 免用箱期 | Free Time |
 
 ## 相关术语
-
-- `SOC (Shipper's Owned Container)`
-- `COC (Carrier's Owned Container)`
-- `One-way Lease (单程租赁)`
-- `Per Diem (超期租金/日租金)`
+- SOC (Shipper's Own Container)
+- One-Way Lease (单程租赁)
+- Free Time (免用箱期/滞箱费免除期)
+- Equipment Interchange Receipt (设备交接单)
 
 ## 常见误区
-
-- 误区一：认为Container XChange自己拥有大量集装箱。实际上它是一个第三方信息撮合与交易平台，箱源均来自平台上的真实企业用户。
-- 误区二：认为平台交易的集装箱只能买断。除了买卖业务外，其核心业务之一是解决集装箱的单程租赁和异地调拨。
+- 误认为 Container XChange 是一家传统的集装箱船东或租赁公司，实际上它是一个纯粹的中立技术与信息匹配平台，不直接持有和运营集装箱资产。
+- 忽视平台上的信用评级和历史评价，仅凭价格选择交易对象，导致在提箱或还箱环节因堆场配合度问题产生纠纷。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Digital Ocean Freight Booking"
 linkTitle: "海运线上订舱"
-date: 2026-12-05
+date: 2026-12-06
 type: docs
 subcategory: "物流科技与数字化"
 ---
@@ -10,35 +10,34 @@ subcategory: "物流科技与数字化"
 
 ## 定义
 
-Digital Ocean Freight Booking（海运线上订舱）是指货主、发货人或货运代理通过数字化平台、API接口或船公司官网，在线提交海运订舱申请并获取确认的操作方式。它取代了传统依靠电话、邮件和纸质文件的低效沟通模式，实现了国际物流预定的全流程电子化。
+Digital Ocean Freight Booking（海运线上订舱）是指货主或货运代理通过数字化平台、船公司官网或API接口，以电子化方式提交海运舱位预定申请并获取确认的过程。该方式替代了传统的手工填单、邮件往来和电话确认，实现了订舱流程的透明化与高效协同。
 
 ## 详细说明
 
-- 使用场景：适用于整箱（FCL）和拼箱（LCL）的常规出口订舱，特别适合追求高效、透明和多航线比价的跨境电商卖家及外贸企业。
-- 关键规则与数字：平台通常支持7×24小时实时查询船期（Sailing Schedule）与即时报价（Instant Quote），平均将传统需要数小时甚至数天的订舱确认时间缩短至几分钟内完成。
-- 实务注意事项：线上提交的箱型、重量、品名等基础数据必须与后续的舱单（Manifest）和提单（B/L）保持高度一致，否则可能产生舱位被取消或海关查验延误的风险。
+- 使用场景：适用于FCL（整箱货）和LCL（拼箱货）的常规航线预定，特别适合业务频繁、追求时效的外贸企业和跨境电商物流。
+- 关键规则或数字：主流船公司和数字货代平台通常支持7×24小时实时报价与即时确认（Instant Booking），部分平台的舱位确认时间可缩短至几分钟内。
+- 实务注意事项：线上提交数据必须准确无误，如品名、箱型、毛重和件数，一旦锁死舱位，后续修改可能产生Amendment Fee（改单费）；同时需注意信用额度或在线支付账期的绑定。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 海运线上订舱 | Digital Ocean Freight Booking |
-| 即时报价 | Instant Quote |
-| 船期查询 | Sailing Schedule Inquiry |
-| 订舱确认 | Booking Confirmation |
-| 电子提单 | Electronic Bill of Lading (eBL) |
+| 即时订舱确认 | Instant Booking Confirmation |
+| 电子订舱单 | Electronic Booking Note |
+| 舱位释放 | Space Release |
 
 ## 相关术语
 
-- `API Integration（API接口集成）`
-- `Instant Quoting Engine（即时报价引擎）`
-- `Electronic Data Interchange (EDI)（电子数据交换）`
-- `Shipping Instruction (SI)（海运托运单/装运指示）`
+- `API Integration（API集成）`
+- `Instant Quotation（即时报价）`
+- `Electronic Bill of Lading（电子提单）`
+- `Cargo Tracking（货物追踪）`
 
 ## 常见误区
 
-- 误区一：认为线上订舱完成就等于货物已经上船。实际上，线上订舱成功仅代表取得船公司分配的舱位（Space），后续仍需按时完成装箱、报关和截关（CY Cut-off）操作。
-- 误区二：认为所有船公司和航线的价格都能在线实时获取。对于特种箱、危险品或非标准航线，线上平台往往无法提供即时报价，仍需人工线下询价。
+- 误区一：认为线上订舱就等于一定能出运。实际上，线上订舱成功仅代表获得船公司预配舱位，若遇爆舱或突发甩柜，仍可能被调整航次。
+- 误区二：认为所有船公司和航线的线上订舱流程完全一样。不同平台的交互界面、截单时间（SI Cut-off）规则及改单权限存在差异。
 
 ---
 

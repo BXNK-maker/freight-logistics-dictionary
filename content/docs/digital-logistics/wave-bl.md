@@ -1,7 +1,7 @@
 ---
 title: "WAVE BL电子提单平台"
 linkTitle: "WAVE BL电子提单平台"
-date: 2026-12-05
+date: 2026-12-06
 type: docs
 subcategory: "物流科技与数字化"
 ---
@@ -10,13 +10,13 @@ subcategory: "物流科技与数字化"
 
 ## 定义
 
-WAVE BL电子提单平台是一个基于区块链技术的去中心化电子提单（eBL）传输与管理平台，其英文全称为 WaveBL Electronic Bill of Lading Platform。该平台允许货主、承运人、银行及海关等国际贸易各方在安全、加密的环境中实时签发、转让、交换和交出提单，实现传统纸质提单的数字替代。
+WAVE BL电子提单平台是一个基于区块链技术的去中心化电子提单（eBL）解决方案提供商，其英文全称为 WaveBL (Wave Blockchain). 该平台旨在通过数字技术完全替代传统的纸质提单，实现国际贸易中航运单证的即时、安全和合规传输。
 
 ## 详细说明
 
-- 使用场景：广泛应用于干散货运输、集装箱航运及大宗商品贸易，特别适用于需要快速流转物权凭证以避免货物滞港的跨国供应链场景。
-- 关键规则：平台利用区块链技术确保每份电子提单的唯一性、不可篡改性及完全可追溯性，只有持有数字私钥的合法所有人才能行使提单物权。
-- 实务注意事项：在采用该平台前，贸易链条上的所有参与方（包括目的港收货人和当地银行）必须事先注册并加入该网络，且相关贸易合同和信用证条款需明确接受区块链电子提单。
+- 使用场景：广泛应用于干散货航运、集装箱运输及大宗商品贸易，特别适用于需要快速流转单证以避免滞港费的高时效航线。
+- 关键规则与特性：基于点对点（Peer-to-Peer）区块链架构，不依赖中央数据库，确保只有经授权的唯一持有人（Holder）能够掌控、转让或交出提单，保障单证的唯一性和防篡改性。
+- 实务注意事项：使用前需确认贸易链条上的所有参与方（包括发货人、收货人、银行及承运人）均已注册并加入该平台；同时需提前审阅信用证条款，确保其接受区块链电子提单。
 
 ## 中英对照
 
@@ -24,20 +24,20 @@ WAVE BL电子提单平台是一个基于区块链技术的去中心化电子提�
 | :--- | :--- |
 | 电子提单 | Electronic Bill of Lading (eBL) |
 | 区块链提单 | Blockchain-based Bill of Lading |
-| 提单背书 | Endorsement of Bill of Lading |
-| 数字钱包 | Digital Wallet |
+| 持有人权利 | Right of Controlling / Holder Rights |
+| 电子单证转让 | Electronic Document Transfer |
 
 ## 相关术语
 
-- `Electronic Bill of Lading (eBL)（电子提单）`
-- `Distributed Ledger Technology (DLT)（分布式账本技术）`
-- `Letter of Credit (L/C)（信用证）`
-- `Digital Signature (数字签名)`
+- BOL (Bill of Lading)
+- eBL (Electronic Bill of Lading)
+- DCSA (Digital Container Shipping Association)
+- Distributed Ledger Technology (分布式账本技术)
 
 ## 常见误区
 
-- 误区一：认为WAVE BL电子提单只是扫描件或普通的PDF文件。实际上它是一份具有法律效力的数字原生资产，具备与纸质提单完全相同的物权属性。
-- 误区二：认为使用电子提单不需要支付费用。平台通常采用按单收费或订阅制的商业模式，但总体成本远低于纸质单证的快递和流转成本。
+- 认为WAVE BL只是普通的PDF文档加密传输：实际上它基于区块链技术，具有物权凭证的唯一性转移功能，而非简单的文件扫描件或电子邮件发送。
+- 认为所有船公司和银行都能无条件接受：虽然接受度在不断提高，但部分传统银行的信用证条款或特定港口的海关对电子提单仍有特定的合规限制，需提前确认。
 
 ---
 

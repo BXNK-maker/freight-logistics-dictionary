@@ -1,7 +1,7 @@
 ---
 title: "Freight Rate Management"
 linkTitle: "运价管理"
-date: 2026-12-05
+date: 2026-12-06
 type: docs
 subcategory: "物流科技与数字化"
 ---
@@ -9,33 +9,35 @@ subcategory: "物流科技与数字化"
 > 📖 分类：**物流数字化** / 物流科技与数字化　｜　Freight Rate Management = 运价管理
 
 ## 定义
-运价管理（Freight Rate Management）是指货运代理公司和承运人对海运、空运及陆运价格进行系统性收集、维护、报价和分析的核心业务流程。它旨在帮助企业高效管理海量的市场运价，确保对外报价的准确性和盈利能力。
+
+运价管理（Freight Rate Management）是指物流企业（如货代、NVOCC）或承运人对运价从采购、维护、核算、加价（Mark-up）到最终对外报价的全生命周期进行系统化管控的业务流程。该流程旨在帮助企业应对海运、空运及陆运市场运费的频繁波动，确保报价的时效性与准确性，并在保障舱位供应的同时锁定合理利润。
 
 ## 详细说明
-- 使用场景：主要应用于销售人员快速对外报价、操作人员录入成本、以及管理层进行航线利润分析和年度合同费率（Service Contract）管控。
-- 关键规则或数字：系统通常会设置运价有效期（Validity），一般海运费有效期为 15 天至 1 个月，燃油附加费（BAF）等可能按月或季度调整；报价需精确到基础运费（Ocean Freight）及各项附加费（Surcharges）。
-- 实务注意事项：必须及时更新船公司（Carrier）的突发涨价通知（GRI）或舱位费（PSS），避免因使用过期运价导致公司亏损；同时要注意区分不同箱型（如 20GP/40HC）和特种柜的费率差异。
+
+- **使用场景**：广泛应用于多渠道运价采集（船公司、航司官网及协议接口）、货代销售端快速生成门到门报价单、大客户招标（Tender/RFP）的批量比价测算，以及长期服务合同（Service Contract）的价格履约跟踪。
+- **关键规则与周期**：运价通常由“基础运费（Base Freight）+ 各类附加费（如 BAF、CAF、PSS、THC 等）”构成。现货运价（Spot Rate）的有效期极短，海运通常为 7 至 14 天，空运多为 3 至 7 天甚至单票现询；合约运价（Contract Rate）则多按季度或年度（如美线通常为每年 5 月 1 日至次年 4 月 30 日）进行滚动更新与锁定。
+- **实务注意事项**：需建立动态的附加费跟踪机制，防范因漏算目的港杂费或旺季附加费（PSS）而导致利润倒挂；在数字化管理中，应设置底价保护机制与销售加价审批权限，避免低价抢单带来的亏损风险。
 
 ## 中英对照
 
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文含义 |
 | :--- | :--- |
-| 基础运费 | Base Ocean Freight |
-| 附加费 | Surcharge / Accessorial Charges |
-| 运价本 | Tariff |
-| 服务合同 | Service Contract (SC) |
-| 有效期 | Validity |
+| Freight Procurement | 运价采购 / 运费采购 |
+| Rate Validity | 运价有效期 |
+| Mark-up | 加价幅度 / 利润加成 |
+| Buy Rate / Sell Rate | 买入价（成本价）/ 卖出价（对外报价） |
 
 ## 相关术语
-- GRI (General Rate Increase)
-- PSS (Peak Season Surcharge)
-- BAF (Bunker Adjustment Factor)
-- THD (Terminal Handling Charge)
-- FAk (Freight All Kinds)
+
+- `Rate Management System / RMS`（运价管理系统）
+- `Spot Rate`（现货运价 / 即期运价）
+- `General Rate Increase / GRI`（综合费率上涨附加费）
+- `Service Contract`（服务合同 / 协议运价合同）
 
 ## 常见误区
-- 认为运价管理只是简单记录一个数字，忽视了附加费变动和舱位限制对实际成本的影响。
-- 销售人员习惯直接使用微信或邮件中的历史报价，而不在系统中核对最新有效期，导致报价与实际成本不符。
+
+- **误区一：运价管理就是单纯维护一张底价表**。实际上，国际物流运价结构复杂，不仅包含起运港和干线运费，还包含繁杂的目的港本地费用（Local Charges），忽视附加费规则和生效节点极易造成报价失误。
+- **误区二：盲目追求最低运价而忽视履约率**。运价与舱位保障直接挂钩，低价往往伴随旺季甩柜、爆舱等高风险，科学的运价管理需要在价格竞争力与保舱能力之间取得平衡。
 
 ---
 

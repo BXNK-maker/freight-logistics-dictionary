@@ -1,7 +1,7 @@
 ---
 title: "Freight Procurement Platform"
 linkTitle: "运力采购平台"
-date: 2026-12-05
+date: 2026-12-06
 type: docs
 subcategory: "物流科技与数字化"
 ---
@@ -9,32 +9,33 @@ subcategory: "物流科技与数字化"
 > 📖 分类：**物流数字化** / 物流科技与数字化　｜　Freight Procurement Platform = 运力采购平台
 
 ## 定义
-Freight Procurement Platform（运力采购平台）是指通过数字化技术将货主、货代与承运人连接起来，实现在线发布需求、透明比价、电子订舱与合同管理的第三方或自建软件系统。它打破了传统线下询报价繁琐、信息不对称的痛点，是现代供应链物流降本增效的核心工具。
+Freight Procurement Platform（运力采购平台）是指货主、货运代理或物流服务商用于在线寻找、对比并预订运输服务的数字化平台。它通过聚合多家承运人的运力资源和价格，实现运输采购的透明化与高效协同。
 
 ## 详细说明
-- 使用场景：广泛应用于跨国企业、大型制造企业及中大型货代公司的日常海运、空运、陆运及多式联运的Spot Rate（即期运价）和Contract Rate（合约运价）采购。
-- 关键规则与数字：平台通常采用RFQ（Request for Quotation，报价请求）机制，系统可自动解析并对比数十家承运人的报价；领先的平台可将传统数天的询报价流程缩短至几分钟，人工处理成本降低30%以上。
-- 实务注意事项：企业在接入平台时，需确保自身的TMS（运输管理系统）与平台API对接顺畅，同时应注意防范动态运价的实效性风险，避免因系统价格未及时更新导致订舱违约或额外费用。
+- 使用场景：广泛应用于海运、空运、公路运输等大批量或常态化货物的运价询比价、航线选择及电子订舱。
+- 关键规则或数字：平台通常通过实时API对接或大批量数据抓取，能在几秒钟内返回数十家船公司或车队的报价；部分大中型企业的数字化采购平台能帮助物流成本降低5%至15%不等。
+- 实务注意事项：线上标价往往为即期运价（Spot Rate），需仔细核对附加费（如BAF、CAF等）是否包含在内；同时需关注条款中的免费堆存期（Demurrage & Detention）及舱位保证率，避免因低价而导致旺季甩柜。
 
 ## 中英对照
+
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 运力采购平台 | Freight Procurement Platform |
-| 报价请求 | Request for Quotation (RFQ) |
 | 即期运价 | Spot Rate |
-| 合约运价 | Contract Rate |
 | 电子订舱 | E-Booking |
+| 运费询价 | Freight Quotation / Rate Request |
+| 承运人比价 | Carrier Comparison |
 
 ## 相关术语
-- `Digital Freight Forwarder（数字化货代）`
-- `Transportation Management System, TMS（运输管理系统）`
-- `Carrier Management（承运人管理）`
-- `Dynamic Pricing（动态定价）`
-- `Electronic Data Interchange, EDI（电子数据交换）`
+- Digital Freight Forwarder（数字化货运代理）
+- Rate Management System (RMS)（运价管理系统）
+- Transportation Management System (TMS)（运输管理系统）
+- Electronic Data Interchange (EDI)（电子数据交换）
+- Spot Rate（即期运价）
 
 ## 常见误区
-- 误区一：认为运力采购平台只是一个简单的“比价网站”。实际上它集成了履约跟踪、供应商绩效考核（KPI）和财务对账等全流程管理功能。
-- 误区二：盲目追求最低价。忽视了航线服务质量、舱位保证率（Space Guarantee）以及附加费条款，导致后续出货出现甩柜风险。
+- 误认为平台上的最低价就是最终落地成本，忽略了潜在的码头杂费、内陆拖车费及滞箱费等隐性支出。
+- 混淆了运力采购平台与传统货代的单一服务网页，误解平台自身承担货物承运人的法律责任。
 
 ---
 

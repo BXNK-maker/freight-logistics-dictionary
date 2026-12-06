@@ -13762,106 +13762,106 @@ Sue and Labour Expenses,施救费用,insurance-claims,海上保险与理赔,publ
 Underwriting Year,承保年度,insurance-claims,海上保险与理赔,published
 Policy Year,保单年度,insurance-claims,海上保险与理赔,published
 Bona Fide,善意诚信,insurance-claims,海上保险与理赔,published
-Truckload Spot Market,整车现货市场,digital-logistics,物流科技与数字化,pending
-Freight Rate Management,运价管理,digital-logistics,物流科技与数字化,pending
-Freight Booking Platform,货运订舱平台,digital-logistics,物流科技与数字化,pending
+Truckload Spot Market,整车现货市场,digital-logistics,物流科技与数字化,published
+Freight Rate Management,运价管理,digital-logistics,物流科技与数字化,published
+Freight Booking Platform,货运订舱平台,digital-logistics,物流科技与数字化,published
 Carrier Verification,承运商资质核验,digital-logistics,物流科技与数字化,pending
-FMCSA Registration,美国联邦机动车安全管理局注册,digital-logistics,物流科技与数字化,pending
-Carrier Compliance,承运商合规管理,digital-logistics,物流科技与数字化,pending
-Double Broking,二次转包,digital-logistics,物流科技与数字化,pending
-Freight Fraud,货运欺诈,digital-logistics,物流科技与数字化,pending
-Freight Audit and Payment,运费审计与结算,digital-logistics,物流科技与数字化,pending
-Quick Pay,快速付款,digital-logistics,物流科技与数字化,pending
-Load Matching,货源匹配,digital-logistics,物流科技与数字化,pending
-Capacity Marketplace,运力交易市场,digital-logistics,物流科技与数字化,pending
-Available Capacity,可用运力,digital-logistics,物流科技与数字化,pending
-Asset-Light Model,轻资产模式,digital-logistics,物流科技与数字化,pending
-5PL,第五方物流,digital-logistics,物流科技与数字化,pending
-Freight Aggregator,货运聚合商,digital-logistics,物流科技与数字化,pending
-Freight Tendering,运价招标,digital-logistics,物流科技与数字化,pending
-Annual Bid,年度运价招标,digital-logistics,物流科技与数字化,pending
-Freight Procurement Platform,运力采购平台,digital-logistics,物流科技与数字化,pending
-Shipper Platform,货主平台,digital-logistics,物流科技与数字化,pending
-Shipper Portal,货主门户,digital-logistics,物流科技与数字化,pending
-Transportation Marketplace,运输交易市场,digital-logistics,物流科技与数字化,pending
-Ocean Freight Platform,海运订舱平台,digital-logistics,物流科技与数字化,pending
-Freightos平台,Freightos运价与订舱平台,digital-logistics,物流科技与数字化,pending
-Forto平台,Forto数字货代平台,digital-logistics,物流科技与数字化,pending
-Zencargo平台,Zencargo供应链平台,digital-logistics,物流科技与数字化,pending
-Digital Ocean Freight Booking,海运线上订舱,digital-logistics,物流科技与数字化,pending
-FCL Booking,整箱订舱,digital-logistics,物流科技与数字化,pending
-LCL Booking,拼箱订舱,digital-logistics,物流科技与数字化,pending
-Air Cargo Booking,航空货运订舱,digital-logistics,物流科技与数字化,pending
-CMR Note,国际公路货物运输合同公约运单,digital-logistics,物流科技与数字化,pending
-Electronic Bill of Lading,电子提单（全称）,digital-logistics,物流科技与数字化,pending
-FIATA e-BL,国际货运代理协会联合会电子提单,digital-logistics,物流科技与数字化,pending
-Negotiable Document,可转让单证,digital-logistics,物流科技与数字化,pending
-Document of Title,物权凭证,digital-logistics,物流科技与数字化,pending
-Document Digitization,单证数字化,digital-logistics,物流科技与数字化,pending
-eUCP,电子跟单信用证统一惯例,digital-logistics,物流科技与数字化,pending
-UK Electronic Trade Documents Act,英国电子贸易文件法案,digital-logistics,物流科技与数字化,pending
-eIDAS Regulation,欧盟电子身份与信任服务条例,digital-logistics,物流科技与数字化,pending
-Qualified Electronic Signature,合格电子签名,digital-logistics,物流科技与数字化,pending
-Timestamping,可信时间戳,digital-logistics,物流科技与数字化,pending
-WAVE BL电子提单平台,WAVE BL电子提单平台,digital-logistics,物流科技与数字化,pending
-Global Shipping Business Network,全球航运商业网络,digital-logistics,物流科技与数字化,pending
-Container XChange集装箱交易平台,Container XChange集装箱交易平台,digital-logistics,物流科技与数字化,pending
-Blockchain,区块链,digital-logistics,物流科技与数字化,pending
-Blockchain Consensus Mechanism,区块链共识机制,digital-logistics,物流科技与数字化,pending
-Permissioned Blockchain,许可链,digital-logistics,物流科技与数字化,pending
-Hyperledger Fabric联盟链框架,Hyperledger Fabric联盟链框架,digital-logistics,物流科技与数字化,pending
-Hash Function,哈希函数,digital-logistics,物流科技与数字化,pending
-Merkle Tree,默克尔树,digital-logistics,物流科技与数字化,pending
-Supply Chain Traceability,供应链溯源,digital-logistics,物流科技与数字化,pending
-Counterfeit Prevention,防伪追溯,digital-logistics,物流科技与数字化,pending
-Recall Management,产品召回管理,digital-logistics,物流科技与数字化,pending
-Batch Traceability,批次溯源,digital-logistics,物流科技与数字化,pending
-GS1 EPCIS 2.0,GS1 EPCIS 2.0事件标准,digital-logistics,物流科技与数字化,pending
-Serialization,序列化管理,digital-logistics,物流科技与数字化,pending
-Shipment Visibility,货运可视化,digital-logistics,物流科技与数字化,pending
-Supply Chain Visibility,供应链可视化,digital-logistics,物流科技与数字化,pending
-ETA Calculation,预计到达时间计算,digital-logistics,物流科技与数字化,pending
-Delay Prediction,延误预测,digital-logistics,物流科技与数字化,pending
-Milestone Tracking,节点追踪,digital-logistics,物流科技与数字化,pending
-Live Tracking Link,实时追踪链接,digital-logistics,物流科技与数字化,pending
-Tracking Page,追踪页面,digital-logistics,物流科技与数字化,pending
-Carrier Tracking API,承运商追踪接口,digital-logistics,物流科技与数字化,pending
-project44可视化平台,project44可视化平台,digital-logistics,物流科技与数字化,pending
-FourKites可视化平台,FourKites可视化平台,digital-logistics,物流科技与数字化,pending
-Shippeo可视化平台,Shippeo可视化平台,digital-logistics,物流科技与数字化,pending
-Sensitech监控方案,Sensitech冷链监控方案,digital-logistics,物流科技与数字化,pending
-Everstream Analytics供应链风险分析,Everstream供应链风险分析平台,digital-logistics,物流科技与数字化,pending
-Portcast海运预测平台,Portcast海运预测平台,digital-logistics,物流科技与数字化,pending
-E-invoicing Mandate,电子发票强制令,digital-logistics,物流科技与数字化,pending
-E-Customs,电子海关,digital-logistics,物流科技与数字化,pending
-HS Code Automation,商品编码自动归类,digital-logistics,物流科技与数字化,pending
-RFID Reader,RFID读取器,digital-logistics,物流科技与数字化,pending
-UHF RFID,超高频RFID,digital-logistics,物流科技与数字化,pending
-GNSS,全球导航卫星系统,digital-logistics,物流科技与数字化,pending
-GPS Tracker,GPS追踪器,digital-logistics,物流科技与数字化,pending
-Telematics Data,远程信息数据,digital-logistics,物流科技与数字化,pending
-Hours of Service Compliance,驾驶时间合规,digital-logistics,物流科技与数字化,pending
-ELD,电子记录设备,digital-logistics,物流科技与数字化,pending
-Video Telematics,视频远程信息处理,digital-logistics,物流科技与数字化,pending
-Humidity Sensor,湿度传感器,digital-logistics,物流科技与数字化,pending
-Condition Monitoring,状态监控,digital-logistics,物流科技与数字化,pending
-Smart Sensor,智能传感器,digital-logistics,物流科技与数字化,pending
-IIoT,工业物联网,digital-logistics,物流科技与数字化,pending
-IoT Device,物联网设备,digital-logistics,物流科技与数字化,pending
-Edge Computing,边缘计算,digital-logistics,物流科技与数字化,pending
-LoRaWAN,LoRaWAN低功耗广域网络,digital-logistics,物流科技与数字化,pending
-NB-IoT,窄带物联网,digital-logistics,物流科技与数字化,pending
-5G Network,5G网络,digital-logistics,物流科技与数字化,pending
-Cellular IoT,蜂窝物联网,digital-logistics,物流科技与数字化,pending
-eSIM,嵌入式SIM卡,digital-logistics,物流科技与数字化,pending
-Battery Life,电池续航,digital-logistics,物流科技与数字化,pending
-Asset Utilization,资产利用率,digital-logistics,物流科技与数字化,pending
-Big Data,大数据,digital-logistics,物流科技与数字化,pending
-Big Data Analytics,大数据分析,digital-logistics,物流科技与数字化,pending
-Data Mining,数据挖掘,digital-logistics,物流科技与数字化,pending
-Data Lake,数据湖,digital-logistics,物流科技与数字化,pending
-Data Warehouse,数据仓库,digital-logistics,物流科技与数字化,pending
-Data Pipeline,数据管道,digital-logistics,物流科技与数字化,pending
+FMCSA Registration,美国联邦机动车安全管理局注册,digital-logistics,物流科技与数字化,published
+Carrier Compliance,承运商合规管理,digital-logistics,物流科技与数字化,published
+Double Broking,二次转包,digital-logistics,物流科技与数字化,published
+Freight Fraud,货运欺诈,digital-logistics,物流科技与数字化,published
+Freight Audit and Payment,运费审计与结算,digital-logistics,物流科技与数字化,published
+Quick Pay,快速付款,digital-logistics,物流科技与数字化,published
+Load Matching,货源匹配,digital-logistics,物流科技与数字化,published
+Capacity Marketplace,运力交易市场,digital-logistics,物流科技与数字化,published
+Available Capacity,可用运力,digital-logistics,物流科技与数字化,published
+Asset-Light Model,轻资产模式,digital-logistics,物流科技与数字化,published
+5PL,第五方物流,digital-logistics,物流科技与数字化,published
+Freight Aggregator,货运聚合商,digital-logistics,物流科技与数字化,published
+Freight Tendering,运价招标,digital-logistics,物流科技与数字化,published
+Annual Bid,年度运价招标,digital-logistics,物流科技与数字化,published
+Freight Procurement Platform,运力采购平台,digital-logistics,物流科技与数字化,published
+Shipper Platform,货主平台,digital-logistics,物流科技与数字化,published
+Shipper Portal,货主门户,digital-logistics,物流科技与数字化,published
+Transportation Marketplace,运输交易市场,digital-logistics,物流科技与数字化,published
+Ocean Freight Platform,海运订舱平台,digital-logistics,物流科技与数字化,published
+Freightos平台,Freightos运价与订舱平台,digital-logistics,物流科技与数字化,published
+Forto平台,Forto数字货代平台,digital-logistics,物流科技与数字化,published
+Zencargo平台,Zencargo供应链平台,digital-logistics,物流科技与数字化,published
+Digital Ocean Freight Booking,海运线上订舱,digital-logistics,物流科技与数字化,published
+FCL Booking,整箱订舱,digital-logistics,物流科技与数字化,published
+LCL Booking,拼箱订舱,digital-logistics,物流科技与数字化,published
+Air Cargo Booking,航空货运订舱,digital-logistics,物流科技与数字化,published
+CMR Note,国际公路货物运输合同公约运单,digital-logistics,物流科技与数字化,published
+Electronic Bill of Lading,电子提单（全称）,digital-logistics,物流科技与数字化,published
+FIATA e-BL,国际货运代理协会联合会电子提单,digital-logistics,物流科技与数字化,published
+Negotiable Document,可转让单证,digital-logistics,物流科技与数字化,published
+Document of Title,物权凭证,digital-logistics,物流科技与数字化,published
+Document Digitization,单证数字化,digital-logistics,物流科技与数字化,published
+eUCP,电子跟单信用证统一惯例,digital-logistics,物流科技与数字化,published
+UK Electronic Trade Documents Act,英国电子贸易文件法案,digital-logistics,物流科技与数字化,published
+eIDAS Regulation,欧盟电子身份与信任服务条例,digital-logistics,物流科技与数字化,published
+Qualified Electronic Signature,合格电子签名,digital-logistics,物流科技与数字化,published
+Timestamping,可信时间戳,digital-logistics,物流科技与数字化,published
+WAVE BL电子提单平台,WAVE BL电子提单平台,digital-logistics,物流科技与数字化,published
+Global Shipping Business Network,全球航运商业网络,digital-logistics,物流科技与数字化,published
+Container XChange集装箱交易平台,Container XChange集装箱交易平台,digital-logistics,物流科技与数字化,published
+Blockchain,区块链,digital-logistics,物流科技与数字化,published
+Blockchain Consensus Mechanism,区块链共识机制,digital-logistics,物流科技与数字化,published
+Permissioned Blockchain,许可链,digital-logistics,物流科技与数字化,published
+Hyperledger Fabric联盟链框架,Hyperledger Fabric联盟链框架,digital-logistics,物流科技与数字化,published
+Hash Function,哈希函数,digital-logistics,物流科技与数字化,published
+Merkle Tree,默克尔树,digital-logistics,物流科技与数字化,published
+Supply Chain Traceability,供应链溯源,digital-logistics,物流科技与数字化,published
+Counterfeit Prevention,防伪追溯,digital-logistics,物流科技与数字化,published
+Recall Management,产品召回管理,digital-logistics,物流科技与数字化,published
+Batch Traceability,批次溯源,digital-logistics,物流科技与数字化,published
+GS1 EPCIS 2.0,GS1 EPCIS 2.0事件标准,digital-logistics,物流科技与数字化,published
+Serialization,序列化管理,digital-logistics,物流科技与数字化,published
+Shipment Visibility,货运可视化,digital-logistics,物流科技与数字化,published
+Supply Chain Visibility,供应链可视化,digital-logistics,物流科技与数字化,published
+ETA Calculation,预计到达时间计算,digital-logistics,物流科技与数字化,published
+Delay Prediction,延误预测,digital-logistics,物流科技与数字化,published
+Milestone Tracking,节点追踪,digital-logistics,物流科技与数字化,published
+Live Tracking Link,实时追踪链接,digital-logistics,物流科技与数字化,published
+Tracking Page,追踪页面,digital-logistics,物流科技与数字化,published
+Carrier Tracking API,承运商追踪接口,digital-logistics,物流科技与数字化,published
+project44可视化平台,project44可视化平台,digital-logistics,物流科技与数字化,published
+FourKites可视化平台,FourKites可视化平台,digital-logistics,物流科技与数字化,published
+Shippeo可视化平台,Shippeo可视化平台,digital-logistics,物流科技与数字化,published
+Sensitech监控方案,Sensitech冷链监控方案,digital-logistics,物流科技与数字化,published
+Everstream Analytics供应链风险分析,Everstream供应链风险分析平台,digital-logistics,物流科技与数字化,published
+Portcast海运预测平台,Portcast海运预测平台,digital-logistics,物流科技与数字化,published
+E-invoicing Mandate,电子发票强制令,digital-logistics,物流科技与数字化,published
+E-Customs,电子海关,digital-logistics,物流科技与数字化,published
+HS Code Automation,商品编码自动归类,digital-logistics,物流科技与数字化,published
+RFID Reader,RFID读取器,digital-logistics,物流科技与数字化,published
+UHF RFID,超高频RFID,digital-logistics,物流科技与数字化,published
+GNSS,全球导航卫星系统,digital-logistics,物流科技与数字化,published
+GPS Tracker,GPS追踪器,digital-logistics,物流科技与数字化,published
+Telematics Data,远程信息数据,digital-logistics,物流科技与数字化,published
+Hours of Service Compliance,驾驶时间合规,digital-logistics,物流科技与数字化,published
+ELD,电子记录设备,digital-logistics,物流科技与数字化,published
+Video Telematics,视频远程信息处理,digital-logistics,物流科技与数字化,published
+Humidity Sensor,湿度传感器,digital-logistics,物流科技与数字化,published
+Condition Monitoring,状态监控,digital-logistics,物流科技与数字化,published
+Smart Sensor,智能传感器,digital-logistics,物流科技与数字化,published
+IIoT,工业物联网,digital-logistics,物流科技与数字化,published
+IoT Device,物联网设备,digital-logistics,物流科技与数字化,published
+Edge Computing,边缘计算,digital-logistics,物流科技与数字化,published
+LoRaWAN,LoRaWAN低功耗广域网络,digital-logistics,物流科技与数字化,published
+NB-IoT,窄带物联网,digital-logistics,物流科技与数字化,published
+5G Network,5G网络,digital-logistics,物流科技与数字化,published
+Cellular IoT,蜂窝物联网,digital-logistics,物流科技与数字化,published
+eSIM,嵌入式SIM卡,digital-logistics,物流科技与数字化,published
+Battery Life,电池续航,digital-logistics,物流科技与数字化,published
+Asset Utilization,资产利用率,digital-logistics,物流科技与数字化,published
+Big Data,大数据,digital-logistics,物流科技与数字化,published
+Big Data Analytics,大数据分析,digital-logistics,物流科技与数字化,published
+Data Mining,数据挖掘,digital-logistics,物流科技与数字化,published
+Data Lake,数据湖,digital-logistics,物流科技与数字化,published
+Data Warehouse,数据仓库,digital-logistics,物流科技与数字化,published
+Data Pipeline,数据管道,digital-logistics,物流科技与数字化,published
 ETL,抽取转换加载,digital-logistics,物流科技与数字化,pending
 Real-Time Data Processing,实时数据处理,digital-logistics,物流科技与数字化,pending
 Batch Processing,批处理,digital-logistics,物流科技与数字化,pending

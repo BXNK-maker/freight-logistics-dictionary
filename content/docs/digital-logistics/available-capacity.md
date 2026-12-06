@@ -1,7 +1,7 @@
 ---
 title: "Available Capacity"
 linkTitle: "可用运力"
-date: 2026-12-05
+date: 2026-12-06
 type: docs
 subcategory: "物流科技与数字化"
 ---
@@ -10,38 +10,38 @@ subcategory: "物流科技与数字化"
 
 ## 定义
 
-Available Capacity（中文：可用运力）是指在特定的运输路线、航班、航次或运输工具中，承运人（如航空公司、船公司、车队）在特定时间内尚未被预订或占用的最大货物承载能力。它是货代和外贸企业在安排出货时评估舱位紧张程度的核心参考指标。
+Available Capacity（中文：可用运力）是指在特定的航线、航班、航次或运输网络中，承运人（如航空公司、船公司、车队）在特定时间段内能够向市场实际提供的、尚未被预订的货物运输能力。它是物流资源供需关系的核心指标，直接影响着国际货运的舱位分配与运价波动。
 
 
 ## 详细说明
 
-- 使用场景：货代在向船公司或航空公司询价和订舱时，首先需要确认当前班次是否有 Available Capacity，以确保货物能按时装运。
-- 关键规则或数字：运力通常以重量（如公斤 KG、吨 Ton）或体积（如立方米 CBM，海运中也常用 TEU）来计量；随着截单时间（Closing Time）的临近，Available Capacity 会实时动态变化。
-- 实务注意事项：旺季时 Available Capacity 极其紧张，货代通常需要提前数周申请保舱（Space Protection）；而在淡季，承运人则会通过减少班次或空载来控制成本。
+- 使用场景：货代在向客户报价或安排订舱时，需实时查询 Available Capacity，以确认能否赶上特定航班或船期。
+- 关键规则或数字：该指标具有高度的时效性和动态变化性，通常以重量（Weight，如千克、吨）或体积（Volume，如立方米、TEU）来计量，且会随实时订舱和退舱操作不断更新。
+- 实务注意事项：在旺季时，Available Capacity 往往十分紧张，货代应提前锁定舱位；而在淡季，承运人为消化空置运力可能会推出特惠价。
 
 
 ## 中英对照
 
-| 英文表达 | 中文翻译 |
+| 中文表达 | 英文表达 |
 | :--- | :--- |
-| Available Capacity | 可用运力 / 可用舱位 |
-| Excess Capacity | 剩余运力 / 过剩运力 |
-| Capacity Utilization | 运力利用率 |
-| Spot Capacity | 现货舱位 / 即期运力 |
+| 可用运力 | Available Capacity |
+| 剩余舱位 | Remaining Space / Available Space |
+| 满载/无可用运力 | Fully Booked / No Available Capacity |
+| 运力利用率 | Capacity Utilization Rate |
 
 
 ## 相关术语
 
-- Space Allocation（舱位配额）
-- Overbooking（超额预定）
-- Cut-off Time（截关时间/截舱时间）
-- Dead Freight（空舱费/滞期运费）
+- `Slot（舱位）`
+- `Allocation（包板/包舱额度）`
+- `Overbooking（超额预订）`
+- `Load Factor（载运率）`
 
 
 ## 常见误区
 
-- 误区一：认为 Available Capacity 等同于整条船或整个航班的最大载重。实际上，它扣除了已预订的货物以及由于船舶稳性或安全限制而无法使用的预留空间。
-- 误区二：认为查询到的 Available Capacity 实时不变。舱位处于动态释放和锁定中，可能在几分钟内被其他货代抢占。
+- 误区一：认为 Available Capacity 是固定不变的。实际上，由于客户退舱、航空公司调整机型或船公司增加加班船，可用运力每分钟都在动态变化。
+- 误区二：将载重运力和体积运力混为一谈。部分轻泡货虽未超重但体积已占满，导致实际物理 Available Capacity 耗尽。
 
 ---
 
