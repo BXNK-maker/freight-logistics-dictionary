@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Regulation XI-2/6 Port Facility Requirements"
 linkTitle: "SOLAS XI-2/6 港口设施要求条款"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -10,34 +10,34 @@ subcategory: "海事法规公约"
 
 ## 定义
 
-SOLAS Regulation XI-2/6 Port Facility Requirements（中文译为：SOLAS公约第XI-2章第6条港口设施要求）是国际海事组织（IMO）为应对国际恐怖主义威胁而制定的强制性安全条款。该条款明确了港口设施必须满足的安保标准，旨在确保船舶与港口界面交接时的整体供应链安全。
+SOLAS Regulation XI-2/6 Port Facility Requirements（SOLAS 第XI-2章第6条 港口设施要求）是国际海事组织（IMO）《国际海上人命安全公约》中关于港口安保的核心条款。该条款规定了缔约国政府必须确保其港口设施建立并实施安保计划，以防范针对船舶和港口设施的恐怖袭击或非法干扰行为。
 
 ## 详细说明
 
-- 使用场景：适用于所有从事国际航行的海轮与港口设施交接的环节，涵盖国际货代安排拼箱、整箱进港，以及外贸企业办理货物装卸和堆存的整个港区作业流程。
-- 关键规则或数字：根据该条款要求，港口设施必须指定专职的港口设施保安员（PFSO），并强制要求制定和落实港口设施保安计划（PFSP），同时在航行安全等级变化时能够迅速响应并调整保安措施。
-- 实务注意事项：货代和外贸人员在安排危险品或重大件货物进港时，必须严格遵守港口设施因保安要求而实施的额外查验、封闭式管理及车辆人员实名登记规定，以免因单证或安保审核不通过导致货物滞港。
+- 使用场景：本条款主要应用于国际航行船舶拟停靠或正在停靠的港口设施，涵盖码头营运人、港口当局以及对接船舶的安保界面管理。
+- 关键规则或数字：该条款强制要求港口设施进行安保评估（PFSA），并据此制定、审批和实施港口设施安保计划（PFSP）；同时，港口必须指定合格的港口设施保安员（PFSO）并配备相应的安保警报系统。
+- 实务注意事项：货代和外贸企业在安排散杂货或集装箱运输时，需注意目的港是否具备有效的《港口设施保安符合证书》（PFSC）；若港口安保等级提升，可能导致装卸作业延迟、产生额外安保附加费（ISPS Fee）或船舶滞期风险。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 港口设施要求 | Port Facility Requirements |
-| 港口设施保安计划 | Port Facility Security Plan (PFSP) |
+| 港口设施安保计划 | Port Facility Security Plan (PFSP) |
 | 港口设施保安员 | Port Facility Security Officer (PFSO) |
-| 船舶与港口设施保安规则 | International Ship and Port Facility Security Code (ISPS Code) |
+| 港口设施保安符合证书 | Declaration of Security (DoS) |
 
 ## 相关术语
 
 - ISPS Code（国际船舶和港口设施保安规则）
 - Declaration of Security (DoS)（保安声明）
 - Ship Security Officer (SSO)（船舶保安员）
-- Port Facility Security Assessment (PFSA)（港口设施保安评估）
+- Continuous Synopsis Record (CSR)（连续概要记录）
 
 ## 常见误区
 
-- 误区一：认为该条款只约束码头船公司，与货代和外贸货主无关。实际上，港口安保措施直接影响货物的进港效率、装箱节点及截关时间。
-- 误区二：将港口设施保安要求等同于普通的消防或海关查验。该条款侧重于反恐与供应链物理安保，涉及严格的区域准入控制。
+- 误区一：认为该条款仅约束船方。实际上，它对港口岸上的设施、人员和作业流程有严格的强制安保规范。
+- 误区二：认为所有码头自动符合要求。港口必须持有合法的保安符合证书，否则船舶与其进行交接作业将面临合规风险。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Regulation II-1/40 Command and Control"
 linkTitle: "SOLAS II-1/40 指挥与控制条款"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -9,35 +9,33 @@ subcategory: "海事法规公约"
 > 📖 分类：**贸易术语** / 海事法规公约　｜　SOLAS Regulation II-1/40 Command and Control = SOLAS II-1/40 指挥与控制条款
 
 ## 定义
-
-SOLAS Regulation II-1/40 指挥与控制条款（International Convention for the Safety of Life at Sea, Chapter II-1, Regulation 40）是国际海事组织关于海上人命安全公约的重要规定，主要规范船舶在正常和应急状态下电力供应的可靠性与控制系统的连续性。该条款确保船舶在发生主电源故障时，关键的导航、转向和指挥系统能够迅速切换至应急电源，保障航行安全。
+SOLAS Regulation II-1/40 Command and Control（SOLAS 公约第二章-1第40条指挥与控制条款）是国际海事组织关于船舶电气设备及控制系统安全的核心法规。该条款规定了船舶在正常及紧急状态下，其动力、转向和关键航行设备的电力供应与控制切换要求，以保障海上人命与航行安全。
 
 ## 详细说明
-
-- 使用场景：适用于所有国际航行的客船和货船的电力系统设计、建造及日常维护检验，是船舶适航审验的关键环节。
-- 关键规则或数字：根据该规定，应急电源必须能够在主电源失效后立即启动并供电，通常要求在 45 秒内向应急照明、无线电通信、航行设备及应急消防泵等关键设施提供电力，以维持基本的指挥与控制功能。
-- 实务注意事项：货代与外贸企业在安排特种货物或超大件运输时，船载设备的稳定性直接影响航程安全；船公司在靠港期间若进行电力检修，必须确保应急系统符合 SOLAS 要求，避免因违规导致港口国监督（PSC）滞留。
+- 使用场景：主要应用于国际航行船舶的电气系统设计、建造阶段，以及船旗国监督检查（Flag State Control）和港口国监督检查（PSC）环节。
+- 关键规则或数字：法规核心要求船舶必须配备应急电源系统。当主电源失效时，应急发源组必须在设定的时间内（通常为45秒内）自动启动并供电，确保操舵装置、应急照明、内部通讯和无线电设备等关键“指挥与控制”系统持续运行。
+- 实务注意事项：在国际货运和船舶租赁中，货代与船东应注意船舶是否持有有效的国际防止海上污染证书及相关安全建造证书。若船舶因电力或控制系统故障导致PSC滞留，将直接引发货物延误和舱位损失。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 指挥与控制条款 | Command and Control Regulation |
+| 指挥与控制 | Command and Control |
+| 海上人命安全公约 | SOLAS (Safety of Life at Sea) |
 | 应急电源 | Emergency Source of Power |
-| 主电源故障 | Main Source of Electrical Power Failure |
+| 操舵装置 | Steering Gear |
 | 港口国监督 | Port State Control (PSC) |
 
 ## 相关术语
-
-- SOLAS（海上人命安全公约）
-- Emergency Generator（应急发电机）
-- ISM Code（国际船舶安全管理规则）
-- Class Survey（船级社检验）
+- SOLAS (Safety of Life at Sea)
+- PSC (Port State Control)
+- ISM Code (International Safety Management Code)
+- Classification Society (船级社)
+- Emergency Generator (应急发电机)
 
 ## 常见误区
-
-- 误认为该条款仅适用于军舰或客船：实际上，所有符合公约要求的国际航行货船均必须严格执行该电力与控制标准。
-- 将指挥与控制等同于单纯的船长指令：在公约语境下，它特指船舶电力中断时的硬件、电路切换及关键设备持续运行的技术保障机制。
+- 误区一：认为该条款仅与船员工厂建造有关，与货运代理和外贸企业无关。实际上，船舶技术状态直接关乎航期安全，滞留会带来严重的供应链中断风险。
+- 误区二：混淆主电源与应急电源的切换时间。法规对关键设备的应急供电启动有严格的时效要求，并非可以无限期延迟。
 
 ---
 

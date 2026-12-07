@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Regulation III/21 Maintenance of Life-Saving Appliances"
 linkTitle: "SOLAS III/21 救生设备维护条款"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -10,34 +10,38 @@ subcategory: "海事法规公约"
 
 ## 定义
 
-SOLAS Regulation III/21 Maintenance of Life-Saving Appliances（SOLAS 公约第三章第21条 救生设备维护）是国际海事组织（IMO）关于船舶救生设备维护、检验和保养的强制性规定。该条款旨在确保船舶在遭遇紧急情况时，所有救生艇筏、救生衣及释放装置等处于随时可用的良好状态。
+SOLAS Regulation III/21 Maintenance of Life-Saving Appliances（SOLAS 公约第三章第 21 条：救生设备维护）是国际海上人命安全公约中的一项强制性条款，规范了船舶航行期间船上救生设备的日常维护、定期检查与保养要求。该条款旨在确保救生艇、救生筏及其释放装置等关键救生设施时刻处于良好状态，随时能够在紧急情况下投入使用。
+
 
 ## 详细说明
 
-- 使用场景：适用于所有根据《国际海上人命安全公约》（SOLAS）进行国际航行的货船和客船，在船舶日常运营、港口国监督（PSC）检查及船级社年审中尤为关键。
-- 关键规则或数字：要求船舶必须制定并实施符合IMO指南的救生设备维护保养计划（MMP），通常要求船员定期进行周检、月检，并由专业人员进行年度和五年期的详细检修。
-- 实务注意事项：货运代理和船公司需特别关注船舶因救生设备维护滞留港口（Detention）的风险；在安排装卸货和船舶航期时，应预留出合规检修的时间，避免因设备超期未检导致海事处罚。
+- 使用场景：适用于所有从事国际航行的货船和客船，在船舶日常运营、港口国监督（PSC）检查以及船级社年审中属于核心合规项目。
+- 关键规则或数字：条款要求船长必须按照船舶的维护手册，安排船员对救生设备进行周检和月检；所有救生设备的修理和结构性维护必须由制造商或其授权的专业人员进行，确保符合 IMO 相关技术标准。
+- 实务注意事项：货代与外贸企业虽然不直接参与船舶维护，但需了解船舶若因救生设备不合格被 PSC 滞留，将直接导致货期延误；托运人在安排特殊大件或涉及船期紧迫的货物时，应关注船舶的适航证书与安检记录。
+
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 救生设备维护 | Maintenance of Life-Saving Appliances |
+| 国际海上人命安全公约 | SOLAS (International Convention for the Safety of Life at Sea) |
+| 港口国监督 | Port State Control (PSC) |
 | 救生艇释放装置 | Lifeboat Release Gear |
-| 维护保养计划 | Maintenance and Master Plan (MMP) |
-| 港口国监督检查 | Port State Control (PSC) Inspection |
+
 
 ## 相关术语
 
-- SOLAS（国际海上人命安全公约）
-- LSA Code（国际救生设备规则）
 - ISM Code（国际船舶安全管理规则）
-- PSC Inspection（港口国监督检查）
+- LSA Code（国际救生设备规则）
+- Flag State Inspection（船旗国检查）
+- Classification Society（船级社）
+
 
 ## 常见误区
 
-- 误区一：认为救生设备的维护只需在船舶大修时集中处理，日常航行中无需做复杂记录。实际上，该条款要求有严格的周检和月检记录备查。
-- 误区二：认为救生设备的维护保养可以由船员随意替代专业厂家的年度检测。对于释放装置和重载吊艇机等关键部件，必须由经授权的专业技术人员进行检验。
+- 认为救生设备只需在开航前检查一次，航行中无需持续维护。
+- 混淆了船员日常简易保养与必须由授权专业人员进行的深度检修的界限。
 
 ---
 

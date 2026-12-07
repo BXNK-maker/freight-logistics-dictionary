@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Chapter II-1 Construction Subdivision and Stability"
 linkTitle: "SOLAS 第 II-1 章 构造与分舱及稳性"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -10,36 +10,36 @@ subcategory: "海事法规公约"
 
 ## 定义
 
-SOLAS 第 II-1 章全称为 SOLAS Chapter II-1 Construction - Structure, Subdivision and Stability，即《国际海上人命安全公约》第 II-1 章：构造——结构、分舱与稳性。它是国际海事组织（IMO）制定的关于船舶结构强度、水密分舱及破舱稳性的核心强制性法规。该公约旨在确保船舶在遭遇碰撞或进水等险情时，仍能保持足够的浮力和稳性以防止沉没。
+SOLAS 第 II-1 章 构造与分舱及稳性（英文全称：SOLAS Chapter II-1 Construction - Structure, subdivision and stability, machinery and electrical installations）是国际海上人命安全公约（SOLAS）的核心章节之一。该章节从船舶结构设计、水密分舱、完整稳性与破舱稳性、以及机电设备安全等方面，为远洋船舶设定了强制性的法定最低标准。
 
 ## 详细说明
 
-- 使用场景：广泛应用于船舶的设计、建造、航运公司的安全管理、船级社（Class）检验以及港口国监督检查（PSC）。对于货代和外贸从业者而言，了解该公约有助于理解船舶适航标准及重大件货物的配载限制。
-- 关键规则或数字：本章要求客船和货船必须具备特定的水密舱壁和双层底结构，并引入了“概率法分舱准则”（Probabilistic Subdivision Regulations），通过计算舱室破损后的存活性概率来评估船舶安全性。
-- 实务注意事项：货运代理在处理超大型、超重型货物（如大型工程机械、模块化工厂设备）装载时，必须严格遵守船体结构强度极限和稳性计算书（Stability Booklet）的要求，切勿超载或集中堆放导致局部结构受损。
+- 使用场景：主要应用于新造船的设计与建造阶段，同时在船舶进行重大改建、定期法定检验（如PSC检查和旗国审核）以及船舶装载与稳性计算（如装载仪审核）时频繁涉及。
+- 关键规则或数字：本章对客船和货船提出了严格的破舱生存能力要求，明确规定了舱壁的最小数量、碰撞舱的设置位置、双层底的高度，以及基于概率分舱法的破舱稳性衡准标准。
+- 实务注意事项：货代与外贸从业者需注意，该章节直接关系到船舶的物理安全与装载极限。船舶配载员必须确保实际货物重量分布符合该章节批准的《稳性手册》（Stability Booklet），严禁超载或偏载，以防船舶在破损浸水时丧失复原能力。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 构造与分舱及稳性 | Construction - Subdivision and Stability |
-| 水密分舱 | Watertight Subdivision |
-| 破损稳性 | Damage Stability |
-| 双层底 | Double Bottom |
-| 概率法分舱准则 | Probabilistic Rules for Subdivision |
+| 构造与分舱及稳性 | Construction - Subdivision and stability |
+| 水密分舱 | Watertight subdivision |
+| 破舱稳性 | Damage stability |
+| 稳性手册 | Stability Booklet |
+| 概率分舱法 | Probabilistic method of subdivision |
 
 ## 相关术语
 
-- SOLAS（国际海上人命安全公约）
-- Load Line Convention（国际载重线公约）
-- Stability Booklet（稳性手册）
+- SOLAS Convention（国际海上人命安全公约）
+- Load Line Certificate（国际载重线证书）
+- Intact Stability（完整稳性）
 - Watertight Bulkhead（水密舱壁）
-- Port State Control, PSC（港口国监督）
+- Cargo Securing Manual（货物系固手册）
 
 ## 常见误区
 
-- 误区一：认为 SOLAS 第 II-1 章仅适用于客船。实际上，该章对货船的结构强度、机器设备安全以及分舱稳性同样有严格的强制性规定。
-- 误区二：认为稳性要求只在船舶出海航行时起作用。装卸货阶段如果配载不当，同样会因违反本章规定的稳性标准而导致船舶倾覆或结构变形。
+- 误区一：认为该条款只适用于船厂和船东，与货运代理无关。实际上，货物重量、积载因数和装载位置直接决定了船舶是否符合本章要求的稳性标准。
+- 误区二：混淆完整稳性和破舱稳性。完整稳性指船舶在正常无破损状态下的抗倾覆能力，而本章重点关注的破舱稳性是指船舶舱室进水后的生存与浮力保持能力。
 
 ---
 

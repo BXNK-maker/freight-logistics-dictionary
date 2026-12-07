@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Chapter XI-1 Special Measures to Enhance Maritime Safety"
 linkTitle: "SOLAS 第 XI-1 章 加强海上安全的特别措施"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -9,35 +9,31 @@ subcategory: "海事法规公约"
 > 📖 分类：**贸易术语** / 海事法规公约　｜　SOLAS Chapter XI-1 Special Measures to Enhance Maritime Safety = SOLAS 第 XI-1 章 加强海上安全的特别措施
 
 ## 定义
-
-SOLAS 第 XI-1 章全称为《国际海上人命安全公约》第 XI-1 章“加强海上安全的特别措施”（SOLAS Chapter XI-1 Special Measures to Enhance Maritime Safety）。该章节规定了船舶检验、公司及船舶识别号、连续概要记录以及船体结构保养等强制性安全管理要求，是国际海事组织（IMO）保障船舶航行安全的核心法规之一。
+SOLAS Chapter XI-1 Special Measures to Enhance Maritime Safety（SOLAS 第 XI-1 章 加强海上安全的特别措施）是国际海事组织（IMO）《国际海上人命安全公约》的重要组成部分。该章节规定了一系列旨在强化船舶结构安全、提升航运管理透明度及保障海上人命安全的强制性技术与管理标准。
 
 ## 详细说明
-
-- 使用场景：适用于全球从事国际航行的货轮、客轮及港口国监督检查，在船舶交接、日常运营及海事审核时频繁涉及。
-- 关键规则或数字：本章引入了船舶识别号制度（即 IMO 编号，终身不变）、公司和注册所有者识别号制度，以及要求所有 500 总吨及以上的国际航行船舶必须配备《连续概要记录》（CSR），如实记录船舶悬挂国旗历史、所有权变更等关键信息。
-- 实务注意事项：货代与外贸企业在缮制提单和申报舱单时，必须准确核对船舶的 IMO 编号；船东和船舶管理人在日常运营中必须妥善保管 CSR 原件，任何行政变更都必须及时背书更新，否则将面临港口国监督（PSC）滞留风险。
+- 使用场景：适用于国际航行的所有货船和客船，在船舶建造、日常运营、港口国监督（PSC）检查以及船东更换时广泛涉及。
+- 关键规则或数字：本章涵盖了多项核心制度，其中最受货代和外贸人关注的是“船舶识别号制度”（IMO编号）和“连续概要记录”（CSR）。IMO编号在船舶整个生命周期内保持不变，即使改名、换旗或改变船东也不会改变。
+- 实务注意事项：在办理订舱、报关及船期查询时，货代必须准确核对船舶的 IMO 编号，以防船舶被列入黑名单或因证书不合规导致货物在目的港被扣留。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 加强海上安全的特别措施 | Special Measures to Enhance Maritime Safety |
-| 船舶识别号（IMO编号） | Ship Identification Number (IMO Number) |
-| 连续概要记录 | Continuous Synopsis Record (CSR) |
-| 港口国监督检查 | Port State Control (PSC) Inspection |
+| 海上人命安全公约 | SOLAS (Safety of Life at Sea) |
+| 船舶识别号 | IMO Ship Identification Number |
+| 连续概要记录 | CSR (Continuous Synopsis Record) |
+| 港口国监督 | PSC (Port State Control) |
 
 ## 相关术语
-
-- SOLAS Chapter XI-2（SOLAS 第 XI-2 章 加强海上安保的特别措施）
-- ISM Code（国际船舶安全管理规则）
-- ISPS Code（国际船舶和港口设施保安规则）
-- PSC Inspection（港口国监督检查）
+- SOLAS Chapter XI-2 (SOLAS 第 XI-2 章 加强海上安保的特别措施)
+- ISPS Code (国际船舶和港口设施保安规则)
+- ISM Code (国际船舶安全管理规则)
+- Classification Society (船级社)
 
 ## 常见误区
-
-- 误区一：认为 SOLAS 第 XI-1 章只针对船舶船东，与货运代理和外贸货主无关。实际上，船舶的合规证明（如 IMO 编号的准确性）直接影响货物的运输资质和清关效率。
-- 误区二：将连续概要记录（CSR）当作普通的船级社证书。CSR 记录的是船舶的行政和法律履历，随船舶全生命周期流转，性质更为特殊。
+- 误区一：认为 SOLAS 第 XI-1 章只针对船东和船员，与货运代理无关。实际上，船舶的合规状态直接影响货物的运输安全与清关时效。
+- 误区二：将船舶的 IMO 编号与船名混淆，认为更换船名后船舶身份也会发生改变。
 
 ---
 

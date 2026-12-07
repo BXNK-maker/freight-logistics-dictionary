@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Regulation VI/7 Loading of Bulk Cargoes"
 linkTitle: "SOLAS VI/7 散货装载条款"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -9,31 +9,32 @@ subcategory: "海事法规公约"
 > 📖 分类：**贸易术语** / 海事法规公约　｜　SOLAS Regulation VI/7 Loading of Bulk Cargoes = SOLAS VI/7 散货装载条款
 
 ## 定义
-SOLAS Regulation VI/7 Loading of Bulk Cargoes（《国际海上人命安全公约》第六章第七条散货装载）是国际海事组织（IMO）制定的关于散装货物安全装载与卸载的强制性法规。该条款旨在防止船舶在装卸散货过程中因过载、积载不当或货物移位而导致结构损坏或倾覆。
+SOLAS Regulation VI/7（SOLAS公约第六章第七条）全称为“散货装载”（Loading of Bulk Cargoes），是国际海事组织关于散装固体货物安全装载的强制性法规。该条款旨在防止船舶在装卸和航行过程中因货物移位、过载或局部应力过大而导致结构损坏或倾覆。
 
 ## 详细说明
-- 使用场景：适用于所有装载散装固体货物（如矿石、煤炭、谷物等）的远洋货轮在港口进行装卸作业的全过程。
-- 关键规则或数字：船长必须在装货前获得准确的货物重量和物理特性数据；禁止超过经批准的装载手册中规定的舱容和舱壁受力极限；严格遵循《国际海运固体散装货物规则》（IMSBC Code）对特定货物的安全要求。
-- 实务注意事项：货代和发货人必须按时提供准确的货重证明（VGM概念的延伸或专属散货的申报要求），避免因虚报重量导致船舶触底、断裂或港口安检扣船。
+- 使用场景：适用于所有装载散装固体货物（如矿石、煤炭、谷物等）的海运船舶及相关港口作业环节。
+- 关键规则与要求：要求承运人在装货前必须获得准确的货物重量和物理特性信息；船舶必须备有经批准的散货装载手册（Solid Bulk Cargoes Loading Manual）；严格控制各舱室的装载量，严禁超过船舶的结构强度和稳性极限。
+- 实务注意事项：发货人必须按规定提供准确的货物申报单（尤其是含水量和堆积角）；大副必须在装货前与码头方制定详细的装卸计划，并在过程中持续监测吃水和应力，防止发生局部塌方或船体受损。
 
 ## 中英对照
-
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 散货装载条款 | SOLAS Regulation VI/7 Loading of Bulk Cargoes |
-| 国际海运固体散装货物规则 | IMSBC Code (International Maritime Solid Bulk Cargoes Code) |
+| 散装固体货物 | Solid Bulk Cargoes |
+| 散货装载手册 | Solid Bulk Cargoes Loading Manual |
 | 货物申报单 | Cargo Declaration |
-| 散货装卸计划 | Bulk Cargo Loading Plan |
+| 堆积角 | Angle of Repose |
+| 稳性计算 | Stability Calculation |
 
 ## 相关术语
-- IMSBC Code（国际海运固体散装货物规则）
+- IMSBC Code（国际海运固体散货规则）
 - Cargo Information（货物信息）
+- Angle of Repose（堆积角）
 - Bulk Carrier（散货船）
-- Angle of Repose（休止角）
+- Moisture Content（含水量）
 
 ## 常见误区
-- 认为只要装满货舱即可，忽略了货物分布不均可能对船体造成的局部应力破坏。
-- 以为散货重量申报不像集装箱那样严格，导致装卸过程中因超载或配载错误引发海事事故。
+- 认为只要货物装满舱室即可，忽视了货物密度与船舶局部强度的匹配计算。
+- 认为发货人提供的货物重量只是参考数据，不需要进行过磅复核或核对。
 
 ---
 

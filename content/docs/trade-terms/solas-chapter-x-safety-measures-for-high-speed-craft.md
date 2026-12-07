@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Chapter X Safety Measures for High-Speed Craft"
 linkTitle: "SOLAS 第 X 章 高速船安全措施"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -10,38 +10,34 @@ subcategory: "海事法规公约"
 
 ## 定义
 
-SOLAS 第 X 章全称为“SOLAS Chapter X Safety Measures for High-Speed Craft”（海上人命安全公约第十章：高速船安全措施）。它是国际海事组织（IMO）为规范现代高速船舶航行安全而制定的强制性法规，旨在确保高速水上交通工具达到与传统船舶同等甚至更高的安全标准。
-
+SOLAS 第 X 章全称为“SOLAS Chapter X Safety Measures for High-Speed Craft”（海上人命安全公约第X章：高速船安全措施），是国际海事组织（IMO）为规范高速船（HSC）设计、建造和营运而制定的强制性法规。该章节旨在确保从事国际航行的高速客船和货船具备与传统船舶同等甚至更高的航行安全性。
 
 ## 详细说明
 
-- 使用场景：适用于从事国际航行的各类高速客船和高速货船（通常指最高航速达到或超过 $3.3 \times \Delta^{0.1667}$ 节的船舶，其中 $\Delta$ 为排水量）。
-- 关键规则或数字：本章引入了国际强制性的《2000年国际高速船安全规则》（2000 HSC Code），对高速船的建造、设备、稳性、救生设施、消防以及操纵控制系统提出了严格的法定要求。
-- 实务注意事项：货代和外贸企业在安排特殊高速船舶承运特定高价值货物或包船运输时，必须确认船舶持有有效的《高速船安全证书》（HSC Safety Certificate），以确保航次合规并满足保险公司的承保要求。
-
+- 使用场景：适用于从事国际航行的客船及总吨位大于等于500吨的货船，且其最大航速达到或超过 $3.3 \times \Delta^{0.1667}$ 节（其中 $\Delta$ 为排水量）。
+- 关键规则或数字：本章强制实施了《1994年国际高速船规则》（1994 HSC Code）或《2000年国际高速船规则》（2000 HSC Code），对高速船的船体结构、防火、救生设备以及导航安全做出了极严格的规定。
+- 实务注意事项：在安排涉及高速船的货物运输或船舶代理时，货代人员需注意这类船舶的载重限制通常较严格，且对港口靠泊设施、装卸作业时效有极高要求。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 高速船安全措施 | Safety Measures for High-Speed Craft |
-| 高速船安全证书 | High-Speed Craft Safety Certificate |
 | 国际高速船规则 | International Code of Safety for High-Speed Craft (HSC Code) |
-| 海上人命安全公约 | International Convention for the Safety of Life at Sea (SOLAS) |
-
+| 高速客船 | High-Speed Passenger Craft |
+| 高速货船 | High-Speed Cargo Craft |
 
 ## 相关术语
 
-- SOLAS（海上人命安全公约）
+- SOLAS Convention（国际海上人命安全公约）
 - HSC Code（国际高速船规则）
-- IMO（国际海事组织）
-- Cargo Ship Safety Construction Certificate（货船构造安全证书）
-
+- Flag State Administration（船旗国主管机关）
+- Classification Society（船级社）
 
 ## 常见误区
 
-- 误区一：认为 SOLAS 第 X 章仅适用于军用高速艇。实际上，它主要规范从事国际商业运输的民用高速客船和货船。
-- 误区二：混淆普通船舶证书与高速船证书。高速船不能仅凭常规的 SOLAS 证书运营，必须额外持有专门的 HSC 证书。
+- 误区一：认为只要船速快就是SOLAS定义的高速船。实际上，高速船的判定有严格的数学公式（基于船速与排水量的关系），并非仅凭主观感知。
+- 误区二：认为高速船只需遵守普通货船的SOLAS条款。由于其特殊设计，高速船必须同时满足《高速船规则》（HSC Code）的专属强制性要求。
 
 ---
 

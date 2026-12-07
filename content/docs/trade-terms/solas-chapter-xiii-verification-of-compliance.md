@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Chapter XIII Verification of Compliance"
 linkTitle: "SOLAS 第 XIII 章 符合性验证"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -9,35 +9,30 @@ subcategory: "海事法规公约"
 > 📖 分类：**贸易术语** / 海事法规公约　｜　SOLAS Chapter XIII Verification of Compliance = SOLAS 第 XIII 章 符合性验证
 
 ## 定义
-
-SOLAS 第 XIII 章 符合性验证（英文全称：SOLAS Chapter XIII Verification of Compliance）是指国际海事组织（IMO）对各缔约国政府履行《国际海上人命安全公约》（SOLAS）各项强制性规定情况进行的强制性审核机制。该机制旨在确保全球航运安全标准和防污染规则得到统一、有效的贯彻执行。
+SOLAS Chapter XIII Verification of Compliance（《国际海上人命安全公约》第 XIII 章 符合性验证）是指国际海事组织（IMO）对成员国执行和实施各项海事公约情况进行强制性审核的法律框架。该章节旨在通过建立系统的审核机制，确保各缔约国切实履行国际公约规定的安全和防污染职责。
 
 ## 详细说明
-
-- 使用场景：主要适用于各主管机关（如中国海事局）接受 IMO 审核，以及港口国监督（PSC）和船旗国检查在宏观合规层面的背景溯源。货代与外贸企业在日常操作中较少直接面对此章节，但它是全球海事合规的最高法理基础。
-- 关键规则或数字：根据 IMO 成员国审核计划（IMSAS），所有缔约国必须接受周期性的强制审核，以评估其在海事立法、履约能力和执法力度方面的合规性。
-- 实务注意事项：虽然该条款不直接涉及具体的拼箱、报关或提单操作，但它直接决定了各国的海事法规走向。企业需关注主管机关因履约升级而带来的港口检查趋严和新规出台。
+- 使用场景：主要适用于国际海事组织（IMO）成员国的主管机关（如海事局）、船旗国政府以及相关港口国监督检查机构，货运代理和外贸企业在日常操作中通常不直接参与此项验证。
+- 关键规则或数字：该章节确立了 IMO 成员国审核计划（III Code），将审核机制从自愿性质转变为强制性要求，通常每 7 年对每个成员国进行一次周期性审核。
+- 实务注意事项：虽然货代和外贸企业无需直接应对该符合性验证，但若船旗国因未能通过审核而受到国际制裁或限制，可能会导致该国籍船舶在全球港口面临更频繁的港口国监督（PSC）检查，进而影响货物的整体运输时效。
 
 ## 中英对照
-
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文表达 |
 | :--- | :--- |
-| 符合性验证 | Verification of Compliance |
-| 国际海事组织 | International Maritime Organization (IMO) |
-| 成员国审核计划 | Member State Audit Scheme (IMSAS) |
-| 主管机关 | Flag State Administration / Competent Authority |
+| Verification of Compliance | 符合性验证 |
+| IMO Member State Audit Scheme | IMO成员国审核计划 |
+| Flag State Administration | 船旗国主管机关 |
+| Port State Control | 港口国监督 |
 
 ## 相关术语
-
-- SOLAS (International Convention for the Safety of Life at Sea)
-- IMO (International Maritime Organization)
-- PSC (Port State Control)
-- IMSAS (IMO Member State Audit Scheme)
+- SOLAS（《国际海上人命安全公约》）
+- IMO（国际海事组织）
+- PSC（港口国监督）
+- Flag State（船旗国）
 
 ## 常见误区
-
-- 误区一：认为该条款是针对普通货主的装箱或货物申报要求。实际上，它是针对国家政府层面的履约审核，与具体的单证操作无关。
-- 误区二：将其与 SOLAS 另外的章节（如关于 VGM 重量验证的第 VI 章）混淆。第 XIII 章关注的是政府监管机构的合规验证，而非微观的商业物流环节。
+- 误区一：认为这是针对单个航运公司或货主的审核。实际上，该验证的主体是国家政府主管机关，而非商业企业。
+- 误区二：将其与船公司或船舶自身的 ISM Code（国际安全管理规则）认证混淆。
 
 ---
 

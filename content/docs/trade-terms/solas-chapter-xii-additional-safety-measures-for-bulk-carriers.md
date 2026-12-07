@@ -1,7 +1,7 @@
 ---
 title: "SOLAS Chapter XII Additional Safety Measures for Bulk Carriers"
 linkTitle: "SOLAS 第 XII 章 散货船附加安全措施"
-date: 2026-12-06
+date: 2026-12-07
 type: docs
 subcategory: "海事法规公约"
 ---
@@ -9,40 +9,12 @@ subcategory: "海事法规公约"
 > 📖 分类：**贸易术语** / 海事法规公约　｜　SOLAS Chapter XII Additional Safety Measures for Bulk Carriers = SOLAS 第 XII 章 散货船附加安全措施
 
 ## 定义
-
-SOLAS 第 XII 章的全称是 SOLAS Chapter XII Additional Safety Measures for Bulk Carriers（海上人命安全公约第 XII 章：散货船附加安全措施）。它是国际海事组织（IMO）针对散货船结构强度和水密完整性专门制定的强制性公约章节，旨在防止散货船因进水或货物局部过载而发生灾难性沉没。
+SOLAS 第 XII 章 散货船附加安全措施（全称为 SOLAS Chapter XII Additional Safety Measures for Bulk Carriers）是国际海上人命安全公约中专门针对散货船结构与载运安全增设的强制性法规。该章节旨在吸取历史上大量散货船因进水导致船体断裂沉没的沉痛教训，通过提高特定长度散货船的结构强度和稳性标准，保障船舶及船载干散货的运输安全。
 
 ## 详细说明
-
-- 使用场景：主要适用于长度在 150 米及以上、装载高密度固体散货（如铁矿石、煤炭等）的单底舱或双底舱散货船的设计、建造和营运。
-- 关键规则或数字：
-  - 结构强度：要求船舶必须能够承受第一货舱在满载海水情况下的浸水重量。
-  - 浸水探测：所有散货船的货舱、压载舱和干舱都必须安装高水位报警和浸水探测系统。
-  - 侧壁厚度：对货舱侧框架和纵舱壁的腐蚀余量和厚度提出了严格的检验标准。
-- 实务注意事项：货代和外贸人员在安排矿石等重质散货运输时，必须确认承运船舶已持有符合 SOLAS 第 XII 章要求的相关符合证明（Statement of Compliance），避免因船舶结构不达标导致港口国监督（PSC）扣船或延误。
-
-## 中英对照
-
-| 中文名称 | 英文表达 |
-| :--- | :--- |
-| SOLAS 第 XII 章 | SOLAS Chapter XII |
-| 散货船附加安全措施 | Additional Safety Measures for Bulk Carriers |
-| 高密度固体散货 | High-density solid bulk cargoes |
-| 货舱浸水探测器 | Hold water ingress detector |
-| 第一货舱浸水 | Flooding of the foremost cargo hold |
-
-## 相关术语
-
-- SOLAS Convention（国际海上人命安全公约）
-- Bulk Carrier（散货船）
-- ESP, Enhanced Survey Programme（加强检验程序）
-- Document of Compliance, DOC（符合证明）
-- Port State Control, PSC（港口国监督）
-
-## 常见误区
-
-- 误区一：认为 SOLAS 第 XII 章只适用于老旧船舶。实际上，它对新造船和现有船都有明确且分阶段的强制适用标准。
-- 误区二：认为该章节仅关注船舶消防。实际上，其核心是针对结构强度和水密防沉，重点防范“前舱进水秒沉”的险情。
+- 使用场景：主要适用于长度在 150 米及以上、装载高密度干散货（如铁矿石、煤炭等）的单底舱或双底舱散货船的设计、建造与营运管理。
+- 关键规则或数字：强制要求船体结构必须能够承受第一货舱在满载海水情况下的浸水载荷；同时必须配备浸水探测器、水位报警系统以及船载航行数据记录仪（VDR），以便在发生险情时及时报警。
+- 实务注意事项：货代与外贸业务员在操作矿石、煤炭等重质散货时，务必核实船舶是否持有符合第 XII 章要求的相关证书；若船舶不符合该公约标准，可能会在港口国监督检查（PSC）中被严厉滞留，甚至无法
 
 ---
 
