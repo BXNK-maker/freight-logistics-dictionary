@@ -1,7 +1,7 @@
 ---
 title: "Customs and Excise Division of Trinidad and Tobago"
 linkTitle: "特立尼达和多巴哥海关与消费税司"
-date: 2026-12-07
+date: 2026-12-08
 type: docs
 subcategory: "海关与监管机构"
 ---
@@ -10,36 +10,34 @@ subcategory: "海关与监管机构"
 
 ## 定义
 
-Customs and Excise Division of Trinidad and Tobago（简称 CEDTT）是特立尼达和多巴哥负责边境控制、进出口货物监管、关税及消费税征收的官方政府机构。该机构直接隶属于财政部，是保障该国国家安全、贸易合规及税收收入的核心执法部门。
+Customs and Excise Division of Trinidad and Tobago（简称 CEDTT）是特立尼达和多巴哥负责征收关税、消费税以及执行进出口边境监管的官方主管机构。该部门主要负责管理国家税收、打击走私以及保障该国供应链的安全与合规。
 
 ## 详细说明
 
-- 使用场景：适用于所有进出特立尼达和多巴哥的国际海运、空运及快递货物的清关申报、查验与税费结算。
-- 关键规则与数字：进口货物必须在抵港前或抵港后法定时间内通过ASYCUDA系统向该司提交电子报关单；普通货物的海关估价通常以CIF价格为基础；关税税率根据加勒比共同体（CARICOM）的通用对外关税（CET）执行。
-- 实务注意事项：该国海关对食品、药品、动植物及危险品的进口监管极其严格，往往需要提前向相关主管部门申请并获得准入许可方可向海关申报；查验率相对较高，若申报的品名、重量或价值与实际不符，极易产生滞港费（Demurrage）和罚款。
+- 使用场景：适用于所有进出特立尼达和多巴哥的国际海运、空运货物的清关、关税申报、查验及税费缴纳环节。
+- 关键规则与职能：负责审核所有商业进口货物的海关申报单（Customs Declaration），依据当地海关税则（Tariff Code）征收相应的进口关税、增值税（VAT）以及消费税；同时负责对特定管制物品实施许可证查验。
+- 实务注意事项：该机构近年大力推行 ASYCUDA 电子清关系统，货代和外贸人员在发货前必须确保商业发票、装箱单及提单等单证信息的准确性，以免因数据不符导致货物在港口滞留并产生高额滞箱费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 特立尼达和多巴哥海关与消费税司 | Customs and Excise Division of Trinidad and Tobago (CEDTT) |
-| 加勒比共同体通用对外关税 | CARICOM Common External Tariff (CET) |
-| 自动海关数据系统 | ASYCUDA (Automated System for Customs Data) |
-| 海关估价 | Customs Valuation |
-| 进口申报 | Import Declaration |
+| 进口关税与消费税 | Import Duties and Excise Taxes |
+| 海关申报单 | Customs Declaration |
+| 电子清关系统 | ASYCUDA System |
 
 ## 相关术语
 
-- CARICOM Single Market and Economy（加勒比共同体单一市场与经济）
-- ASYCUDA World（世界海关自动系统）
-- Certificate of Origin（原产地证书）
-- Bill of Lading（提单）
+- ASYCUDA (Automated System for Customs Data)（海关数据自动化系统）
+- HS Code (Harmonized System Code)（协调制度编码）
+- Bill of Lading (B/L)（提单）
 - Commercial Invoice（商业发票）
 
 ## 常见误区
 
-- 误区一：认为特立尼达和多巴哥海关只负责征收关税。实际上，该机构还承担着禁毒、打击走私、保护知识产权以及执行濒危物种贸易公约等多项综合执法职责。
-- 误区二：认为只要船到港了就可以随时清关。该司全面推行无纸化和电子系统申报，若在货物到港前未正确录入电子数据，极易导致清关延误并产生高昂的港口滞箱费。
+- 误以为该机构只负责征收关税：实际上它还统筹管理消费税、增值税以及打击走私和保护本土安全的边境执法职能。
+- 忽视电子系统的单证前置要求：部分货代以为货物到港后再人工递交纸质单证即可，未能在 ASYCUDA 系统中及时完成准确的电子申报，导致清关严重延误。
 
 ---
 
