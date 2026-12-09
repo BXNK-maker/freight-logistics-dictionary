@@ -1,7 +1,7 @@
 ---
 title: "Yantian International Container Terminals"
 linkTitle: "盐田国际集装箱码头"
-date: 2026-12-08
+date: 2026-12-09
 type: docs
 subcategory: "港务局与港口集团"
 ---
@@ -10,35 +10,34 @@ subcategory: "港务局与港口集团"
 
 ## 定义
 
-盐田国际集装箱码头（Yantian International Container Terminals，简称 YICT）位于中国广东省深圳市大鹏湾畔，是华南地区乃至全球最繁忙、最具代表性的深水集装箱码头之一。该码头依托天然深水航道，能够常态化靠泊并装卸全球最大的超大型集装箱船舶（ULCV），是连接中国制造与北美、欧洲等主要国际航线的重要枢纽。
+盐田国际集装箱码头（Yantian International Container Terminals，简称 YICT）是位于中国广东省深圳市大鹏湾的世界级天然深水港，由和记港口（Hutchison Ports）与深圳盐田港集团合资运营。作为中国华南地区外贸进出口的核心枢纽，它是超大型集装箱船舶挂靠中国南方的首选港口，主要承担通往北美和欧洲的远洋干线运输。
 
 ## 详细说明
 
-- 使用场景：主要用于中美航线、中欧航线等远洋干线集装箱货物的装卸、中转、报关及提箱还箱作业，是大铲湾、蛇口和赤湾之外深圳港的核心港区。
-- 关键规则与数据：拥有超长深水岸线和数十个大型集装箱泊位，堆场管理高度自动化，实施严格的预约进港制度（如EIR配额管理），以缓解码头周边及闸口的交通拥堵。
-- 实务注意事项：由于吞吐量巨大，旺季时码头闸口及堆场容易出现排队现象；拖车司机必须严格按时段凭电子设备交接单（EIR）和预约进港，同时需密切关注海关查验指令及台风等极端天气导致的港口封航通知。
+- **使用场景**：主要用于珠三角及周边地区外贸货物出口欧美的整箱（FCL）直航运输，是各大海运联盟（如 Ocean Alliance、2M、THE Alliance）布局欧美国际干线的核心基本港。
+- **关键规则与数字**：码头水深达 17 至 18 米，可同时靠泊多艘载重 24,000 TEU 的全球最大集装箱船；进港作业严格执行线上预约制度（易港讯/预约系统），通常遵循船期预抵时间（ETA）前 4 至 7 天内允许重柜进闸的配额规则。
+- **实务注意事项**：外贸旺季（如三季度圣诞出货潮）期间，码头周边极易出现拖车排队拥堵，货代需提醒车队提前锁定“重柜预约号”；华南夏季台风频发，码头停止所有闸口作业（挂八号风球或红旗警示）会导致截关时间顺延或延误，需密切监控码头开停闸公告与截关时间（CY Closing）。
 
 ## 中英对照
 
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文释义 |
 | :--- | :--- |
-| 盐田国际集装箱码头 | Yantian International Container Terminals (YICT) |
-| 深圳港 | Port of Shenzhen |
-| 电子设备交接单 | Equipment Interchange Receipt (EIR) |
-| 超大型集装箱船 | Ultra Large Container Vessel (ULCV) |
+| Heavy Container Gate-in Appointment | 重柜预约进闸 |
+| CY Cut-off / Port Closing | 码头截重柜 / 截关 |
+| Ultra Large Container Vessel (ULCV) | 超大型集装箱船舶 |
+| Container Yard (CY) | 集装箱堆场 |
 
 ## 相关术语
 
-- Shekou Container Terminals（蛇口集装箱码头）
-- Chiwan Container Terminal（赤湾集装箱码头）
-- Container Yard（集装箱堆场）
-- Bill of Lading（提单）
-- Customs Declaration（报关）
+- `Port of Shenzhen（深圳港）`
+- `Shekou Container Terminals（蛇口集装箱码头）`
+- `Ocean Alliance（海洋联盟）`
+- `Free Time Detention / Demurrage（免费柜租 / 堆存期）`
 
 ## 常见误区
 
-- 误认为盐田港属于广州港：实际上盐田国际位于深圳东部，隶属于深圳港，与广州港是完全独立的两个港口群。
-- 忽视闸口预约制度：以为货柜车可以随时随地进港交重箱，导致未提前预约或错过时间窗口而被拒之门外，产生额外滞留和拖车费用。
+- **混淆盐田港与深圳西部港区（如蛇口、大铲湾）**：二者分处深圳东部与西部，航线侧重不同（盐田主打欧美远洋线，蛇口近洋与东南亚线密集）。拖车运费、报关代码及送箱堆场各异，一旦送错码头会产生高昂的转关与驳运费用。
+- **误以为到港即可直接还柜**：YICT 不接受未预约拖车进港，必须通过码头系统提前获取进闸额度并在预约时段内进港，不能沿用传统的“货好即送”操作模式。
 
 ---
 

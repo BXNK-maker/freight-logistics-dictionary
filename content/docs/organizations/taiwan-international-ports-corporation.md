@@ -1,7 +1,7 @@
 ---
 title: "Taiwan International Ports Corporation"
 linkTitle: "台湾国际港务公司"
-date: 2026-12-08
+date: 2026-12-09
 type: docs
 subcategory: "港务局与港口集团"
 ---
@@ -10,34 +10,34 @@ subcategory: "港务局与港口集团"
 
 ## 定义
 
-Taiwan International Ports Corporation（简称 TIPC，中文译为台湾国际港务公司）是台湾地区专责经营与管理主要公用港口的国有企业。该机构成立于2012年，统筹并营运基隆、台中、高雄、花莲等国际商港，致力于提升台湾整体港口营运效率与全球物流竞争力。
+Taiwan International Ports Corporation（简称 TIPC，中文译为台湾国际港务公司）是台湾地区专责管理和运营公有商港的国营企业。该机构成立于 2012 年，主要负责基隆、台中、高雄、花莲等国际商港的港口基础设施建设、日常运营管理以及港区土地开发。
 
 ## 详细说明
 
-- 使用场景：广泛应用于台湾海运进出口、船舶靠泊申请、码头租赁、堆场与仓储服务安排，以及与航运公司、船代和货代的业务对接中。
-- 关键规则与特点：TIPC 采用企业化经营模式，统一制定并发布各国际港口的港埠费率、靠泊规定及栈埠作业规范；同时积极推动自由贸易港区建设，为进出口货物提供税务优惠与通关便利。
-- 实务注意事项：货代和外贸人员在安排经台湾港口的转运或中转货物时，需密切关注 TIPC 辖下各港口关于危险品申报、集装箱进出闸时间以及码头作业工时的最新规定，以避免产生滞港费或延误船期。
+- 使用场景：主要出现在海运拼箱、整箱进出口、港口操作、船舶靠泊申请及海运物流规划等业务环节中。
+- 关键规则或数字：TIPC 统一管理台湾地区七大国际商港（基隆、台北、苏澳、台中、高雄、安平、花莲），其中高雄港是其核心资产和全球主要集装箱枢纽港之一。
+- 实务注意事项：货代和船公司在安排挂靠台湾港口时，需遵循 TIPC 关于船舶进出港申报、码头作业时间、集重箱堆存费率以及危险品装卸申报的最新规章制度。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 台湾国际港务公司 | Taiwan International Ports Corporation (TIPC) |
-| 自由贸易港区 | Free Trade Zone (FTZ) |
-| 港埠费用 | Port Dues / Port Charges |
-| 码头作业费 | Terminal Handling Charge (THC) |
+| 国际商港 | International Commercial Port |
+| 港口管理局 | Port Authority |
+| 码头作业费 | Terminal Handling Charges (THC) |
 
 ## 相关术语
 
-- Port of Kaohsiung（高雄港）
-- Port of Keelung（基隆港）
-- Free Trade Zone (FTZ)（自由贸易港区）
-- Terminal Handling Charge (THC)（码头作业费）
+- Port Authority（港务局）
+- Terminal Operator（码头运营商）
+- Container Yard (CY)（集装箱堆场）
+- Berth Application（靠泊申请）
 
 ## 常见误区
 
-- 误以为 TIPC 是负责海上通关查验的政府海关机关，实际上它是港口基础设施的经营与管理者，海关业务仍由台湾地区财政部门关务署负责。
-- 混淆港口管理公司与船公司，误认为找 TIPC 可以直接订舱或查询具体货物的海运运费。
+- 误认为 TIPC 是海关或边检机构：TIPC 仅负责港口设施的经营与管理，海关申报和检验检疫仍需通过台湾地区关务署等口岸监管单位办理。
+- 混淆港务公司与船公司：TIPC 是港口基础设施的提供者和管理者，不直接经营远洋船舶运输业务。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "China Merchants Port Group"
 linkTitle: "招商局港口集团"
-date: 2026-12-08
+date: 2026-12-09
 type: docs
 subcategory: "港务局与港口集团"
 ---
@@ -10,36 +10,35 @@ subcategory: "港务局与港口集团"
 
 ## 定义
 
-招商局港口集团（China Merchants Port Group，简称 CMPort）是中国领先的公共码头运营商，也是全球最大的港口开发、投资和运营商之一。其业务网络覆盖中国主要枢纽港以及全球重要地区的关键节点，为国际货运和供应链提供核心的码头装卸与物流服务。
+China Merchants Port Group（招商局港口集团股份有限公司，简称 CMPort 或招商局港口）是全球领先的港口投资、开发与运营商，隶属于大型央企招商局集团（China Merchants Group）。作为综合性公共码头运营商，其核心业务包括集装箱及散杂货码头的装卸、堆存、仓储分拨与港口配套物流服务。
 
 ## 详细说明
 
-- 使用场景：货代和外贸企业在安排海运集装箱进出口、订舱、散杂货运输以及申请港口堆场服务（如提箱、还箱、装卸）时经常与该集团旗下的码头打交道。
-- 关键规则或数字：CMPort 在中国大陆的珠三角、长三角、环渤海等主要经济带及东南亚、欧洲、非洲、南美洲等全球战略要地投资并经营了众多知名码头。
-- 实务注意事项：不同港口码头的截关时间（CY closing time）、免费堆存期（Free storage period）及VGM（核实重量）提交截止时间各有差异，操作时务必参照其对应码头官网的最新公告。
+- **使用场景**：常见于海运订舱装卸港指派、码头进出闸操作、提还箱调拨及港口综合物流方案设计。华南地区（特别是深圳蛇口港 SCT、赤湾港 CCT、妈湾港 MCT）的外贸进出口货物大多需直接与该集团旗下码头系统对接。
+- **关键规则与布局**：国内深耕珠三角（母港深圳西部港区）、长三角（参股上港集团、宁波舟山港等）和环渤海枢纽；海外深度布局“一带一路”沿线，控股或参股斯里兰卡科伦坡港（CICT）、汉班托塔港、吉布提港及巴西 TCP 码头等。集团年度集装箱总吞吐量超亿标箱（TEU），稳居全球码头运营商第一梯队。
+- **实务注意事项**：在深圳西部港区作业时，虽然 SCT、CCT、MCT 实现了码头一体化管理，但在 SO（订舱单）和申报系统上仍需准确核对进出闸代码；货代操作时，需利用其统一的港口线上平台进行还重预约、查询海关放行状态及结算堆存费；推行“大湾区组合港”模式下，货物在内河码头即可完成一站式通关，从业者需注意转关与提单单证流的衔接。
 
 ## 中英对照
 
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文含义 |
 | :--- | :--- |
-| 招商局港口集团 | China Merchants Port Group (CMPort) |
-| 码头运营商 | Terminal Operator |
-| 集装箱码头 | Container Terminal |
-| 堆场服务 | Yard Service |
-| 港口装卸费 | Port Handling Charges / Terminal Handling Charges (THC) |
+| China Merchants Port Group (CMPort) | 招商局港口集团 |
+| Terminal Operator | 码头运营商 |
+| Container Throughput | 集装箱吞吐量 |
+| Greater Bay Area Combined Port | 大湾区组合港 |
+| Terminal Handling Charges (THC) | 码头操作费 |
 
 ## 相关术语
 
-- `Port of Loading (POL)（装货港）`
-- `Port of Discharge (POD)（卸货港）`
-- `Terminal Handling Charge (THC)（码头操作费）`
-- `CY-CY (Container Yard to Container Yard)（场到场）`
-- `Free Time（免费堆存期/滞箱费免除期）`
+- COSCO SHIPPING Ports（中远海运港口）
+- Port Authority（港务局）
+- Berthing Window（靠泊窗口）
+- Inland Container Depot（内陆集装箱货运站，简称 ICD）
 
 ## 常见误区
 
-- 误区一：认为招商局港口集团只在深圳和香港运营码头。实际上，其业务已遍及全球各大洲的核心枢纽港。
-- 误区二：将船公司（Carrier）与码头运营商（Terminal Operator）混淆。招商局港口提供的是港口基础设施与
+- **混淆港口运营与船舶承运**：部分外贸新手易将招商局港口（CMPort）与招商轮船（CMES）混为一谈。招商局港口主营港口码头投资与地面装卸运营，招商轮船则主营船舶航运（油运、散货及集装箱航线运输）。
+- **误认为其仅是区域性港口企业**：招商局港口不仅是中国本土最大的码头运营商之一，更是一家全球化布局跨国码头集团，海外网络覆盖亚洲、非洲、欧洲及南美洲。
 
 ---
 

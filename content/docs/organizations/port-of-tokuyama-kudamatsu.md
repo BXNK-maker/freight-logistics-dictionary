@@ -1,7 +1,7 @@
 ---
 title: "Port of Tokuyama-Kudamatsu"
 linkTitle: "德山下松港"
-date: 2026-12-08
+date: 2026-12-09
 type: docs
 subcategory: "港务局与港口集团"
 ---
@@ -9,8 +9,10 @@ subcategory: "港务局与港口集团"
 > 📖 分类：**组织与标准** / 港务局与港口集团　｜　Port of Tokuyama-Kudamatsu = 德山下松港
 
 ## 定义
+德山下松港（Port of Tokuyama-Kudamatsu）是位于日本本州岛西部山口县的重要国际贸易港口和工业港，由原德山市港和下松市港等港区合并而成。该港主要服务于濑户内海沿岸的临海工业地带，是处理散杂货、液体化工品以及机械设备进出口的重要物流节点。
 
-德山下松港（Port of Tokuyama-Kudamatsu）是位于日本山口县周南市、下松市及光市一带的重要港口，属于日本《港湾法》定义的重要港湾。该港口
+## 详细说明
+- 使用场景：主要
 
 ---
 
