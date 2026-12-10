@@ -15543,18 +15543,18 @@ Berbera,柏培拉港,transport,非洲港口,published
 Zeila,泽拉港,transport,非洲港口,published
 Bosaso,博萨索港,transport,非洲港口,published
 Las Khorey,拉斯科雷港,transport,非洲港口,published
-Alula,阿卢拉港,transport,非洲港口,pending
+Alula,阿卢拉港,transport,非洲港口,published
 Candala,坎达拉港,transport,非洲港口,published
 Eyl,艾勒港,transport,非洲港口,published
 Mogadishu,摩加迪沙港,transport,非洲港口,published
 Hobyo,奥比亚港,transport,非洲港口,published
 Merca,梅尔卡港,transport,非洲港口,published
-Barawe,巴拉韦港,transport,非洲港口,pending
+Barawe,巴拉韦港,transport,非洲港口,published
 Kismayo,基斯马尤港,transport,非洲港口,published
 Lamu,拉穆港,transport,非洲港口,published
 Malindi,马林迪港,transport,非洲港口,published
 Shimoni,希莫尼港,transport,非洲港口,published
-Zanzibar,桑给巴尔港,transport,非洲港口,pending
+Zanzibar,桑给巴尔港,transport,非洲港口,published
 Tanga,坦噶港,transport,非洲港口,published
 Bagamoyo,巴加莫约港,transport,非洲港口,published
 Pangani,帕加尼港,transport,非洲港口,published
@@ -15650,103 +15650,103 @@ San-Pédro,圣佩德罗港,transport,非洲港口,published
 Sassandra,萨桑德拉港,transport,非洲港口,published
 Tabou,塔布港,transport,非洲港口,published
 Monrovia,蒙罗维亚港,transport,非洲港口,published
-Buchanan,布坎南港,transport,非洲港口,pending
-Greenville,格林维尔港,transport,非洲港口,pending
-Harper,哈珀港,transport,非洲港口,pending
-Freetown,弗里敦港,transport,非洲港口,pending
-Pepel,佩佩尔港,transport,非洲港口,pending
-Bonthe,邦特港,transport,非洲港口,pending
-Sulima,苏利马港,transport,非洲港口,pending
-Conakry,科纳克里港,transport,非洲港口,pending
-Kamsar,卡姆萨尔港,transport,非洲港口,pending
-Bissau,比绍港,transport,非洲港口,pending
-Bubaque,布巴凯港,transport,非洲港口,pending
-Banjul,班珠尔港,transport,非洲港口,pending
-Saint-Louis,圣路易港,transport,非洲港口,pending
-Nouakchott,努瓦克肖特港,transport,非洲港口,pending
-Nouadhibou,努瓦迪布港,transport,非洲港口,pending
-Praia,普拉亚港,transport,非洲港口,pending
-Mindelo,明德卢港,transport,非洲港口,pending
-Palmeira,帕尔梅拉港,transport,非洲港口,pending
-Porto Inglês,波尔图英格尔港,transport,非洲港口,pending
-Furna,福尔纳港,transport,非洲港口,pending
-São Tomé,圣多美港,transport,非洲港口,pending
-Limbe,林贝港,transport,非洲港口,pending
-Tiko,蒂科港,transport,非洲港口,pending
-Malabo,马拉博港,transport,非洲港口,pending
-Bata,巴塔港,transport,非洲港口,pending
-Luba,卢巴港,transport,非洲港口,pending
-Libreville,利伯维尔港,transport,非洲港口,pending
-Port-Gentil,让蒂尔港,transport,非洲港口,pending
-Gamba,冈巴港,transport,非洲港口,pending
-Mayumba,马云巴港,transport,非洲港口,pending
-Jamestown,詹姆斯敦港,transport,非洲港口,pending
-Georgetown,乔治敦港,transport,非洲港口,pending
-Suzhou Port,苏州港,transport,东亚港口,pending
-Changshu Port,常熟港,transport,东亚港口,pending
-Jiangyin Port,江阴港,transport,东亚港口,pending
-Changzhou Port,常州港,transport,东亚港口,pending
-Yangzhou Port,扬州港,transport,东亚港口,pending
-Taizhou Port (Jiangsu),泰州港,transport,东亚港口,pending
-Zhenjiang Port,镇江港,transport,东亚港口,pending
-Nanjing Port,南京港,transport,东亚港口,pending
-Rugao Port,如皋港,transport,东亚港口,pending
-Tangshan Port,唐山港,transport,东亚港口,pending
-Caofeidian Port,曹妃甸港,transport,东亚港口,pending
-Qianwan Port Area,前湾港区,transport,东亚港口,pending
-Dongjiakou Port,董家口港,transport,东亚港口,pending
-Huangdao Port,黄岛港,transport,东亚港口,pending
-Yantai West Port Area,烟台西港区,transport,东亚港口,pending
-Longkou Port,龙口港,transport,东亚港口,pending
-Weihai Port,威海港,transport,东亚港口,pending
-Shidao Port,石岛港,transport,东亚港口,pending
-Rushan Port,乳山口港,transport,东亚港口,pending
-Lanshan Port,岚山港,transport,东亚港口,pending
-Dongying Port,东营港,transport,东亚港口,pending
-Weifang Port,潍坊港,transport,东亚港口,pending
-Penglai Port,蓬莱港,transport,东亚港口,pending
-Dalian Bay Port,大连湾港,transport,东亚港口,pending
-Dayaowan Terminal,大窑湾港区,transport,东亚港口,pending
-Changxingdao Port,长兴岛港,transport,东亚港口,pending
-Lushun Port,旅顺港,transport,东亚港口,pending
-Pikou Port,皮口港,transport,东亚港口,pending
-Bayuquan Port,鲅鱼圈港,transport,东亚港口,pending
-Xianrendao Port,仙人岛港,transport,东亚港口,pending
-Panjin Port,盘锦港,transport,东亚港口,pending
-Huludao Port,葫芦岛港,transport,东亚港口,pending
-Suizhong Port,绥中港,transport,东亚港口,pending
-Dandong Port,丹东港,transport,东亚港口,pending
-Zhuanghe Port,庄河港,transport,东亚港口,pending
-Wenzhou Port,温州港,transport,东亚港口,pending
-Taizhou Port (Zhejiang),台州港,transport,东亚港口,pending
-Jiaxing Port,嘉兴港,transport,东亚港口,pending
-Hangzhou Port,杭州港,transport,东亚港口,pending
-Huzhou Port,湖州港,transport,东亚港口,pending
-Xuzhou Port,徐州港,transport,东亚港口,pending
-Huai'an Port,淮安港,transport,东亚港口,pending
-Jiangyin Port Area,江阴港区,transport,东亚港口,pending
-Mawei Port,马尾港,transport,东亚港口,pending
-Songxia Port,松下港,transport,东亚港口,pending
-Haicang Port,海沧港,transport,东亚港口,pending
-Shishi Port,石湖港,transport,东亚港口,pending
-Meizhou Bay Port,湄洲湾港,transport,东亚港口,pending
-Saijiang Port,赛江港,transport,东亚港口,pending
-Ningde Port,宁德港,transport,东亚港口,pending
-Zhangzhou Port,漳州港,transport,东亚港口,pending
-Zhaoan Port,诏安港,transport,东亚港口,pending
-Nansha Port,南沙港,transport,东亚港口,pending
-Xinsha Port,新沙港,transport,东亚港口,pending
-Huangpu Port,黄埔港,transport,东亚港口,pending
-Xintang Port,新塘港,transport,东亚港口,pending
-Fangcun Port,芳村港,transport,东亚港口,pending
-Panyu Port,番禺港,transport,东亚港口,pending
-Rongqi Port,容奇港,transport,东亚港口,pending
-Yantian Port,盐田港,transport,东亚港口,pending
-Shekou Port,蛇口港,transport,东亚港口,pending
-Chiwan Port,赤湾港,transport,东亚港口,pending
-Mawan Port,妈湾港,transport,东亚港口,pending
-Dachan Bay Port,大铲湾港,transport,东亚港口,pending
-Dongjiaotou Port,东角头港,transport,东亚港口,pending
+Buchanan,布坎南港,transport,非洲港口,published
+Greenville,格林维尔港,transport,非洲港口,published
+Harper,哈珀港,transport,非洲港口,published
+Freetown,弗里敦港,transport,非洲港口,published
+Pepel,佩佩尔港,transport,非洲港口,published
+Bonthe,邦特港,transport,非洲港口,published
+Sulima,苏利马港,transport,非洲港口,published
+Conakry,科纳克里港,transport,非洲港口,published
+Kamsar,卡姆萨尔港,transport,非洲港口,published
+Bissau,比绍港,transport,非洲港口,published
+Bubaque,布巴凯港,transport,非洲港口,published
+Banjul,班珠尔港,transport,非洲港口,published
+Saint-Louis,圣路易港,transport,非洲港口,published
+Nouakchott,努瓦克肖特港,transport,非洲港口,published
+Nouadhibou,努瓦迪布港,transport,非洲港口,published
+Praia,普拉亚港,transport,非洲港口,published
+Mindelo,明德卢港,transport,非洲港口,published
+Palmeira,帕尔梅拉港,transport,非洲港口,published
+Porto Inglês,波尔图英格尔港,transport,非洲港口,published
+Furna,福尔纳港,transport,非洲港口,published
+São Tomé,圣多美港,transport,非洲港口,published
+Limbe,林贝港,transport,非洲港口,published
+Tiko,蒂科港,transport,非洲港口,published
+Malabo,马拉博港,transport,非洲港口,published
+Bata,巴塔港,transport,非洲港口,published
+Luba,卢巴港,transport,非洲港口,published
+Libreville,利伯维尔港,transport,非洲港口,published
+Port-Gentil,让蒂尔港,transport,非洲港口,published
+Gamba,冈巴港,transport,非洲港口,published
+Mayumba,马云巴港,transport,非洲港口,published
+Jamestown,詹姆斯敦港,transport,非洲港口,published
+Georgetown,乔治敦港,transport,非洲港口,published
+Suzhou Port,苏州港,transport,东亚港口,published
+Changshu Port,常熟港,transport,东亚港口,published
+Jiangyin Port,江阴港,transport,东亚港口,published
+Changzhou Port,常州港,transport,东亚港口,published
+Yangzhou Port,扬州港,transport,东亚港口,published
+Taizhou Port (Jiangsu),泰州港,transport,东亚港口,published
+Zhenjiang Port,镇江港,transport,东亚港口,published
+Nanjing Port,南京港,transport,东亚港口,published
+Rugao Port,如皋港,transport,东亚港口,published
+Tangshan Port,唐山港,transport,东亚港口,published
+Caofeidian Port,曹妃甸港,transport,东亚港口,published
+Qianwan Port Area,前湾港区,transport,东亚港口,published
+Dongjiakou Port,董家口港,transport,东亚港口,published
+Huangdao Port,黄岛港,transport,东亚港口,published
+Yantai West Port Area,烟台西港区,transport,东亚港口,published
+Longkou Port,龙口港,transport,东亚港口,published
+Weihai Port,威海港,transport,东亚港口,published
+Shidao Port,石岛港,transport,东亚港口,published
+Rushan Port,乳山口港,transport,东亚港口,published
+Lanshan Port,岚山港,transport,东亚港口,published
+Dongying Port,东营港,transport,东亚港口,published
+Weifang Port,潍坊港,transport,东亚港口,published
+Penglai Port,蓬莱港,transport,东亚港口,published
+Dalian Bay Port,大连湾港,transport,东亚港口,published
+Dayaowan Terminal,大窑湾港区,transport,东亚港口,published
+Changxingdao Port,长兴岛港,transport,东亚港口,published
+Lushun Port,旅顺港,transport,东亚港口,published
+Pikou Port,皮口港,transport,东亚港口,published
+Bayuquan Port,鲅鱼圈港,transport,东亚港口,published
+Xianrendao Port,仙人岛港,transport,东亚港口,published
+Panjin Port,盘锦港,transport,东亚港口,published
+Huludao Port,葫芦岛港,transport,东亚港口,published
+Suizhong Port,绥中港,transport,东亚港口,published
+Dandong Port,丹东港,transport,东亚港口,published
+Zhuanghe Port,庄河港,transport,东亚港口,published
+Wenzhou Port,温州港,transport,东亚港口,published
+Taizhou Port (Zhejiang),台州港,transport,东亚港口,published
+Jiaxing Port,嘉兴港,transport,东亚港口,published
+Hangzhou Port,杭州港,transport,东亚港口,published
+Huzhou Port,湖州港,transport,东亚港口,published
+Xuzhou Port,徐州港,transport,东亚港口,published
+Huai'an Port,淮安港,transport,东亚港口,published
+Jiangyin Port Area,江阴港区,transport,东亚港口,published
+Mawei Port,马尾港,transport,东亚港口,published
+Songxia Port,松下港,transport,东亚港口,published
+Haicang Port,海沧港,transport,东亚港口,published
+Shishi Port,石湖港,transport,东亚港口,published
+Meizhou Bay Port,湄洲湾港,transport,东亚港口,published
+Saijiang Port,赛江港,transport,东亚港口,published
+Ningde Port,宁德港,transport,东亚港口,published
+Zhangzhou Port,漳州港,transport,东亚港口,published
+Zhaoan Port,诏安港,transport,东亚港口,published
+Nansha Port,南沙港,transport,东亚港口,published
+Xinsha Port,新沙港,transport,东亚港口,published
+Huangpu Port,黄埔港,transport,东亚港口,published
+Xintang Port,新塘港,transport,东亚港口,published
+Fangcun Port,芳村港,transport,东亚港口,published
+Panyu Port,番禺港,transport,东亚港口,published
+Rongqi Port,容奇港,transport,东亚港口,published
+Yantian Port,盐田港,transport,东亚港口,published
+Shekou Port,蛇口港,transport,东亚港口,published
+Chiwan Port,赤湾港,transport,东亚港口,published
+Mawan Port,妈湾港,transport,东亚港口,published
+Dachan Bay Port,大铲湾港,transport,东亚港口,published
+Dongjiaotou Port,东角头港,transport,东亚港口,published
 Shenzhen East Port,深圳东部港区,transport,东亚港口,pending
 Huizhou Port,惠州港,transport,东亚港口,pending
 Daya Bay Port,大亚湾港,transport,东亚港口,pending
