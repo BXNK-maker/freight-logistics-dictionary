@@ -1,7 +1,7 @@
 ---
 title: "Port of Skagit County"
 linkTitle: "斯卡吉特县港"
-date: 2026-12-12
+date: 2026-12-13
 type: docs
 subcategory: "北美港口"
 ---
@@ -9,31 +9,31 @@ subcategory: "北美港口"
 > 📖 分类：**运输** / 北美港口　｜　Port of Skagit County = 斯卡吉特县港
 
 ## 定义
-Port of Skagit County（斯卡吉特县港）是位于美国华盛顿州斯卡吉特县的一个多式联运枢纽与公共港口管理局。它并非传统的海运深水港，而是以运营斯卡吉特机场（Skagit Regional Airport）、工业园区及铁路连接为主的综合性物流节点。
+Port of Skagit County（斯卡吉特县港）位于美国华盛顿州，是一个集海港、机场及工业园区于一体的综合性区域港口管理局。它主要通过其管理的设施为西北太平洋地区的区域性货物运输、通用航空及地方经济发展提供基础设施支持。
 
 ## 详细说明
-- 使用场景：主要适用于处理进出美国西北太平洋地区（Pacific Northwest）的区域性货物分拨、航空货运、铁路多式联运及仓储配送。
-- 关键规则或数字：该港口拥有占地超过 1,800 英亩的工业园区，紧邻 Interstate 5 高速公路，并接入了 Burlington Northern Santa Fe (BNSF) 铁路网络，能够实现空、铁、陆联运的无缝衔接。
-- 实务注意事项：货代在安排涉及该港的运输时，需确认货物是转运至其管理的工业园区仓库，还是利用其机场设施进行国内短途航空货运，切勿将其误认为可停靠大型远洋集装箱船的海港。
+- 使用场景：主要用于处理进出美国华盛顿州斯卡吉特县及周边地区的区域性工业物资、农产品运输，以及通过其下属的斯卡吉特机场（Skagit Regional Airport）进行小型航空货运和包机服务。
+- 关键规则或数字：该港口并不以处理大型国际集装箱巨轮为主，而是专注于促进地方多式联运（Multimodal Transportation），其运营核心紧邻I-5高速公路和BNSF铁路线，方便货物进行公路与铁路的快速转运。
+- 实务注意事项：货代和外贸企业在处理涉及该港口的业务时，需明确区分其并非远洋大港，实际操作中多涉及内陆点转运（IPI）、支线物流或区域性仓储配送，务必提前确认货物的具体交货地点是机场工业园还是码头周边仓库。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 斯卡吉特县港 | Port of Skagit County |
-| 斯卡吉特区域机场 | Skagit Regional Airport |
-| 多式联运枢纽 | Multimodal Transportation Hub |
-| 工业园区仓储 | Industrial Park Warehousing |
+| 斯卡吉特机场 | Skagit Regional Airport |
+| 多式联运 | Multimodal Transportation |
+| 内陆点运输 | Inland Point Transportation |
 
 ## 相关术语
-- `Multimodal Transport（多式联运）`
-- `Inland Port（内陆港）`
-- `Distribution Center（配送中心）`
-- `Regional Airport Cargo（区域机场货运）`
+- Port Authority（港务局）
+- Multimodal Transport（多式联运）
+- Regional Airport（区域机场）
+- Inland Port（内陆港）
 
 ## 常见误区
-- 误以为这是一个可以停靠国际货轮的海港，实际上它不具备深水码头作业能力。
-- 将其与西雅图港或塔科马港的海洋货运业务直接混淆，忽视了它以航空和陆运为主的区域物流定位。
+- 误认为该港口可以停靠大型远洋集装箱船：实际上它主要依托区域内陆交通网络和小型机场运作，处理的货量和船型规模远小于西雅图港等大型深水港。
+- 将其与普通的商业海港混淆：该港口不仅有水运相关设施，更以其辖区内的工业园区和航空货运设施闻名，属于综合性地方经济发展港口。
 
 ---
 

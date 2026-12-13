@@ -1,7 +1,7 @@
 ---
 title: "Port of Blaine"
 linkTitle: "布莱恩港"
-date: 2026-12-12
+date: 2026-12-13
 type: docs
 subcategory: "北美港口"
 ---
@@ -10,13 +10,13 @@ subcategory: "北美港口"
 
 ## 定义
 
-Port of Blaine（布莱恩港）是美国海关与边境保护局（CBP）管辖的一个重要陆路口岸，位于华盛顿州布莱恩市，紧邻加拿大边境。它是连接美国太平洋西北地区与加拿大不列颠哥伦比亚省的核心国际贸易通道。
+Port of Blaine（布莱恩港）是美国华盛顿州北部的一个重要陆路口岸，位于美加边境，毗邻加拿大不列颠哥伦比亚省。它是连接太平洋西北地区与加拿大西部供应链的关键节点，主要处理国际公路货运及边境贸易。
 
 ## 详细说明
 
-- 使用场景：主要用于美加之间的跨境公路运输和铁路货运，承载大量自温哥华及周边地区驶向美国内陆的跨国货运卡车。
-- 关键规则或数字：该口岸拥有多个货运查验通道，其中太平洋公路口岸（Pacific Highway Port of Entry）是处理商业卡车货运的主要枢纽，实行严格的北美海关及安全合规检查。
-- 实务注意事项：货代和司机在此清关时，必须提前备好电子舱单（如美国的eManifest），确保货物数据与实际装载完全一致，以避免因文件错误导致车辆在边境滞留。
+- 使用场景：广泛应用于北美跨境公路运输（FTL/LTL）、进出口清关以及跨国物流中转。
+- 关键规则或数字：该港口覆盖多个边境十字路口（如 Peace Arch 和 Pacific Highway），其中 Pacific Highway 口岸专门处理重型商业货车与货运物流。
+- 实务注意事项：货代和司机需提前准备好 ACE（自动化商业环境）电子清关文件及 EDI 数据；由于车流量大，高峰期可能出现严重的排队延误，需合理规划运输时间。
 
 ## 中英对照
 
@@ -24,20 +24,20 @@ Port of Blaine（布莱恩港）是美国海关与边境保护局（CBP）管辖
 | :--- | :--- |
 | 布莱恩港 | Port of Blaine |
 | 美加边境口岸 | US-Canada Border Port |
-| 商业卡车口岸 | Commercial Truck Port |
-| 电子舱单系统 | eManifest System |
+| 商业货运通道 | Commercial Vehicle Lane |
+| 自动化商业环境 | Automated Commercial Environment (ACE) |
 
 ## 相关术语
 
-- CBP (US Customs and Border Protection)（美国海关与边境保护局）
-- eManifest (Electronic Manifest)（电子舱单）
-- FAST (Free and Secure Trade)（快速安全贸易计划）
-- Port of Entry (POE)（入境口岸）
+- Customs-Trade Partnership Against Terrorism (C-TPAT)（海关商界反恐伙伴关系）
+- Free and Secure Trade (FAST)（快速和安全贸易计划）
+- Commercial Invoice (CI)（商业发票）
+- Bill of Lading (B/L)（提单）
 
 ## 常见误区
 
-- 认为Port of Blaine只处理海运货物：实际上它是一个陆路边境口岸，主要处理公路和铁路运输的货物。
-- 以为凭普通国内货运单据即可直接通关：跨境美加货运必须严格遵守两国海关的电子数据申报要求，缺少eManifest会导致直接被拒绝入境。
+- 误区一：认为布莱恩港是一个海港。实际上它是一个陆路边境口岸，并不处理海运集装箱业务。
+- 误区二：认为所有类型的车辆都可以从任意通道过境。客车通道与商业货车通道有严格区分，货车必须走指定的商业口岸。
 
 ---
 
