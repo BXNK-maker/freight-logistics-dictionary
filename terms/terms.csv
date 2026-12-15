@@ -17818,12 +17818,12 @@ Ghana Post,加纳邮政,organizations,邮政与快递,published
 Togo Post,多哥邮政,organizations,邮政与快递,published
 Benin Post,贝宁邮政,organizations,邮政与快递,published
 NIPOST,尼日利亚邮政,organizations,邮政与快递,published
-CamPost,喀麦隆邮政,organizations,邮政与快递,pending
+CamPost,喀麦隆邮政,organizations,邮政与快递,published
 Gabon Post,加蓬邮政,organizations,邮政与快递,published
 Ethiopia Post,埃塞俄比亚邮政,organizations,邮政与快递,published
 Djibouti Post,吉布提邮政,organizations,邮政与快递,published
-Postal Corporation of Kenya,肯尼亚邮政,organizations,邮政与快递,pending
-Uganda Post,乌干达邮政,organizations,邮政与快递,pending
+Postal Corporation of Kenya,肯尼亚邮政,organizations,邮政与快递,published
+Uganda Post,乌干达邮政,organizations,邮政与快递,published
 Tanzania Post,坦桑尼亚邮政,organizations,邮政与快递,published
 Rwanda Post,卢旺达邮政,organizations,邮政与快递,published
 Burundi Post,布隆迪邮政,organizations,邮政与快递,published
@@ -17845,99 +17845,99 @@ New Zealand Post,新西兰邮政,organizations,邮政与快递,published
 Fiji Post,斐济邮政,organizations,邮政与快递,published
 Papua New Guinea Post,巴布亚新几内亚邮政,organizations,邮政与快递,published
 Solomon Islands Post,所罗门群岛邮政,organizations,邮政与快递,published
-Vanuatu Post,瓦努阿图邮政,organizations,邮政与快递,pending
-SamoaPost,萨摩亚邮政,organizations,邮政与快递,pending
-Tonga Post,汤加邮政,organizations,邮政与快递,pending
-Cook Islands Post,库克群岛邮政,organizations,邮政与快递,pending
-Kiribati Post,基里巴斯邮政,organizations,邮政与快递,pending
-DHL,敦豪,organizations,邮政与快递,pending
-DHL Freight,敦豪货运,organizations,邮政与快递,pending
-FedEx Ground,联邦快递陆运,organizations,邮政与快递,pending
-FedEx Freight,联邦快递零担货运,organizations,邮政与快递,pending
-FedEx Cross Border,联邦快递跨境物流,organizations,邮政与快递,pending
-PostEurop,欧洲邮政联盟,organizations,邮政与快递,pending
-APPU,亚洲太平洋邮政联盟,organizations,邮政与快递,pending
-Pan African Postal Union,泛非邮政联盟,organizations,邮政与快递,pending
-SF Intra-city,顺丰同城,organizations,邮政与快递,pending
-Cainiao Station,菜鸟驿站,organizations,邮政与快递,pending
-Rufengda,如风达,organizations,邮政与快递,pending
-GDEX,GDEX快递,organizations,邮政与快递,pending
-City-Link Express,City-Link快递,organizations,邮政与快递,pending
-Pos Laju,Pos Laju快递,organizations,邮政与快递,pending
-Qxpress,Qxpress快递,organizations,邮政与快递,pending
-SiCepat Ekspres,SiCepat快递,organizations,邮政与快递,pending
-AnterAja,AnterAja快递,organizations,邮政与快递,pending
-Lion Parcel,Lion Parcel快递,organizations,邮政与快递,pending
-Giao Hang Nhanh (GHN),GHN快递,organizations,邮政与快递,pending
-GHTK,GHTK快递,organizations,邮政与快递,pending
-JRS Express,JRS快递,organizations,邮政与快递,pending
-LBC Express,LBC快递,organizations,邮政与快递,pending
-DTDC,印度DTDC快递,organizations,邮政与快递,pending
-Ecom Express,Ecom Express快递,organizations,邮政与快递,pending
-XpressBees,XpressBees快递,organizations,邮政与快递,pending
-Shadowfax,Shadowfax快递,organizations,邮政与快递,pending
-TCS Courier,TCS快递,organizations,邮政与快递,pending
-Leopards Courier,Leopards快递,organizations,邮政与快递,pending
-Fetchr,Fetchr快递,organizations,邮政与快递,pending
-SMSA Express,SMSA快递,organizations,邮政与快递,pending
-Naqel Express,Naqel快递,organizations,邮政与快递,pending
-Zajil Express,Zajil快递,organizations,邮政与快递,pending
-Aras Kargo,Aras快递,organizations,邮政与快递,pending
-Yurtici Kargo,Yurtici快递,organizations,邮政与快递,pending
-MNG Kargo,MNG快递,organizations,邮政与快递,pending
-PTT Kargo,PTT快递,organizations,邮政与快递,pending
-ACS Courier,希腊ACS快递,organizations,邮政与快递,pending
-MRW,西班牙MRW快递,organizations,邮政与快递,pending
-Correos Express,西班牙邮政快递,organizations,邮政与快递,pending
-Mondial Relay,法国Mondial Relay,organizations,邮政与快递,pending
-Colis Privé,法国Colis Privé,organizations,邮政与快递,pending
-Yodel,英国Yodel快递,organizations,邮政与快递,pending
-BRT Bartolini,意大利BRT快递,organizations,邮政与快递,pending
-SDA Express Courier,意大利SDA快递,organizations,邮政与快递,pending
-Bring,北欧Bring物流,organizations,邮政与快递,pending
-StarTrack,澳大利亚StarTrack,organizations,邮政与快递,pending
-Sendle,Sendle快递,organizations,邮政与快递,pending
-CouriersPlease,CouriersPlease快递,organizations,邮政与快递,pending
-CourierPost,新西兰CourierPost快递,organizations,邮政与快递,pending
-Canpar,Canpar快递,organizations,邮政与快递,pending
-Intelcom,加拿大Intelcom快递,organizations,邮政与快递,pending
-OnTrac,美国OnTrac快递,organizations,邮政与快递,pending
-LaserShip,LaserShip快递,organizations,邮政与快递,pending
-Spee-Dee Delivery,Spee-Dee快递,organizations,邮政与快递,pending
-Roadie,Roadie快递,organizations,邮政与快递,pending
-Estafeta,墨西哥Estafeta快递,organizations,邮政与快递,pending
-Chilexpress,智利Chilexpress快递,organizations,邮政与快递,pending
-Servientrega,哥伦比亚Servientrega快递,organizations,邮政与快递,pending
-Andreani,阿根廷Andreani快递,organizations,邮政与快递,pending
-Total Express,巴西Total Express快递,organizations,邮政与快递,pending
-Loggi,巴西Loggi快递,organizations,邮政与快递,pending
-Speedpost,邮政速递(Speedpost),organizations,邮政与快递,pending
-Priority Mail,优先邮件,organizations,邮政与快递,pending
-Priority Mail Express,优先快递,organizations,邮政与快递,pending
-First-Class Mail,一等邮件,organizations,邮政与快递,pending
-Media Mail,媒体邮件,organizations,邮政与快递,pending
-Certified Mail,认证邮件,organizations,邮政与快递,pending
-Insured Mail,保价邮件,organizations,邮政与快递,pending
-Global Express Guaranteed,全球保证快递,organizations,邮政与快递,pending
-Postal Money Order,邮政汇票,organizations,邮政与快递,pending
-PO Box,邮政信箱,organizations,邮政与快递,pending
-Poste Restante,存局候领,organizations,邮政与快递,pending
-Mail Forwarding,邮件转寄,organizations,邮政与快递,pending
-Undeliverable Mail,无法投递邮件,organizations,邮政与快递,pending
-Dead Letter,死信,organizations,邮政与快递,pending
-Franking,邮资盖印,organizations,邮政与快递,pending
-Postage Stamp,邮票,organizations,邮政与快递,pending
-Postal Code,邮政编码,organizations,邮政与快递,pending
-ZIP Code,美国邮政编码,organizations,邮政与快递,pending
-Hybrid Mail,混合邮件,organizations,邮政与快递,pending
-Direct Mail,直邮,organizations,邮政与快递,pending
-Bulk Mail,大宗邮件,organizations,邮政与快递,pending
-Presorted Mail,预分拣邮件,organizations,邮政与快递,pending
+Vanuatu Post,瓦努阿图邮政,organizations,邮政与快递,published
+SamoaPost,萨摩亚邮政,organizations,邮政与快递,published
+Tonga Post,汤加邮政,organizations,邮政与快递,published
+Cook Islands Post,库克群岛邮政,organizations,邮政与快递,published
+Kiribati Post,基里巴斯邮政,organizations,邮政与快递,published
+DHL,敦豪,organizations,邮政与快递,published
+DHL Freight,敦豪货运,organizations,邮政与快递,published
+FedEx Ground,联邦快递陆运,organizations,邮政与快递,published
+FedEx Freight,联邦快递零担货运,organizations,邮政与快递,published
+FedEx Cross Border,联邦快递跨境物流,organizations,邮政与快递,published
+PostEurop,欧洲邮政联盟,organizations,邮政与快递,published
+APPU,亚洲太平洋邮政联盟,organizations,邮政与快递,published
+Pan African Postal Union,泛非邮政联盟,organizations,邮政与快递,published
+SF Intra-city,顺丰同城,organizations,邮政与快递,published
+Cainiao Station,菜鸟驿站,organizations,邮政与快递,published
+Rufengda,如风达,organizations,邮政与快递,published
+GDEX,GDEX快递,organizations,邮政与快递,published
+City-Link Express,City-Link快递,organizations,邮政与快递,published
+Pos Laju,Pos Laju快递,organizations,邮政与快递,published
+Qxpress,Qxpress快递,organizations,邮政与快递,published
+SiCepat Ekspres,SiCepat快递,organizations,邮政与快递,published
+AnterAja,AnterAja快递,organizations,邮政与快递,published
+Lion Parcel,Lion Parcel快递,organizations,邮政与快递,published
+Giao Hang Nhanh (GHN),GHN快递,organizations,邮政与快递,published
+GHTK,GHTK快递,organizations,邮政与快递,published
+JRS Express,JRS快递,organizations,邮政与快递,published
+LBC Express,LBC快递,organizations,邮政与快递,published
+DTDC,印度DTDC快递,organizations,邮政与快递,published
+Ecom Express,Ecom Express快递,organizations,邮政与快递,published
+XpressBees,XpressBees快递,organizations,邮政与快递,published
+Shadowfax,Shadowfax快递,organizations,邮政与快递,published
+TCS Courier,TCS快递,organizations,邮政与快递,published
+Leopards Courier,Leopards快递,organizations,邮政与快递,published
+Fetchr,Fetchr快递,organizations,邮政与快递,published
+SMSA Express,SMSA快递,organizations,邮政与快递,published
+Naqel Express,Naqel快递,organizations,邮政与快递,published
+Zajil Express,Zajil快递,organizations,邮政与快递,published
+Aras Kargo,Aras快递,organizations,邮政与快递,published
+Yurtici Kargo,Yurtici快递,organizations,邮政与快递,published
+MNG Kargo,MNG快递,organizations,邮政与快递,published
+PTT Kargo,PTT快递,organizations,邮政与快递,published
+ACS Courier,希腊ACS快递,organizations,邮政与快递,published
+MRW,西班牙MRW快递,organizations,邮政与快递,published
+Correos Express,西班牙邮政快递,organizations,邮政与快递,published
+Mondial Relay,法国Mondial Relay,organizations,邮政与快递,published
+Colis Privé,法国Colis Privé,organizations,邮政与快递,published
+Yodel,英国Yodel快递,organizations,邮政与快递,published
+BRT Bartolini,意大利BRT快递,organizations,邮政与快递,published
+SDA Express Courier,意大利SDA快递,organizations,邮政与快递,published
+Bring,北欧Bring物流,organizations,邮政与快递,published
+StarTrack,澳大利亚StarTrack,organizations,邮政与快递,published
+Sendle,Sendle快递,organizations,邮政与快递,published
+CouriersPlease,CouriersPlease快递,organizations,邮政与快递,published
+CourierPost,新西兰CourierPost快递,organizations,邮政与快递,published
+Canpar,Canpar快递,organizations,邮政与快递,published
+Intelcom,加拿大Intelcom快递,organizations,邮政与快递,published
+OnTrac,美国OnTrac快递,organizations,邮政与快递,published
+LaserShip,LaserShip快递,organizations,邮政与快递,published
+Spee-Dee Delivery,Spee-Dee快递,organizations,邮政与快递,published
+Roadie,Roadie快递,organizations,邮政与快递,published
+Estafeta,墨西哥Estafeta快递,organizations,邮政与快递,published
+Chilexpress,智利Chilexpress快递,organizations,邮政与快递,published
+Servientrega,哥伦比亚Servientrega快递,organizations,邮政与快递,published
+Andreani,阿根廷Andreani快递,organizations,邮政与快递,published
+Total Express,巴西Total Express快递,organizations,邮政与快递,published
+Loggi,巴西Loggi快递,organizations,邮政与快递,published
+Speedpost,邮政速递(Speedpost),organizations,邮政与快递,published
+Priority Mail,优先邮件,organizations,邮政与快递,published
+Priority Mail Express,优先快递,organizations,邮政与快递,published
+First-Class Mail,一等邮件,organizations,邮政与快递,published
+Media Mail,媒体邮件,organizations,邮政与快递,published
+Certified Mail,认证邮件,organizations,邮政与快递,published
+Insured Mail,保价邮件,organizations,邮政与快递,published
+Global Express Guaranteed,全球保证快递,organizations,邮政与快递,published
+Postal Money Order,邮政汇票,organizations,邮政与快递,published
+PO Box,邮政信箱,organizations,邮政与快递,published
+Poste Restante,存局候领,organizations,邮政与快递,published
+Mail Forwarding,邮件转寄,organizations,邮政与快递,published
+Undeliverable Mail,无法投递邮件,organizations,邮政与快递,published
+Dead Letter,死信,organizations,邮政与快递,published
+Franking,邮资盖印,organizations,邮政与快递,published
+Postage Stamp,邮票,organizations,邮政与快递,published
+Postal Code,邮政编码,organizations,邮政与快递,published
+ZIP Code,美国邮政编码,organizations,邮政与快递,published
+Hybrid Mail,混合邮件,organizations,邮政与快递,published
+Direct Mail,直邮,organizations,邮政与快递,published
+Bulk Mail,大宗邮件,organizations,邮政与快递,published
+Presorted Mail,预分拣邮件,organizations,邮政与快递,published
 Business Reply Mail,商业回邮,organizations,邮政与快递,pending
-International Reply Coupon,国际回信券,organizations,邮政与快递,pending
+International Reply Coupon,国际回信券,organizations,邮政与快递,published
 Prepaid Envelope,预付邮资信封,organizations,邮政与快递,pending
-Air Mail,航空邮件,organizations,邮政与快递,pending
-SAL (Surface Air Lifted),空运水陆路,organizations,邮政与快递,pending
+Air Mail,航空邮件,organizations,邮政与快递,published
+SAL (Surface Air Lifted),空运水陆路,organizations,邮政与快递,published
 International Signed For,国际签收挂号件,organizations,邮政与快递,pending
 Royal Mail Special Delivery,皇家邮政特快专递,organizations,邮政与快递,pending
 Royal Mail First Class,皇家邮政一等邮件,organizations,邮政与快递,pending
