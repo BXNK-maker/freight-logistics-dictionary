@@ -17548,8 +17548,8 @@ Colachel Port,科拉切尔港,transport,南亚港口,published
 Kulachal Port,库拉恰尔港,transport,南亚港口,published
 Muttom Port,穆托姆港,transport,南亚港口,published
 Manakudi Port,马纳库迪港,transport,南亚港口,published
-Kasimedu Port,卡西梅杜港,transport,南亚港口,pending
-Puducherry Port (Pondicherry),本地治里港,transport,南亚港口,pending
+Kasimedu Port,卡西梅杜港,transport,南亚港口,published
+Puducherry Port (Pondicherry),本地治里港,transport,南亚港口,published
 Karaikal Port,卡拉卡尔港,transport,南亚港口,published
 Krishnapatnam Port,克里希纳帕特南港,transport,南亚港口,published
 Gangavaram Port,冈加瓦拉姆港,transport,南亚港口,published
@@ -17647,104 +17647,104 @@ Hambantota Port,汉班托塔港,transport,南亚港口,published
 Trincomalee Port,亭可马里港,transport,南亚港口,published
 Galle Port,加勒港,transport,南亚港口,published
 Kankesanthurai Port,坎凯桑图赖港,transport,南亚港口,published
-Point Pedro Port,佩德罗角港,transport,南亚港口,pending
-Oluwil Port,奥卢维尔港,transport,南亚港口,pending
-Talaimannar Port,塔莱曼纳尔港,transport,南亚港口,pending
-Batticaloa Port,拜蒂克洛港,transport,南亚港口,pending
-Valaichchenai Port,瓦莱奇切奈港,transport,南亚港口,pending
-Kalmunai Port,卡尔穆奈港,transport,南亚港口,pending
-Pottuvil Port,波图维尔港,transport,南亚港口,pending
-Valvettithurai Port,瓦尔韦提图拉伊港,transport,南亚港口,pending
-Chilaw Port,奇劳港,transport,南亚港口,pending
-Negombo Port,尼甘布港,transport,南亚港口,pending
-Kalpitiya Port,卡尔皮提亚港,transport,南亚港口,pending
-Beruwala Port,贝鲁瓦拉港,transport,南亚港口,pending
-Panadura Port,帕纳杜拉港,transport,南亚港口,pending
-Moratuwa Port,莫拉图瓦港,transport,南亚港口,pending
-Ambalangoda Port,安巴拉戈达港,transport,南亚港口,pending
-Weligama Port,韦利格默港,transport,南亚港口,pending
-Mirissa Port,米里萨港,transport,南亚港口,pending
-Tangalle Port,唐加勒港,transport,南亚港口,pending
-Kirinda Port,基林达港,transport,南亚港口,pending
-Kudawella Port,库达韦拉港,transport,南亚港口,pending
-Kayts Port,凯茨港,transport,南亚港口,pending
-Delft Island Port,德尔夫特岛港,transport,南亚港口,pending
-Hulhumale Port,胡鲁马累港,transport,南亚港口,pending
-Thilafushi Port,蒂拉福希港,transport,南亚港口,pending
-Felivaru Port,费利瓦鲁港,transport,南亚港口,pending
-Kulhudhuffushi Port,库勒杜夫希港,transport,南亚港口,pending
-Hanimaadhoo Port,哈尼马杜港,transport,南亚港口,pending
-Laamu Gan Port,拉姆甘岛港,transport,南亚港口,pending
-Hithadhoo Port,希塔杜港,transport,南亚港口,pending
-Fuvahmulah Port,富瓦穆拉港,transport,南亚港口,pending
-Thinadhoo Port,蒂纳杜港,transport,南亚港口,pending
-Maamigili Port,马米吉利港,transport,南亚港口,pending
-Eydhafushi Port,艾达富希港,transport,南亚港口,pending
-Dharavandhoo Port,达拉万杜港,transport,南亚港口,pending
-Birgunj Inland Port (ICP),比尔根杰陆港,transport,南亚港口,pending
-Biratnagar Inland Port (ICP),比拉特纳加尔陆港,transport,南亚港口,pending
-Bhairahawa Inland Port (ICP),拜拉哈瓦陆港,transport,南亚港口,pending
-Kakarbhitta Inland Port (ICP),卡卡尔比塔陆港,transport,南亚港口,pending
-Nepalgunj Inland Port (ICP),尼泊尔根杰陆港,transport,南亚港口,pending
-Krishnanagar Inland Port (ICP),克里希纳纳加尔陆港,transport,南亚港口,pending
-Sirsiya Inland Container Depot,锡尔西亚内陆集装箱港,transport,南亚港口,pending
-CTT,葡萄牙邮政,organizations,邮政与快递,pending
-An Post,爱尔兰邮政,organizations,邮政与快递,pending
-POST Luxembourg,卢森堡邮政,organizations,邮政与快递,pending
-Posten Norge,挪威邮政,organizations,邮政与快递,pending
-Posti,芬兰邮政,organizations,邮政与快递,pending
-Íslandspóstur,冰岛邮政,organizations,邮政与快递,pending
-Česká pošta,捷克邮政,organizations,邮政与快递,pending
-Slovenská pošta,斯洛伐克邮政,organizations,邮政与快递,pending
-Poczta Polska,波兰邮政,organizations,邮政与快递,pending
-Magyar Posta,匈牙利邮政,organizations,邮政与快递,pending
-Poșta Română,罗马尼亚邮政,organizations,邮政与快递,pending
-Bulgarian Posts,保加利亚邮政,organizations,邮政与快递,pending
-Hrvatska pošta,克罗地亚邮政,organizations,邮政与快递,pending
-Pošta Slovenije,斯洛文尼亚邮政,organizations,邮政与快递,pending
-Pošta Srbije,塞尔维亚邮政,organizations,邮政与快递,pending
-Makedonska Pošta,北马其顿邮政,organizations,邮政与快递,pending
-Crnogorska pošta,黑山邮政,organizations,邮政与快递,pending
-Posta Shqiptare,阿尔巴尼亚邮政,organizations,邮政与快递,pending
-Hellenic Post,希腊邮政,organizations,邮政与快递,pending
-Turkish Post (PTT),土耳其邮政,organizations,邮政与快递,pending
-Ukrposhta,乌克兰邮政,organizations,邮政与快递,pending
-Belposhta,白俄罗斯邮政,organizations,邮政与快递,pending
-Omniva,爱沙尼亚邮政,organizations,邮政与快递,pending
-Latvijas Pasts,拉脱维亚邮政,organizations,邮政与快递,pending
-Lietuvos paštas,立陶宛邮政,organizations,邮政与快递,pending
-Poșta Moldovei,摩尔多瓦邮政,organizations,邮政与快递,pending
-Georgian Post,格鲁吉亚邮政,organizations,邮政与快递,pending
-Haypost,亚美尼亚邮政,organizations,邮政与快递,pending
-Azerpost,阿塞拜疆邮政,organizations,邮政与快递,pending
-Malta Post,马耳他邮政,organizations,邮政与快递,pending
-Cyprus Post,塞浦路斯邮政,organizations,邮政与快递,pending
-Liechtensteinische Post,列支敦士登邮政,organizations,邮政与快递,pending
-La Poste Monaco,摩纳哥邮政,organizations,邮政与快递,pending
-Andorra Post,安道尔邮政,organizations,邮政与快递,pending
-Poste San Marino,圣马力诺邮政,organizations,邮政与快递,pending
-Jersey Post,泽西岛邮政,organizations,邮政与快递,pending
-Guernsey Post,根西岛邮政,organizations,邮政与快递,pending
-Isle of Man Post,马恩岛邮政,organizations,邮政与快递,pending
-Royal Gibraltar Post,直布罗陀邮政,organizations,邮政与快递,pending
-Posta (Faroe Islands),法罗群岛邮政,organizations,邮政与快递,pending
-Post Greenland,格陵兰邮政,organizations,邮政与快递,pending
-Åland Post,奥兰群岛邮政,organizations,邮政与快递,pending
-Correos de México,墨西哥邮政,organizations,邮政与快递,pending
-Correo Argentino,阿根廷邮政,organizations,邮政与快递,pending
-Correos de Chile,智利邮政,organizations,邮政与快递,pending
-4-72,哥伦比亚邮政,organizations,邮政与快递,pending
-Serpost,秘鲁邮政,organizations,邮政与快递,pending
-Correos del Ecuador,厄瓜多尔邮政,organizations,邮政与快递,pending
-Ipostel,委内瑞拉邮政,organizations,邮政与快递,pending
-Agencia Boliviana de Correos,玻利维亚邮政,organizations,邮政与快递,pending
-Dinacopa,巴拉圭邮政,organizations,邮政与快递,pending
-Correo Uruguayo,乌拉圭邮政,organizations,邮政与快递,pending
-Correos de Costa Rica,哥斯达黎加邮政,organizations,邮政与快递,pending
-Correos de Panamá,巴拿马邮政,organizations,邮政与快递,pending
-Correos de Guatemala,危地马拉邮政,organizations,邮政与快递,pending
-Honduras Post,洪都拉斯邮政,organizations,邮政与快递,pending
-Correos de El Salvador,萨尔瓦多邮政,organizations,邮政与快递,pending
+Point Pedro Port,佩德罗角港,transport,南亚港口,published
+Oluwil Port,奥卢维尔港,transport,南亚港口,published
+Talaimannar Port,塔莱曼纳尔港,transport,南亚港口,published
+Batticaloa Port,拜蒂克洛港,transport,南亚港口,published
+Valaichchenai Port,瓦莱奇切奈港,transport,南亚港口,published
+Kalmunai Port,卡尔穆奈港,transport,南亚港口,published
+Pottuvil Port,波图维尔港,transport,南亚港口,published
+Valvettithurai Port,瓦尔韦提图拉伊港,transport,南亚港口,published
+Chilaw Port,奇劳港,transport,南亚港口,published
+Negombo Port,尼甘布港,transport,南亚港口,published
+Kalpitiya Port,卡尔皮提亚港,transport,南亚港口,published
+Beruwala Port,贝鲁瓦拉港,transport,南亚港口,published
+Panadura Port,帕纳杜拉港,transport,南亚港口,published
+Moratuwa Port,莫拉图瓦港,transport,南亚港口,published
+Ambalangoda Port,安巴拉戈达港,transport,南亚港口,published
+Weligama Port,韦利格默港,transport,南亚港口,published
+Mirissa Port,米里萨港,transport,南亚港口,published
+Tangalle Port,唐加勒港,transport,南亚港口,published
+Kirinda Port,基林达港,transport,南亚港口,published
+Kudawella Port,库达韦拉港,transport,南亚港口,published
+Kayts Port,凯茨港,transport,南亚港口,published
+Delft Island Port,德尔夫特岛港,transport,南亚港口,published
+Hulhumale Port,胡鲁马累港,transport,南亚港口,published
+Thilafushi Port,蒂拉福希港,transport,南亚港口,published
+Felivaru Port,费利瓦鲁港,transport,南亚港口,published
+Kulhudhuffushi Port,库勒杜夫希港,transport,南亚港口,published
+Hanimaadhoo Port,哈尼马杜港,transport,南亚港口,published
+Laamu Gan Port,拉姆甘岛港,transport,南亚港口,published
+Hithadhoo Port,希塔杜港,transport,南亚港口,published
+Fuvahmulah Port,富瓦穆拉港,transport,南亚港口,published
+Thinadhoo Port,蒂纳杜港,transport,南亚港口,published
+Maamigili Port,马米吉利港,transport,南亚港口,published
+Eydhafushi Port,艾达富希港,transport,南亚港口,published
+Dharavandhoo Port,达拉万杜港,transport,南亚港口,published
+Birgunj Inland Port (ICP),比尔根杰陆港,transport,南亚港口,published
+Biratnagar Inland Port (ICP),比拉特纳加尔陆港,transport,南亚港口,published
+Bhairahawa Inland Port (ICP),拜拉哈瓦陆港,transport,南亚港口,published
+Kakarbhitta Inland Port (ICP),卡卡尔比塔陆港,transport,南亚港口,published
+Nepalgunj Inland Port (ICP),尼泊尔根杰陆港,transport,南亚港口,published
+Krishnanagar Inland Port (ICP),克里希纳纳加尔陆港,transport,南亚港口,published
+Sirsiya Inland Container Depot,锡尔西亚内陆集装箱港,transport,南亚港口,published
+CTT,葡萄牙邮政,organizations,邮政与快递,published
+An Post,爱尔兰邮政,organizations,邮政与快递,published
+POST Luxembourg,卢森堡邮政,organizations,邮政与快递,published
+Posten Norge,挪威邮政,organizations,邮政与快递,published
+Posti,芬兰邮政,organizations,邮政与快递,published
+Íslandspóstur,冰岛邮政,organizations,邮政与快递,published
+Česká pošta,捷克邮政,organizations,邮政与快递,published
+Slovenská pošta,斯洛伐克邮政,organizations,邮政与快递,published
+Poczta Polska,波兰邮政,organizations,邮政与快递,published
+Magyar Posta,匈牙利邮政,organizations,邮政与快递,published
+Poșta Română,罗马尼亚邮政,organizations,邮政与快递,published
+Bulgarian Posts,保加利亚邮政,organizations,邮政与快递,published
+Hrvatska pošta,克罗地亚邮政,organizations,邮政与快递,published
+Pošta Slovenije,斯洛文尼亚邮政,organizations,邮政与快递,published
+Pošta Srbije,塞尔维亚邮政,organizations,邮政与快递,published
+Makedonska Pošta,北马其顿邮政,organizations,邮政与快递,published
+Crnogorska pošta,黑山邮政,organizations,邮政与快递,published
+Posta Shqiptare,阿尔巴尼亚邮政,organizations,邮政与快递,published
+Hellenic Post,希腊邮政,organizations,邮政与快递,published
+Turkish Post (PTT),土耳其邮政,organizations,邮政与快递,published
+Ukrposhta,乌克兰邮政,organizations,邮政与快递,published
+Belposhta,白俄罗斯邮政,organizations,邮政与快递,published
+Omniva,爱沙尼亚邮政,organizations,邮政与快递,published
+Latvijas Pasts,拉脱维亚邮政,organizations,邮政与快递,published
+Lietuvos paštas,立陶宛邮政,organizations,邮政与快递,published
+Poșta Moldovei,摩尔多瓦邮政,organizations,邮政与快递,published
+Georgian Post,格鲁吉亚邮政,organizations,邮政与快递,published
+Haypost,亚美尼亚邮政,organizations,邮政与快递,published
+Azerpost,阿塞拜疆邮政,organizations,邮政与快递,published
+Malta Post,马耳他邮政,organizations,邮政与快递,published
+Cyprus Post,塞浦路斯邮政,organizations,邮政与快递,published
+Liechtensteinische Post,列支敦士登邮政,organizations,邮政与快递,published
+La Poste Monaco,摩纳哥邮政,organizations,邮政与快递,published
+Andorra Post,安道尔邮政,organizations,邮政与快递,published
+Poste San Marino,圣马力诺邮政,organizations,邮政与快递,published
+Jersey Post,泽西岛邮政,organizations,邮政与快递,published
+Guernsey Post,根西岛邮政,organizations,邮政与快递,published
+Isle of Man Post,马恩岛邮政,organizations,邮政与快递,published
+Royal Gibraltar Post,直布罗陀邮政,organizations,邮政与快递,published
+Posta (Faroe Islands),法罗群岛邮政,organizations,邮政与快递,published
+Post Greenland,格陵兰邮政,organizations,邮政与快递,published
+Åland Post,奥兰群岛邮政,organizations,邮政与快递,published
+Correos de México,墨西哥邮政,organizations,邮政与快递,published
+Correo Argentino,阿根廷邮政,organizations,邮政与快递,published
+Correos de Chile,智利邮政,organizations,邮政与快递,published
+4-72,哥伦比亚邮政,organizations,邮政与快递,published
+Serpost,秘鲁邮政,organizations,邮政与快递,published
+Correos del Ecuador,厄瓜多尔邮政,organizations,邮政与快递,published
+Ipostel,委内瑞拉邮政,organizations,邮政与快递,published
+Agencia Boliviana de Correos,玻利维亚邮政,organizations,邮政与快递,published
+Dinacopa,巴拉圭邮政,organizations,邮政与快递,published
+Correo Uruguayo,乌拉圭邮政,organizations,邮政与快递,published
+Correos de Costa Rica,哥斯达黎加邮政,organizations,邮政与快递,published
+Correos de Panamá,巴拿马邮政,organizations,邮政与快递,published
+Correos de Guatemala,危地马拉邮政,organizations,邮政与快递,published
+Honduras Post,洪都拉斯邮政,organizations,邮政与快递,published
+Correos de El Salvador,萨尔瓦多邮政,organizations,邮政与快递,published
 Correos de Nicaragua,尼加拉瓜邮政,organizations,邮政与快递,pending
 Correos de Cuba,古巴邮政,organizations,邮政与快递,pending
 Inposdom,多米尼加邮政,organizations,邮政与快递,pending
