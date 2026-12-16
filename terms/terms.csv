@@ -17933,109 +17933,109 @@ Hybrid Mail,混合邮件,organizations,邮政与快递,published
 Direct Mail,直邮,organizations,邮政与快递,published
 Bulk Mail,大宗邮件,organizations,邮政与快递,published
 Presorted Mail,预分拣邮件,organizations,邮政与快递,published
-Business Reply Mail,商业回邮,organizations,邮政与快递,pending
+Business Reply Mail,商业回邮,organizations,邮政与快递,published
 International Reply Coupon,国际回信券,organizations,邮政与快递,published
-Prepaid Envelope,预付邮资信封,organizations,邮政与快递,pending
+Prepaid Envelope,预付邮资信封,organizations,邮政与快递,published
 Air Mail,航空邮件,organizations,邮政与快递,published
 SAL (Surface Air Lifted),空运水陆路,organizations,邮政与快递,published
-International Signed For,国际签收挂号件,organizations,邮政与快递,pending
-Royal Mail Special Delivery,皇家邮政特快专递,organizations,邮政与快递,pending
-Royal Mail First Class,皇家邮政一等邮件,organizations,邮政与快递,pending
-Royal Mail Second Class,皇家邮政二等邮件,organizations,邮政与快递,pending
+International Signed For,国际签收挂号件,organizations,邮政与快递,published
+Royal Mail Special Delivery,皇家邮政特快专递,organizations,邮政与快递,published
+Royal Mail First Class,皇家邮政一等邮件,organizations,邮政与快递,published
+Royal Mail Second Class,皇家邮政二等邮件,organizations,邮政与快递,published
 UPS Next Day Air,联合包裹次日达,organizations,邮政与快递,pending
-UPS 2nd Day Air,联合包裹两日达,organizations,邮政与快递,pending
-UPS Ground,联合包裹陆运,organizations,邮政与快递,pending
-UPS Worldwide Express,联合包裹全球特快,organizations,邮政与快递,pending
-FedEx International Priority,联邦快递国际优先快递,organizations,邮政与快递,pending
-FedEx International Economy,联邦快递国际经济快递,organizations,邮政与快递,pending
-DHL Express Worldwide,敦豪全球快件,organizations,邮政与快递,pending
-Overnight Delivery,隔夜达,organizations,邮政与快递,pending
-Two-Day Delivery,两日达,organizations,邮政与快递,pending
-Door-to-Door Delivery,门到门配送,organizations,邮政与快递,pending
-First-Mile Pickup,首公里揽收,organizations,邮政与快递,pending
-First Attempt Delivery,首次投递,organizations,邮政与快递,pending
-Adult Signature Required,需成人签名,organizations,邮政与快递,pending
-Direct Signature Required,需直接签名,organizations,邮政与快递,pending
-Hold at Location,网点代收,organizations,邮政与快递,pending
-Collection Point,代收点,organizations,邮政与快递,pending
-Insured Parcel,保价包裹,organizations,邮政与快递,pending
-Waybill,运单,organizations,邮政与快递,pending
-Actual Weight,实际重量,organizations,邮政与快递,pending
-Flat-Rate Shipping,固定运费,organizations,邮政与快递,pending
-Cross-Border E-Commerce Logistics,跨境电商物流,organizations,邮政与快递,pending
-Sorting Center,分拣中心,organizations,邮政与快递,pending
-Regional Hub,区域枢纽,organizations,邮政与快递,pending
-Express Gateway,快件口岸,organizations,邮政与快递,pending
-abnormal load,超常载荷,special-cargo,项目物流与特种货,pending
-indivisible load,不可分割货物,special-cargo,项目物流与特种货,pending
-superload,超大件运输,special-cargo,项目物流与特种货,pending
-excess height,超高,special-cargo,项目物流与特种货,pending
-excess width,超宽,special-cargo,项目物流与特种货,pending
-excess length,超长,special-cargo,项目物流与特种货,pending
-excess weight,超重,special-cargo,项目物流与特种货,pending
-module carrier,模块运输船,special-cargo,项目物流与特种货,pending
-breakbulk carrier,件杂货船,special-cargo,项目物流与特种货,pending
-weather deck stowage,露天甲板积载,special-cargo,项目物流与特种货,pending
-under deck stowage,舱内积载,special-cargo,项目物流与特种货,pending
-heavy lift crane ship,重大件起重船,special-cargo,项目物流与特种货,pending
-lifting point,吊点,special-cargo,项目物流与特种货,pending
-lifting lug,吊耳,special-cargo,项目物流与特种货,pending
-spreader bar,吊排,special-cargo,项目物流与特种货,pending
-chain sling,链条吊索,special-cargo,项目物流与特种货,pending
-webbing sling,织带吊索,special-cargo,项目物流与特种货,pending
-round sling,环形吊带,special-cargo,项目物流与特种货,pending
-master link,主链接环,special-cargo,项目物流与特种货,pending
-eye bolt,吊环螺栓,special-cargo,项目物流与特种货,pending
-pad eye,眼板,special-cargo,项目物流与特种货,pending
-derrick crane,桅杆式起重机,special-cargo,项目物流与特种货,pending
-all terrain crane,全地面起重机,special-cargo,项目物流与特种货,pending
-truck crane,汽车起重机,special-cargo,项目物流与特种货,pending
-lattice boom crane,桁架臂起重机,special-cargo,项目物流与特种货,pending
-telescopic crane,伸缩臂起重机,special-cargo,项目物流与特种货,pending
-boom length,起重臂长度,special-cargo,项目物流与特种货,pending
-load radius,起重幅度,special-cargo,项目物流与特种货,pending
-load chart,起重机载荷表,special-cargo,项目物流与特种货,pending
-rated capacity,额定起重量,special-cargo,项目物流与特种货,pending
-superlift,超起装置,special-cargo,项目物流与特种货,pending
-outrigger,起重机支腿,special-cargo,项目物流与特种货,pending
-outrigger pad,支腿垫板,special-cargo,项目物流与特种货,pending
-ground bearing pressure,地面承载力,special-cargo,项目物流与特种货,pending
-crane pad design,吊车站位地基设计,special-cargo,项目物流与特种货,pending
-rigging,索具,special-cargo,项目物流与特种货,pending
-rigger,索具工,special-cargo,项目物流与特种货,pending
-rigging plan,吊装索具方案,special-cargo,项目物流与特种货,pending
-critical lift,关键吊装作业,special-cargo,项目物流与特种货,pending
-tailing,溜尾作业,special-cargo,项目物流与特种货,pending
-tailing crane,溜尾吊车,special-cargo,项目物流与特种货,pending
-upending,竖立翻身作业,special-cargo,项目物流与特种货,pending
-weight witness,称重见证,special-cargo,项目物流与特种货,pending
-vertical center of gravity,垂直重心,special-cargo,项目物流与特种货,pending
-lashing plan,绑扎方案,special-cargo,项目物流与特种货,pending
-sea fastening design,海上固定设计,special-cargo,项目物流与特种货,pending
-lashing chain,绑扎链,special-cargo,项目物流与特种货,pending
-chain binder,紧链器,special-cargo,项目物流与特种货,pending
-cribbing,垫木,special-cargo,项目物流与特种货,pending
-welded stop,焊接止挡,special-cargo,项目物流与特种货,pending
-20ft flat rack,20英尺框架箱,special-cargo,项目物流与特种货,pending
-40ft flat rack,40英尺框架箱,special-cargo,项目物流与特种货,pending
-collapsible flat rack,可折叠框架箱,special-cargo,项目物流与特种货,pending
-fixed end flat rack,固定端框架箱,special-cargo,项目物流与特种货,pending
-hard top container,硬顶箱,special-cargo,项目物流与特种货,pending
-open side container,侧开式集装箱,special-cargo,项目物流与特种货,pending
-gooseneck container,鹅颈箱,special-cargo,项目物流与特种货,pending
-tunnel container,隧道箱,special-cargo,项目物流与特种货,pending
-bitumen tank,沥青运输罐,special-cargo,项目物流与特种货,pending
-gas tank container,气体罐箱,special-cargo,项目物流与特种货,pending
-cryogenic tank container,深冷罐式集装箱,special-cargo,项目物流与特种货,pending
-FIBC,吨袋,special-cargo,项目物流与特种货,pending
-heavy lift flat rack,重大件专用框架箱,special-cargo,项目物流与特种货,pending
-extendable lowbed,可加长低平板挂车,special-cargo,项目物流与特种货,pending
-pendulum axle,摆动轴线,special-cargo,项目物流与特种货,pending
-hydraulic steering,液压转向,special-cargo,项目物流与特种货,pending
-module combination,模块组合编组,special-cargo,项目物流与特种货,pending
-bridge girder,桥式梁,special-cargo,项目物流与特种货,pending
-tower adapter,塔接装置,special-cargo,项目物流与特种货,pending
-beam bridge configuration,梁桥组合编组,special-cargo,项目物流与特种货,pending
+UPS 2nd Day Air,联合包裹两日达,organizations,邮政与快递,published
+UPS Ground,联合包裹陆运,organizations,邮政与快递,published
+UPS Worldwide Express,联合包裹全球特快,organizations,邮政与快递,published
+FedEx International Priority,联邦快递国际优先快递,organizations,邮政与快递,published
+FedEx International Economy,联邦快递国际经济快递,organizations,邮政与快递,published
+DHL Express Worldwide,敦豪全球快件,organizations,邮政与快递,published
+Overnight Delivery,隔夜达,organizations,邮政与快递,published
+Two-Day Delivery,两日达,organizations,邮政与快递,published
+Door-to-Door Delivery,门到门配送,organizations,邮政与快递,published
+First-Mile Pickup,首公里揽收,organizations,邮政与快递,published
+First Attempt Delivery,首次投递,organizations,邮政与快递,published
+Adult Signature Required,需成人签名,organizations,邮政与快递,published
+Direct Signature Required,需直接签名,organizations,邮政与快递,published
+Hold at Location,网点代收,organizations,邮政与快递,published
+Collection Point,代收点,organizations,邮政与快递,published
+Insured Parcel,保价包裹,organizations,邮政与快递,published
+Waybill,运单,organizations,邮政与快递,published
+Actual Weight,实际重量,organizations,邮政与快递,published
+Flat-Rate Shipping,固定运费,organizations,邮政与快递,published
+Cross-Border E-Commerce Logistics,跨境电商物流,organizations,邮政与快递,published
+Sorting Center,分拣中心,organizations,邮政与快递,published
+Regional Hub,区域枢纽,organizations,邮政与快递,published
+Express Gateway,快件口岸,organizations,邮政与快递,published
+abnormal load,超常载荷,special-cargo,项目物流与特种货,published
+indivisible load,不可分割货物,special-cargo,项目物流与特种货,published
+superload,超大件运输,special-cargo,项目物流与特种货,published
+excess height,超高,special-cargo,项目物流与特种货,published
+excess width,超宽,special-cargo,项目物流与特种货,published
+excess length,超长,special-cargo,项目物流与特种货,published
+excess weight,超重,special-cargo,项目物流与特种货,published
+module carrier,模块运输船,special-cargo,项目物流与特种货,published
+breakbulk carrier,件杂货船,special-cargo,项目物流与特种货,published
+weather deck stowage,露天甲板积载,special-cargo,项目物流与特种货,published
+under deck stowage,舱内积载,special-cargo,项目物流与特种货,published
+heavy lift crane ship,重大件起重船,special-cargo,项目物流与特种货,published
+lifting point,吊点,special-cargo,项目物流与特种货,published
+lifting lug,吊耳,special-cargo,项目物流与特种货,published
+spreader bar,吊排,special-cargo,项目物流与特种货,published
+chain sling,链条吊索,special-cargo,项目物流与特种货,published
+webbing sling,织带吊索,special-cargo,项目物流与特种货,published
+round sling,环形吊带,special-cargo,项目物流与特种货,published
+master link,主链接环,special-cargo,项目物流与特种货,published
+eye bolt,吊环螺栓,special-cargo,项目物流与特种货,published
+pad eye,眼板,special-cargo,项目物流与特种货,published
+derrick crane,桅杆式起重机,special-cargo,项目物流与特种货,published
+all terrain crane,全地面起重机,special-cargo,项目物流与特种货,published
+truck crane,汽车起重机,special-cargo,项目物流与特种货,published
+lattice boom crane,桁架臂起重机,special-cargo,项目物流与特种货,published
+telescopic crane,伸缩臂起重机,special-cargo,项目物流与特种货,published
+boom length,起重臂长度,special-cargo,项目物流与特种货,published
+load radius,起重幅度,special-cargo,项目物流与特种货,published
+load chart,起重机载荷表,special-cargo,项目物流与特种货,published
+rated capacity,额定起重量,special-cargo,项目物流与特种货,published
+superlift,超起装置,special-cargo,项目物流与特种货,published
+outrigger,起重机支腿,special-cargo,项目物流与特种货,published
+outrigger pad,支腿垫板,special-cargo,项目物流与特种货,published
+ground bearing pressure,地面承载力,special-cargo,项目物流与特种货,published
+crane pad design,吊车站位地基设计,special-cargo,项目物流与特种货,published
+rigging,索具,special-cargo,项目物流与特种货,published
+rigger,索具工,special-cargo,项目物流与特种货,published
+rigging plan,吊装索具方案,special-cargo,项目物流与特种货,published
+critical lift,关键吊装作业,special-cargo,项目物流与特种货,published
+tailing,溜尾作业,special-cargo,项目物流与特种货,published
+tailing crane,溜尾吊车,special-cargo,项目物流与特种货,published
+upending,竖立翻身作业,special-cargo,项目物流与特种货,published
+weight witness,称重见证,special-cargo,项目物流与特种货,published
+vertical center of gravity,垂直重心,special-cargo,项目物流与特种货,published
+lashing plan,绑扎方案,special-cargo,项目物流与特种货,published
+sea fastening design,海上固定设计,special-cargo,项目物流与特种货,published
+lashing chain,绑扎链,special-cargo,项目物流与特种货,published
+chain binder,紧链器,special-cargo,项目物流与特种货,published
+cribbing,垫木,special-cargo,项目物流与特种货,published
+welded stop,焊接止挡,special-cargo,项目物流与特种货,published
+20ft flat rack,20英尺框架箱,special-cargo,项目物流与特种货,published
+40ft flat rack,40英尺框架箱,special-cargo,项目物流与特种货,published
+collapsible flat rack,可折叠框架箱,special-cargo,项目物流与特种货,published
+fixed end flat rack,固定端框架箱,special-cargo,项目物流与特种货,published
+hard top container,硬顶箱,special-cargo,项目物流与特种货,published
+open side container,侧开式集装箱,special-cargo,项目物流与特种货,published
+gooseneck container,鹅颈箱,special-cargo,项目物流与特种货,published
+tunnel container,隧道箱,special-cargo,项目物流与特种货,published
+bitumen tank,沥青运输罐,special-cargo,项目物流与特种货,published
+gas tank container,气体罐箱,special-cargo,项目物流与特种货,published
+cryogenic tank container,深冷罐式集装箱,special-cargo,项目物流与特种货,published
+FIBC,吨袋,special-cargo,项目物流与特种货,published
+heavy lift flat rack,重大件专用框架箱,special-cargo,项目物流与特种货,published
+extendable lowbed,可加长低平板挂车,special-cargo,项目物流与特种货,published
+pendulum axle,摆动轴线,special-cargo,项目物流与特种货,published
+hydraulic steering,液压转向,special-cargo,项目物流与特种货,published
+module combination,模块组合编组,special-cargo,项目物流与特种货,published
+bridge girder,桥式梁,special-cargo,项目物流与特种货,published
+tower adapter,塔接装置,special-cargo,项目物流与特种货,published
+beam bridge configuration,梁桥组合编组,special-cargo,项目物流与特种货,published
 detachable gooseneck trailer,可拆式鹅颈挂车,special-cargo,项目物流与特种货,pending
 hydraulic gooseneck,液压鹅颈,special-cargo,项目物流与特种货,pending
 steerable trailer,可转向平板车,special-cargo,项目物流与特种货,pending
