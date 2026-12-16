@@ -17942,7 +17942,7 @@ International Signed For,国际签收挂号件,organizations,邮政与快递,pub
 Royal Mail Special Delivery,皇家邮政特快专递,organizations,邮政与快递,published
 Royal Mail First Class,皇家邮政一等邮件,organizations,邮政与快递,published
 Royal Mail Second Class,皇家邮政二等邮件,organizations,邮政与快递,published
-UPS Next Day Air,联合包裹次日达,organizations,邮政与快递,pending
+UPS Next Day Air,联合包裹次日达,organizations,邮政与快递,published
 UPS 2nd Day Air,联合包裹两日达,organizations,邮政与快递,published
 UPS Ground,联合包裹陆运,organizations,邮政与快递,published
 UPS Worldwide Express,联合包裹全球特快,organizations,邮政与快递,published
@@ -18036,105 +18036,105 @@ module combination,模块组合编组,special-cargo,项目物流与特种货,pub
 bridge girder,桥式梁,special-cargo,项目物流与特种货,published
 tower adapter,塔接装置,special-cargo,项目物流与特种货,published
 beam bridge configuration,梁桥组合编组,special-cargo,项目物流与特种货,published
-detachable gooseneck trailer,可拆式鹅颈挂车,special-cargo,项目物流与特种货,pending
-hydraulic gooseneck,液压鹅颈,special-cargo,项目物流与特种货,pending
-steerable trailer,可转向平板车,special-cargo,项目物流与特种货,pending
-multi-wheel trailer,多轮平板车,special-cargo,项目物流与特种货,pending
-hydraulic platform trailer,液压平板车,special-cargo,项目物流与特种货,pending
-push pull configuration,前拉后推编组,special-cargo,项目物流与特种货,pending
-heavy haul tractor,重型牵引车,special-cargo,项目物流与特种货,pending
-police escort,警车护送,special-cargo,项目物流与特种货,pending
-route approval,线路审批,special-cargo,项目物流与特种货,pending
-gross combination weight,汽车列车总重,special-cargo,项目物流与特种货,pending
-bridge formula,桥梁轴重公式,special-cargo,项目物流与特种货,pending
-bridge capacity assessment,桥梁承载力评估,special-cargo,项目物流与特种货,pending
-bridge reinforcement,桥梁加固,special-cargo,项目物流与特种货,pending
-temporary bridge,临时便桥,special-cargo,项目物流与特种货,pending
-bailey bridge,贝雷桥,special-cargo,项目物流与特种货,pending
-culvert crossing,涵洞穿越,special-cargo,项目物流与特种货,pending
-level crossing,铁路平交道口,special-cargo,项目物流与特种货,pending
-rail crossing agreement,铁路道口穿越协议,special-cargo,项目物流与特种货,pending
-utility relocation,地下管线迁移,special-cargo,项目物流与特种货,pending
-power line lift,电力线路抬线,special-cargo,项目物流与特种货,pending
-overhead clearance,道路上空净空,special-cargo,项目物流与特种货,pending
-horizontal clearance,道路横向净空,special-cargo,项目物流与特种货,pending
-road gradient,道路纵坡,special-cargo,项目物流与特种货,pending
-gradeability,爬坡能力,special-cargo,项目物流与特种货,pending
-swept path analysis,转弯扫掠路径分析,special-cargo,项目物流与特种货,pending
-turning radius,转弯半径,special-cargo,项目物流与特种货,pending
-ground clearance,车辆离地间隙,special-cargo,项目物流与特种货,pending
-load transfer platform,载荷换装平台,special-cargo,项目物流与特种货,pending
-jacking and skidding,顶升滑移作业,special-cargo,项目物流与特种货,pending
-skid shoe,滑靴,special-cargo,项目物流与特种货,pending
-skidding,滑移运输,special-cargo,项目物流与特种货,pending
-strand jacking,穿心千斤顶提升作业,special-cargo,项目物流与特种货,pending
-hydraulic gantry,液压门式起重系统,special-cargo,项目物流与特种货,pending
-gantry lift system,门式提升系统,special-cargo,项目物流与特种货,pending
-transport trolley,搬运平车,special-cargo,项目物流与特种货,pending
-remote control steering,遥控转向系统,special-cargo,项目物流与特种货,pending
-wheelbase,轴距,special-cargo,项目物流与特种货,pending
-special transport permit,特种车辆运输许可,special-cargo,项目物流与特种货,pending
-permit application,运输许可申请,special-cargo,项目物流与特种货,pending
-escort requirement,护送要求,special-cargo,项目物流与特种货,pending
-travel time window,通行时间窗口,special-cargo,项目物流与特种货,pending
-night transport,夜间运输,special-cargo,项目物流与特种货,pending
-road closure,道路封闭,special-cargo,项目物流与特种货,pending
-temporary road works,临时道路工程,special-cargo,项目物流与特种货,pending
-road repair commitment,道路修复承诺,special-cargo,项目物流与特种货,pending
-permit validity,许可有效期,special-cargo,项目物流与特种货,pending
-multi-jurisdiction permit,跨区域运输许可,special-cargo,项目物流与特种货,pending
-height gauge,限高杆,special-cargo,项目物流与特种货,pending
-obstacle removal,障碍物清除,special-cargo,项目物流与特种货,pending
-stern ramp,尾跳板,special-cargo,项目物流与特种货,pending
-bow ramp,首跳板,special-cargo,项目物流与特种货,pending
-side ramp,舷侧跳板,special-cargo,项目物流与特种货,pending
-internal ramp,内部跳板,special-cargo,项目物流与特种货,pending
-ramp load capacity,跳板承载能力,special-cargo,项目物流与特种货,pending
-ramp angle,跳板坡角,special-cargo,项目物流与特种货,pending
-hoistable deck,升降甲板,special-cargo,项目物流与特种货,pending
-car carrier,汽车运输船,special-cargo,项目物流与特种货,pending
-con-ro vessel,集装箱滚装船,special-cargo,项目物流与特种货,pending
-ro-lo vessel,滚装吊装两用船,special-cargo,项目物流与特种货,pending
-roll trailer,滚装挂车,special-cargo,项目物流与特种货,pending
-lashing of vehicles,车辆绑扎,special-cargo,项目物流与特种货,pending
-wheel load,轮载,special-cargo,项目物流与特种货,pending
-drive away delivery,自行驾驶交付,special-cargo,项目物流与特种货,pending
-loading master,装载作业长,special-cargo,项目物流与特种货,pending
-berthing,靠泊作业,special-cargo,项目物流与特种货,pending
-load out ramp,装船滑道,special-cargo,项目物流与特种货,pending
-grating,格栅板,special-cargo,项目物流与特种货,pending
-EPC contractor,工程总承包商,special-cargo,项目物流与特种货,pending
-FEED study,前端工程设计研究,special-cargo,项目物流与特种货,pending
-PMC,项目管理承包商,special-cargo,项目物流与特种货,pending
-owner's engineer,业主工程师,special-cargo,项目物流与特种货,pending
-main contractor,主承包商,special-cargo,项目物流与特种货,pending
-subcontractor,分包商,special-cargo,项目物流与特种货,pending
-project forwarder,项目物流承运商,special-cargo,项目物流与特种货,pending
-logistics service provider,物流服务提供商,special-cargo,项目物流与特种货,pending
-heavy lift operator,重件吊装作业商,special-cargo,项目物流与特种货,pending
-transport contractor,运输承包商,special-cargo,项目物流与特种货,pending
-lifting engineer,吊装工程师,special-cargo,项目物流与特种货,pending
-transport engineer,运输工程师,special-cargo,项目物流与特种货,pending
-HSE manager,健康安全环保经理,special-cargo,项目物流与特种货,pending
-method statement,施工方法陈述,special-cargo,项目物流与特种货,pending
-job hazard analysis,作业危害分析,special-cargo,项目物流与特种货,pending
-risk register,风险登记册,special-cargo,项目物流与特种货,pending
-toolbox talk,班前安全会,special-cargo,项目物流与特种货,pending
-permit to work,作业许可证,special-cargo,项目物流与特种货,pending
-banksman,吊装信号指挥员,special-cargo,项目物流与特种货,pending
-load test certificate,载荷试验证书,special-cargo,项目物流与特种货,pending
-lifting certificate,吊装作业证书,special-cargo,项目物流与特种货,pending
-material certificate,材料证明书,special-cargo,项目物流与特种货,pending
-mill test certificate,工厂试验证书,special-cargo,项目物流与特种货,pending
-seaworthiness survey,适航性检验,special-cargo,项目物流与特种货,pending
-cargo condition survey,货况检验,special-cargo,项目物流与特种货,pending
-warranty surveyor,海事保证检验师,special-cargo,项目物流与特种货,pending
-marine warranty survey,海事保证检验,special-cargo,项目物流与特种货,pending
-pre-loading survey,装船前检验,special-cargo,项目物流与特种货,pending
-sail away certificate,开航证书,special-cargo,项目物流与特种货,pending
-CTU Code,货物运输单元装载操作规范,special-cargo,项目物流与特种货,pending
-CSS Code,货物积载与绑扎操作规范,special-cargo,项目物流与特种货,pending
-stowage and securing manual,积载与绑扎手册,special-cargo,项目物流与特种货,pending
+detachable gooseneck trailer,可拆式鹅颈挂车,special-cargo,项目物流与特种货,published
+hydraulic gooseneck,液压鹅颈,special-cargo,项目物流与特种货,published
+steerable trailer,可转向平板车,special-cargo,项目物流与特种货,published
+multi-wheel trailer,多轮平板车,special-cargo,项目物流与特种货,published
+hydraulic platform trailer,液压平板车,special-cargo,项目物流与特种货,published
+push pull configuration,前拉后推编组,special-cargo,项目物流与特种货,published
+heavy haul tractor,重型牵引车,special-cargo,项目物流与特种货,published
+police escort,警车护送,special-cargo,项目物流与特种货,published
+route approval,线路审批,special-cargo,项目物流与特种货,published
+gross combination weight,汽车列车总重,special-cargo,项目物流与特种货,published
+bridge formula,桥梁轴重公式,special-cargo,项目物流与特种货,published
+bridge capacity assessment,桥梁承载力评估,special-cargo,项目物流与特种货,published
+bridge reinforcement,桥梁加固,special-cargo,项目物流与特种货,published
+temporary bridge,临时便桥,special-cargo,项目物流与特种货,published
+bailey bridge,贝雷桥,special-cargo,项目物流与特种货,published
+culvert crossing,涵洞穿越,special-cargo,项目物流与特种货,published
+level crossing,铁路平交道口,special-cargo,项目物流与特种货,published
+rail crossing agreement,铁路道口穿越协议,special-cargo,项目物流与特种货,published
+utility relocation,地下管线迁移,special-cargo,项目物流与特种货,published
+power line lift,电力线路抬线,special-cargo,项目物流与特种货,published
+overhead clearance,道路上空净空,special-cargo,项目物流与特种货,published
+horizontal clearance,道路横向净空,special-cargo,项目物流与特种货,published
+road gradient,道路纵坡,special-cargo,项目物流与特种货,published
+gradeability,爬坡能力,special-cargo,项目物流与特种货,published
+swept path analysis,转弯扫掠路径分析,special-cargo,项目物流与特种货,published
+turning radius,转弯半径,special-cargo,项目物流与特种货,published
+ground clearance,车辆离地间隙,special-cargo,项目物流与特种货,published
+load transfer platform,载荷换装平台,special-cargo,项目物流与特种货,published
+jacking and skidding,顶升滑移作业,special-cargo,项目物流与特种货,published
+skid shoe,滑靴,special-cargo,项目物流与特种货,published
+skidding,滑移运输,special-cargo,项目物流与特种货,published
+strand jacking,穿心千斤顶提升作业,special-cargo,项目物流与特种货,published
+hydraulic gantry,液压门式起重系统,special-cargo,项目物流与特种货,published
+gantry lift system,门式提升系统,special-cargo,项目物流与特种货,published
+transport trolley,搬运平车,special-cargo,项目物流与特种货,published
+remote control steering,遥控转向系统,special-cargo,项目物流与特种货,published
+wheelbase,轴距,special-cargo,项目物流与特种货,published
+special transport permit,特种车辆运输许可,special-cargo,项目物流与特种货,published
+permit application,运输许可申请,special-cargo,项目物流与特种货,published
+escort requirement,护送要求,special-cargo,项目物流与特种货,published
+travel time window,通行时间窗口,special-cargo,项目物流与特种货,published
+night transport,夜间运输,special-cargo,项目物流与特种货,published
+road closure,道路封闭,special-cargo,项目物流与特种货,published
+temporary road works,临时道路工程,special-cargo,项目物流与特种货,published
+road repair commitment,道路修复承诺,special-cargo,项目物流与特种货,published
+permit validity,许可有效期,special-cargo,项目物流与特种货,published
+multi-jurisdiction permit,跨区域运输许可,special-cargo,项目物流与特种货,published
+height gauge,限高杆,special-cargo,项目物流与特种货,published
+obstacle removal,障碍物清除,special-cargo,项目物流与特种货,published
+stern ramp,尾跳板,special-cargo,项目物流与特种货,published
+bow ramp,首跳板,special-cargo,项目物流与特种货,published
+side ramp,舷侧跳板,special-cargo,项目物流与特种货,published
+internal ramp,内部跳板,special-cargo,项目物流与特种货,published
+ramp load capacity,跳板承载能力,special-cargo,项目物流与特种货,published
+ramp angle,跳板坡角,special-cargo,项目物流与特种货,published
+hoistable deck,升降甲板,special-cargo,项目物流与特种货,published
+car carrier,汽车运输船,special-cargo,项目物流与特种货,published
+con-ro vessel,集装箱滚装船,special-cargo,项目物流与特种货,published
+ro-lo vessel,滚装吊装两用船,special-cargo,项目物流与特种货,published
+roll trailer,滚装挂车,special-cargo,项目物流与特种货,published
+lashing of vehicles,车辆绑扎,special-cargo,项目物流与特种货,published
+wheel load,轮载,special-cargo,项目物流与特种货,published
+drive away delivery,自行驾驶交付,special-cargo,项目物流与特种货,published
+loading master,装载作业长,special-cargo,项目物流与特种货,published
+berthing,靠泊作业,special-cargo,项目物流与特种货,published
+load out ramp,装船滑道,special-cargo,项目物流与特种货,published
+grating,格栅板,special-cargo,项目物流与特种货,published
+EPC contractor,工程总承包商,special-cargo,项目物流与特种货,published
+FEED study,前端工程设计研究,special-cargo,项目物流与特种货,published
+PMC,项目管理承包商,special-cargo,项目物流与特种货,published
+owner's engineer,业主工程师,special-cargo,项目物流与特种货,published
+main contractor,主承包商,special-cargo,项目物流与特种货,published
+subcontractor,分包商,special-cargo,项目物流与特种货,published
+project forwarder,项目物流承运商,special-cargo,项目物流与特种货,published
+logistics service provider,物流服务提供商,special-cargo,项目物流与特种货,published
+heavy lift operator,重件吊装作业商,special-cargo,项目物流与特种货,published
+transport contractor,运输承包商,special-cargo,项目物流与特种货,published
+lifting engineer,吊装工程师,special-cargo,项目物流与特种货,published
+transport engineer,运输工程师,special-cargo,项目物流与特种货,published
+HSE manager,健康安全环保经理,special-cargo,项目物流与特种货,published
+method statement,施工方法陈述,special-cargo,项目物流与特种货,published
+job hazard analysis,作业危害分析,special-cargo,项目物流与特种货,published
+risk register,风险登记册,special-cargo,项目物流与特种货,published
+toolbox talk,班前安全会,special-cargo,项目物流与特种货,published
+permit to work,作业许可证,special-cargo,项目物流与特种货,published
+banksman,吊装信号指挥员,special-cargo,项目物流与特种货,published
+load test certificate,载荷试验证书,special-cargo,项目物流与特种货,published
+lifting certificate,吊装作业证书,special-cargo,项目物流与特种货,published
+material certificate,材料证明书,special-cargo,项目物流与特种货,published
+mill test certificate,工厂试验证书,special-cargo,项目物流与特种货,published
+seaworthiness survey,适航性检验,special-cargo,项目物流与特种货,published
+cargo condition survey,货况检验,special-cargo,项目物流与特种货,published
+warranty surveyor,海事保证检验师,special-cargo,项目物流与特种货,published
+marine warranty survey,海事保证检验,special-cargo,项目物流与特种货,published
+pre-loading survey,装船前检验,special-cargo,项目物流与特种货,published
+sail away certificate,开航证书,special-cargo,项目物流与特种货,published
+CTU Code,货物运输单元装载操作规范,special-cargo,项目物流与特种货,published
+CSS Code,货物积载与绑扎操作规范,special-cargo,项目物流与特种货,published
+stowage and securing manual,积载与绑扎手册,special-cargo,项目物流与特种货,published
 oil and gas logistics,油气工程物流,special-cargo,项目物流与特种货,pending
 upstream logistics,上游油气物流,special-cargo,项目物流与特种货,pending
 drilling rig transport,钻井设备运输,special-cargo,项目物流与特种货,pending
