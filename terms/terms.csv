@@ -18236,8 +18236,8 @@ Suzhou-Warsaw freight train,苏州—华沙班列,transport,中欧班列与铁�
 public scheduled train,公共班列,transport,中欧班列与铁路,published
 chartered train,定制班列,transport,中欧班列与铁路,published
 e-commerce special train,跨境电商专列,transport,中欧班列与铁路,published
-finished vehicle special train,商品车专列,transport,中欧班列与铁路,pending
-refrigerated special train,冷链专列,transport,中欧班列与铁路,pending
+finished vehicle special train,商品车专列,transport,中欧班列与铁路,published
+refrigerated special train,冷链专列,transport,中欧班列与铁路,published
 timber return train,木材回程专列,transport,中欧班列与铁路,published
 grain return train,粮食回程专列,transport,中欧班列与铁路,published
 return freight train,回程班列,transport,中欧班列与铁路,published
@@ -18275,12 +18275,12 @@ China-Kazakhstan Lianyungang logistics terminal,中哈(连云港)物流合作基
 Pingxiang railway port,凭祥铁路口岸,transport,中欧班列与铁路,published
 Mohan railway station,磨憨站,transport,中欧班列与铁路,published
 Boten station,磨丁站,transport,中欧班列与铁路,published
-Vientiane railway station,万象站,transport,中欧班列与铁路,pending
+Vientiane railway station,万象站,transport,中欧班列与铁路,published
 Alashankou station,阿拉山口站,transport,中欧班列与铁路,published
 Alashankou railway port,阿拉山口铁路口岸,transport,中欧班列与铁路,published
 Horgos railway port,霍尔果斯铁路口岸,transport,中欧班列与铁路,published
 Horgos railway station,霍尔果斯站,transport,中欧班列与铁路,published
-Manzhouli railway port,满洲里铁路口岸,transport,中欧班列与铁路,pending
+Manzhouli railway port,满洲里铁路口岸,transport,中欧班列与铁路,published
 Manzhouli station,满洲里站,transport,中欧班列与铁路,published
 Erenhot railway port,二连浩特铁路口岸,transport,中欧班列与铁路,published
 Erenhot station,二连浩特站,transport,中欧班列与铁路,published
@@ -18304,11 +18304,11 @@ Yekaterinburg,叶卡捷琳堡,transport,中欧班列与铁路,published
 Novosibirsk,新西伯利亚,transport,中欧班列与铁路,published
 Moscow,莫斯科,transport,中欧班列与铁路,published
 Belyy Rast terminal,别雷拉斯特场站,transport,中欧班列与铁路,published
-Elektrougli terminal,埃列克特罗乌格利场站,transport,中欧班列与铁路,pending
+Elektrougli terminal,埃列克特罗乌格利场站,transport,中欧班列与铁路,published
 Shushary terminal,舒沙雷场站,transport,中欧班列与铁路,published
 Saint Petersburg,圣彼得堡,transport,中欧班列与铁路,published
 Vladivostok,符拉迪沃斯托克(海参崴),transport,中欧班列与铁路,published
-Commercial Port of Vladivostok,符拉迪沃斯托克商贸港,transport,中欧班列与铁路,pending
+Commercial Port of Vladivostok,符拉迪沃斯托克商贸港,transport,中欧班列与铁路,published
 Vostochny Port,东方港,transport,中欧班列与铁路,published
 Nakhodka,纳霍德卡,transport,中欧班列与铁路,published
 Kazan,喀山,transport,中欧班列与铁路,published
@@ -18335,100 +18335,100 @@ Lodz,罗兹,transport,中欧班列与铁路,published
 Poznan,波兹南,transport,中欧班列与铁路,published
 Duisburg,杜伊斯堡,transport,中欧班列与铁路,published
 Hamburg,汉堡,transport,中欧班列与铁路,published
-Munich,慕尼黑,transport,中欧班列与铁路,pending
-Nuremberg,纽伦堡,transport,中欧班列与铁路,pending
-Cologne,科隆,transport,中欧班列与铁路,pending
-Frankfurt (Oder),奥得河畔法兰克福,transport,中欧班列与铁路,pending
-Vienna,维也纳,transport,中欧班列与铁路,pending
-Linz,林茨,transport,中欧班列与铁路,pending
-Dourges,杜尔日,transport,中欧班列与铁路,pending
-Lyon,里昂,transport,中欧班列与铁路,pending
-Madrid,马德里,transport,中欧班列与铁路,pending
-Abroñigal terminal,马德里阿夫罗尼加尔场站,transport,中欧班列与铁路,pending
-Barcelona,巴塞罗那,transport,中欧班列与铁路,pending
-Rotterdam,鹿特丹,transport,中欧班列与铁路,pending
-Antwerp,安特卫普,transport,中欧班列与铁路,pending
-Venlo,芬洛,transport,中欧班列与铁路,pending
-Liege,列日,transport,中欧班列与铁路,pending
-Budapest,布达佩斯,transport,中欧班列与铁路,pending
-Budapest Bilk terminal,布达佩斯Bilk场站,transport,中欧班列与铁路,pending
-Zahony,扎洪,transport,中欧班列与铁路,pending
-Chop station,乔普站,transport,中欧班列与铁路,pending
-Cierna nad Tisou station,蒂萨河畔切尔纳站,transport,中欧班列与铁路,pending
-Dobra broad gauge terminal,多布拉宽轨场站,transport,中欧班列与铁路,pending
-Kosice,科希策,transport,中欧班列与铁路,pending
-Prague,布拉格,transport,中欧班列与铁路,pending
-Slawkow terminal,斯瓦夫库夫场站,transport,中欧班列与铁路,pending
-Broad Gauge Metallurgy Line,宽轨冶金线(LHS),transport,中欧班列与铁路,pending
-Milan,米兰,transport,中欧班列与铁路,pending
-Gdansk,格但斯克,transport,中欧班列与铁路,pending
-Klaipeda,克莱佩达,transport,中欧班列与铁路,pending
-Riga,里加,transport,中欧班列与铁路,pending
-transloading station,换装站,transport,中欧班列与铁路,pending
-Ryflak system,Ryflak宽轨换装系统,transport,中欧班列与铁路,pending
-container transshipment,集装箱换装,transport,中欧班列与铁路,pending
-SMGS consignment note,国际货协运单(SMGS),transport,中欧班列与铁路,pending
-CIM Uniform Rules,国际铁路货物运输公约(CIM),transport,中欧班列与铁路,pending
-flatcar,平车,transport,中欧班列与铁路,pending
-JSQ vehicle carrier wagon,JSQ商品车运输车,transport,中欧班列与铁路,pending
-ISO container,国际标准集装箱,transport,中欧班列与铁路,pending
-40ft high cube container,40英尺高柜,transport,中欧班列与铁路,pending
-20ft standard container,20英尺普柜,transport,中欧班列与铁路,pending
-SOC,货主自有箱(SOC),transport,中欧班列与铁路,pending
-COC,承运人自有箱(COC),transport,中欧班列与铁路,pending
-FAK rate,均一运价(FAK),transport,中欧班列与铁路,pending
-transit tariff,过境运价,transport,中欧班列与铁路,pending
-train formation,列车编组,transport,中欧班列与铁路,pending
-electrified railway,电气化铁路,transport,中欧班列与铁路,pending
-RID,国际铁路危险货物规则(RID),transport,中欧班列与铁路,pending
-carrier,承运人,transport,中欧班列与铁路,pending
-freight train,货运列车,transport,中欧班列与铁路,pending
-container train,集装箱班列,transport,中欧班列与铁路,pending
-dangerous goods transport,危险货物运输,transport,中欧班列与铁路,pending
-terminal handling charge,场站作业费,transport,中欧班列与铁路,pending
-train timetable,列车运行图,transport,中欧班列与铁路,pending
-regular scheduled operation,常态化开行,transport,中欧班列与铁路,pending
-empty wagon return,空车回送,transport,中欧班列与铁路,pending
-freight manifest,载货清单,transport,中欧班列与铁路,pending
-tracking and tracing,全程追踪,transport,中欧班列与铁路,pending
-international rail through transport,国际铁路货物联运,transport,中欧班列与铁路,pending
-Russian Railways,俄罗斯铁路,transport,中欧班列与铁路,pending
-Kazakhstan Temir Zholy,哈萨克斯坦国家铁路,transport,中欧班列与铁路,pending
-Belarusian Railway,白俄罗斯铁路,transport,中欧班列与铁路,pending
-CCTT,跨欧亚运输国际协调委员会,transport,中欧班列与铁路,pending
-China-Europe freight train assembly center,中欧班列集结中心,transport,中欧班列与铁路,pending
-Zhengzhou railway container center station,郑州铁路集装箱中心站,transport,中欧班列与铁路,pending
-Wuhan railway container center station,武汉铁路集装箱中心站,transport,中欧班列与铁路,pending
-Xi'an railway container center station,西安铁路集装箱中心站,transport,中欧班列与铁路,pending
-Chongqing railway container center station,重庆铁路集装箱中心站,transport,中欧班列与铁路,pending
-Chengdu railway container center station,成都铁路集装箱中心站,transport,中欧班列与铁路,pending
-freight yard,货场,transport,中欧班列与铁路,pending
-loading and unloading,装卸,transport,中欧班列与铁路,pending
-transit country,过境国,transport,中欧班列与铁路,pending
-transit agreement,过境运输协定,transport,中欧班列与铁路,pending
-border transloading,国境换装,transport,中欧班列与铁路,pending
-border station,国境站,transport,中欧班列与铁路,pending
-advance manifest,提前舱单,transport,中欧班列与铁路,pending
-prepaid freight,预付运费,transport,中欧班列与铁路,pending
-collect freight,到付运费,transport,中欧班列与铁路,pending
-cargo shortage,货差,transport,中欧班列与铁路,pending
-delay,延误,transport,中欧班列与铁路,pending
-reconsignment,运输变更,transport,中欧班列与铁路,pending
-temperature controlled transport,温控运输,transport,中欧班列与铁路,pending
-Commonwealth of Independent States,独联体,transport,中欧班列与铁路,pending
-Shanghai Cooperation Organization,上海合作组织,transport,中欧班列与铁路,pending
-customs union,关税同盟,transport,中欧班列与铁路,pending
-railway ferry,铁路轮渡,transport,中欧班列与铁路,pending
-Caspian Sea ferry,里海轮渡,transport,中欧班列与铁路,pending
-road-rail intermodal,公铁联运,transport,中欧班列与铁路,pending
-China State Railway Group,中国国家铁路集团,transport,中欧班列与铁路,pending
-PKP PLK,波兰铁路线路公司,transport,中欧班列与铁路,pending
-MAV,匈牙利国营铁路(MAV),transport,中欧班列与铁路,pending
-Czech Railways,捷克铁路,transport,中欧班列与铁路,pending
-Ukrainian Railway,乌克兰国家铁路,transport,中欧班列与铁路,pending
-Georgian Railway,格鲁吉亚铁路,transport,中欧班列与铁路,pending
-Azerbaijan Railways,阿塞拜疆铁路,transport,中欧班列与铁路,pending
-TCDD,土耳其国家铁路(TCDD),transport,中欧班列与铁路,pending
+Munich,慕尼黑,transport,中欧班列与铁路,published
+Nuremberg,纽伦堡,transport,中欧班列与铁路,published
+Cologne,科隆,transport,中欧班列与铁路,published
+Frankfurt (Oder),奥得河畔法兰克福,transport,中欧班列与铁路,published
+Vienna,维也纳,transport,中欧班列与铁路,published
+Linz,林茨,transport,中欧班列与铁路,published
+Dourges,杜尔日,transport,中欧班列与铁路,published
+Lyon,里昂,transport,中欧班列与铁路,published
+Madrid,马德里,transport,中欧班列与铁路,published
+Abroñigal terminal,马德里阿夫罗尼加尔场站,transport,中欧班列与铁路,published
+Barcelona,巴塞罗那,transport,中欧班列与铁路,published
+Rotterdam,鹿特丹,transport,中欧班列与铁路,published
+Antwerp,安特卫普,transport,中欧班列与铁路,published
+Venlo,芬洛,transport,中欧班列与铁路,published
+Liege,列日,transport,中欧班列与铁路,published
+Budapest,布达佩斯,transport,中欧班列与铁路,published
+Budapest Bilk terminal,布达佩斯Bilk场站,transport,中欧班列与铁路,published
+Zahony,扎洪,transport,中欧班列与铁路,published
+Chop station,乔普站,transport,中欧班列与铁路,published
+Cierna nad Tisou station,蒂萨河畔切尔纳站,transport,中欧班列与铁路,published
+Dobra broad gauge terminal,多布拉宽轨场站,transport,中欧班列与铁路,published
+Kosice,科希策,transport,中欧班列与铁路,published
+Prague,布拉格,transport,中欧班列与铁路,published
+Slawkow terminal,斯瓦夫库夫场站,transport,中欧班列与铁路,published
+Broad Gauge Metallurgy Line,宽轨冶金线(LHS),transport,中欧班列与铁路,published
+Milan,米兰,transport,中欧班列与铁路,published
+Gdansk,格但斯克,transport,中欧班列与铁路,published
+Klaipeda,克莱佩达,transport,中欧班列与铁路,published
+Riga,里加,transport,中欧班列与铁路,published
+transloading station,换装站,transport,中欧班列与铁路,published
+Ryflak system,Ryflak宽轨换装系统,transport,中欧班列与铁路,published
+container transshipment,集装箱换装,transport,中欧班列与铁路,published
+SMGS consignment note,国际货协运单(SMGS),transport,中欧班列与铁路,published
+CIM Uniform Rules,国际铁路货物运输公约(CIM),transport,中欧班列与铁路,published
+flatcar,平车,transport,中欧班列与铁路,published
+JSQ vehicle carrier wagon,JSQ商品车运输车,transport,中欧班列与铁路,published
+ISO container,国际标准集装箱,transport,中欧班列与铁路,published
+40ft high cube container,40英尺高柜,transport,中欧班列与铁路,published
+20ft standard container,20英尺普柜,transport,中欧班列与铁路,published
+SOC,货主自有箱(SOC),transport,中欧班列与铁路,published
+COC,承运人自有箱(COC),transport,中欧班列与铁路,published
+FAK rate,均一运价(FAK),transport,中欧班列与铁路,published
+transit tariff,过境运价,transport,中欧班列与铁路,published
+train formation,列车编组,transport,中欧班列与铁路,published
+electrified railway,电气化铁路,transport,中欧班列与铁路,published
+RID,国际铁路危险货物规则(RID),transport,中欧班列与铁路,published
+carrier,承运人,transport,中欧班列与铁路,published
+freight train,货运列车,transport,中欧班列与铁路,published
+container train,集装箱班列,transport,中欧班列与铁路,published
+dangerous goods transport,危险货物运输,transport,中欧班列与铁路,published
+terminal handling charge,场站作业费,transport,中欧班列与铁路,published
+train timetable,列车运行图,transport,中欧班列与铁路,published
+regular scheduled operation,常态化开行,transport,中欧班列与铁路,published
+empty wagon return,空车回送,transport,中欧班列与铁路,published
+freight manifest,载货清单,transport,中欧班列与铁路,published
+tracking and tracing,全程追踪,transport,中欧班列与铁路,published
+international rail through transport,国际铁路货物联运,transport,中欧班列与铁路,published
+Russian Railways,俄罗斯铁路,transport,中欧班列与铁路,published
+Kazakhstan Temir Zholy,哈萨克斯坦国家铁路,transport,中欧班列与铁路,published
+Belarusian Railway,白俄罗斯铁路,transport,中欧班列与铁路,published
+CCTT,跨欧亚运输国际协调委员会,transport,中欧班列与铁路,published
+China-Europe freight train assembly center,中欧班列集结中心,transport,中欧班列与铁路,published
+Zhengzhou railway container center station,郑州铁路集装箱中心站,transport,中欧班列与铁路,published
+Wuhan railway container center station,武汉铁路集装箱中心站,transport,中欧班列与铁路,published
+Xi'an railway container center station,西安铁路集装箱中心站,transport,中欧班列与铁路,published
+Chongqing railway container center station,重庆铁路集装箱中心站,transport,中欧班列与铁路,published
+Chengdu railway container center station,成都铁路集装箱中心站,transport,中欧班列与铁路,published
+freight yard,货场,transport,中欧班列与铁路,published
+loading and unloading,装卸,transport,中欧班列与铁路,published
+transit country,过境国,transport,中欧班列与铁路,published
+transit agreement,过境运输协定,transport,中欧班列与铁路,published
+border transloading,国境换装,transport,中欧班列与铁路,published
+border station,国境站,transport,中欧班列与铁路,published
+advance manifest,提前舱单,transport,中欧班列与铁路,published
+prepaid freight,预付运费,transport,中欧班列与铁路,published
+collect freight,到付运费,transport,中欧班列与铁路,published
+cargo shortage,货差,transport,中欧班列与铁路,published
+delay,延误,transport,中欧班列与铁路,published
+reconsignment,运输变更,transport,中欧班列与铁路,published
+temperature controlled transport,温控运输,transport,中欧班列与铁路,published
+Commonwealth of Independent States,独联体,transport,中欧班列与铁路,published
+Shanghai Cooperation Organization,上海合作组织,transport,中欧班列与铁路,published
+customs union,关税同盟,transport,中欧班列与铁路,published
+railway ferry,铁路轮渡,transport,中欧班列与铁路,published
+Caspian Sea ferry,里海轮渡,transport,中欧班列与铁路,published
+road-rail intermodal,公铁联运,transport,中欧班列与铁路,published
+China State Railway Group,中国国家铁路集团,transport,中欧班列与铁路,published
+PKP PLK,波兰铁路线路公司,transport,中欧班列与铁路,published
+MAV,匈牙利国营铁路(MAV),transport,中欧班列与铁路,published
+Czech Railways,捷克铁路,transport,中欧班列与铁路,published
+Ukrainian Railway,乌克兰国家铁路,transport,中欧班列与铁路,published
+Georgian Railway,格鲁吉亚铁路,transport,中欧班列与铁路,published
+Azerbaijan Railways,阿塞拜疆铁路,transport,中欧班列与铁路,published
+TCDD,土耳其国家铁路(TCDD),transport,中欧班列与铁路,published
 Uzbekistan Railways,乌兹别克斯坦铁路,transport,中欧班列与铁路,pending
 Mongolian Railway,蒙古国铁路,transport,中欧班列与铁路,pending
 trade terms,贸易术语,transport,中欧班列与铁路,pending
