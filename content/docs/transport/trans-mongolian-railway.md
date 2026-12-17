@@ -1,7 +1,7 @@
 ---
 title: "Trans-Mongolian Railway"
 linkTitle: "蒙古纵贯铁路"
-date: 2026-12-16
+date: 2026-12-17
 type: docs
 subcategory: "中欧班列与铁路"
 ---
@@ -9,33 +9,36 @@ subcategory: "中欧班列与铁路"
 > 📖 分类：**运输** / 中欧班列与铁路　｜　Trans-Mongolian Railway = 蒙古纵贯铁路
 
 ## 定义
-蒙古纵贯铁路（Trans-Mongolian Railway）是一条连接俄罗斯、蒙古国和中国的重要国际铁路干线。它是亚欧大陆桥的核心通道之一，北起俄罗斯乌兰乌德，纵贯蒙古国首都乌兰巴托，南接中国铁路网，是连接远东与欧洲的陆路运输大动脉。
+
+蒙古纵贯铁路是指连接俄罗斯、蒙古国和中国的国际铁路干线，北起俄罗斯乌兰乌德，纵贯蒙古国首都乌兰巴托，南接中国铁路网。它是连接亚欧大陆的重要陆桥运输通道之一，在国际铁路货运和中欧班列中发挥着关键作用。
 
 ## 详细说明
-- 使用场景：主要用于中国与俄罗斯及东欧之间的集装箱整车运输、大宗散货跨境铁路联运，是海运之外重要的亚欧货运替代方案。
-- 关键规则或数字：铁路全长约 2,215 公里。由于中、蒙、俄三国铁路轨距不同（中国和蒙古采用 1435 毫米的标准轨，俄罗斯采用 1520 毫米的宽轨），货物或列车在国境口岸（如中国的二连浩特与蒙古的扎门乌德）必须进行换装或换轮作业。
-- 实务注意事项：货代在操作时需重点关注口岸换装能力、换轨期间的货物安全、各国的海关查验政策以及国际铁路联运票据（如 SMGS 运单）的正确填制，以避免货物在边境滞留。
+
+- 使用场景：主要用于中国与俄罗斯、蒙古国及部分东欧国家之间的进出口集装箱货物铁路运输，是海运和传统西伯利亚大陆桥之外的重要补充通道。
+- 关键规则或数字：该铁路采用1520毫米的宽轨（俄式轨道），与中国标准轨（1435毫米）不同，因此在货运列车进出中国边境（如二连浩特口岸）时，必须进行换装作业或转向架更换。
+- 实务注意事项：由于涉及三国铁路系统的交接，国际铁路联运票据（如SMGS运单）的填制必须准确无误；同时需密切关注口岸换装能力、季节性天气以及各国的海关查验政策，以防货物在边境口岸滞留。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 蒙古纵贯铁路 | Trans-Mongolian Railway |
-| 国际铁路联运 | International Railway Through Transport / Combined Rail Transport |
-| 轨距不一致 | Track Gauge Difference / Break of Gauge |
-| 口岸换装 | Border Transshipment / Gauge Interchange |
+| 国际铁路联运 | International Railway Through Transport |
+| 换装口岸 | Transshipment Port / Border Gateway |
+| 宽轨 / 标准轨 | Broad Gauge / Standard Gauge |
 | 国际货协运单 | SMGS Consignment Note |
 
 ## 相关术语
+
 - Trans-Siberian Railway（西伯利亚铁路）
-- Eurasian Land Bridge（亚欧大陆桥）
-- Break of Gauge（轨距不一致 / 换装）
-- SMGS Consignment Note（国际货协运单）
-- International Rail Freight（国际铁路货运）
+- Eurasia Land Bridge（亚欧大陆桥）
+- International Railway Transport（国际铁路联运）
+- Gauge Change（换轨 / 换装）
+- Block Train（点对点直达列车 / 班列）
 
 ## 常见误区
-- 认为整列火车可以直接开过国境：忽略了中俄蒙三国之间存在轨距差异（标轨与宽轨），必须在边境口岸进行货物换装或客车换轮。
-- 将其与西伯利亚铁路混淆：西伯利亚铁路全境位于俄罗斯境内，而蒙古纵贯铁路是纵穿蒙古国连接中俄两国的独立干
+
+- 误区一：认为中国内地开往欧洲的班列全部经过蒙古纵贯铁路。实际上，大部分中欧班列中通道和西通道主要经由满洲里、阿拉山口/霍尔果斯出
 
 ---
 

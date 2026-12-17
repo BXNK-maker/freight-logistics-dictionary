@@ -1,7 +1,7 @@
 ---
 title: "Putian station"
 linkTitle: "圃田站"
-date: 2026-12-16
+date: 2026-12-17
 type: docs
 subcategory: "中欧班列与铁路"
 ---
@@ -9,7 +9,37 @@ subcategory: "中欧班列与铁路"
 > 📖 分类：**运输** / 中欧班列与铁路　｜　Putian station = 圃田站
 
 ## 定义
-圃田站（Putian Station）是位于
+
+圃田站（Putian Station）是位于中国河南省郑州市的大型铁路货运站和铁海联运枢纽，也是中欧班列（郑州）的重要始发与到达站点之一。该站承担着国际货运列车编组、集装箱装卸及海关监管等核心物流功能，是连接中国内陆与中亚、欧洲的主要物流节点。
+
+## 详细说明
+
+- 使用场景：主要用于中欧班列、中亚班列的集装箱装箱、报关、查验及整列发运，同时也处理国内铁路干线货运业务。
+- 关键规则与数字：圃田站拥有现代化的大型海关监管区和集装箱场站，具备一站式通关查验能力，支持整箱（FCL）与拼箱（LCL）货物的集散，是河南省对外开放的核心口岸平台之一。
+- 实务注意事项：货代在安排圃田站交货时，必须严格遵守铁路报关的时效要求，提前准确申报品名、重量和体积；同时需注意铁路集装箱的门到门或场到场交接条款，避免因超重或偏载导致铁路拒绝装车。
+
+## 中英对照
+
+| 中文表达 | 英文表达 |
+| :--- | :--- |
+| 圃田站 | Putian Station |
+| 中欧班列 | China-Europe Railway Express |
+| 铁海联运 | Rail-Sea Intermodal Transport |
+| 海关监管区 | Customs Supervision Zone |
+| 集装箱场站 | Container Yard (CY) |
+
+## 相关术语
+
+- `China-Europe Railway Express（中欧班列）`
+- `Customs Supervision Zone（海关监管区）`
+- `Rail-Sea Intermodal Transport（铁海联运）`
+- `Container Yard（集装箱场站）`
+- `Bill of Lading（提单 / 铁路运单）`
+
+## 常见误区
+
+- 误区一：认为圃田站只处理国内普货铁路运输。实际上，它主要的国际物流功能是承办中欧及中亚班列的跨境集装箱运输与报关业务。
+- 误区二：将圃田站与福建省莆田市的铁路客运/货运站混淆。在
 
 ---
 

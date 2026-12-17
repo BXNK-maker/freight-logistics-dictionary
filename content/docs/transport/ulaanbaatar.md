@@ -1,7 +1,7 @@
 ---
 title: "Ulaanbaatar"
 linkTitle: "乌兰巴托"
-date: 2026-12-16
+date: 2026-12-17
 type: docs
 subcategory: "中欧班列与铁路"
 ---
@@ -9,31 +9,33 @@ subcategory: "中欧班列与铁路"
 > 📖 分类：**运输** / 中欧班列与铁路　｜　Ulaanbaatar = 乌兰巴托
 
 ## 定义
-乌兰巴托（Ulaanbaatar）是蒙古国的首都和最大城市，也是该国唯一的国际航空枢纽及核心铁路物流中转站。在国际货运中，该词通常指代以该城市为目的地的集装箱整箱（FCL）、拼箱（LCL）及空运货物的核心集散中心。
+乌兰巴托（Ulaanbaatar）是蒙古国的首都和最大交通枢纽，也是绝大多数进出蒙古国国际货运的中转与集散中心。作为内陆国家的核心节点，国际货物通常经由中国天津港或二连浩特口岸转运至此。
 
 ## 详细说明
-- 使用场景：主要用于中国经二连浩特口岸向蒙古国内转运的铁路货物，以及发往蒙古国的国际航空货运业务。
-- 关键规则或数字：作为内陆点，绝大多数海运货物需先卸至中国沿海港口（如天津港），再通过中蒙铁路大通道经由边境口岸（二连浩特/扎门乌德）换装并运往乌兰巴托。铁路运输全过程通常需要 7 至 15 天不等。
-- 实务注意事项：由于蒙古国属于非沿海内陆国，清关文件必须严格备齐商业发票、装箱单、原产地证及铁路运单。冬季受严寒气候影响，边境口岸和市内物流效率可能下降，需提前做好供应链延误预案。
+- 使用场景：主要用于中国至蒙古国的铁路整车、集装箱（国际联运）以及中欧班列中转运输，也适用于海铁联运和跨境公路运输的目的地或中转站。
+- 关键规则或数字：中国经二连浩特口岸至乌兰巴托的铁路采用宽轨（1520毫米）与标准轨（1435毫米）的转换，在边境口岸需要进行换装作业（Break-bulk / Transshipment），这会产生额外的换装费和时间延误。
+- 实务注意事项：由于蒙古国冬季严寒且基建有限，口岸清关和边境换装效率在高峰期较低；同时，乌兰巴托集装箱场站的滞箱费（Demurrage）标准较高，货代需密切关注口岸拥堵情况并提前备好清关单证。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 乌兰巴托铁路集装箱场 | Ulaanbaatar Railway Container Terminal |
-| 扎门乌德/乌兰巴托陆运 | Zamyn-Uud / Ulaanbaatar Overland Transport |
-| 乌兰巴托成吉思汗国际机场 | Chinggis Khaan International Airport (Ulaanbaatar) |
-| 经天津港至乌兰巴托联运 | VIA Tianjin Port to Ulaanbaatar Intermodal Transport |
+| 乌兰巴托 | Ulaanbaatar |
+| 国际铁路联运 | International Railway Through Transport |
+| 口岸换装 | Border Transshipment / Break-bulk |
+| 二连浩特口岸 | Erenhot Port |
+| 宽轨 / 标准轨 | Broad Gauge / Standard Gauge |
 
 ## 相关术语
-- `Zamyn-Uud（扎门乌德）`
-- `Erlian（二连浩特）`
-- `Intermodal Transport（多式联运）`
-- `CIM/SMGS Consignment Note（国际货协运单）`
+- `Erenhot Port（二连浩特口岸）`
+- `International Railway Through Transport（国际铁路联运）`
+- `Transshipment（换装/转运）`
+- `Demurrage and Detention（滞箱费与滞期费）`
+- `Break-bulk Cargo（散杂货）`
 
 ## 常见误区
-- 误认为乌兰巴托有直接靠泊的海港，忽略了其作为内陆城市必须通过沿海港口转关的历史与现实条件。
-- 混淆了中欧班列过境蒙古与最终目的地为乌兰巴托的本地货物的报关监管要求。
+- 认为货物可以从中国沿海港口直接海运直达乌兰巴托：乌兰巴托是典型的内陆城市，所有海运货物必须在沿海港口（如天津港）卸船后转为铁路或公路运输才能到达。
+- 忽略中蒙铁路轨距差异带来的时间成本：误以为跨境铁路列车无需在边境换装即可直接开行，导致低估了口岸的滞留时间和换装费用。
 
 ---
 
