@@ -18434,8 +18434,8 @@ Mongolian Railway,蒙古国铁路,transport,中欧班列与铁路,published
 trade terms,贸易术语,transport,中欧班列与铁路,published
 goods in transit,在途货物,transport,中欧班列与铁路,published
 Xi'an-Almaty freight train,西安—阿拉木图班列,transport,中欧班列与铁路,published
-Urumqi-Almaty freight train,乌鲁木齐—阿拉木图班列,transport,中欧班列与铁路,pending
-Kunming,昆明,transport,中欧班列与铁路,pending
+Urumqi-Almaty freight train,乌鲁木齐—阿拉木图班列,transport,中欧班列与铁路,published
+Kunming,昆明,transport,中欧班列与铁路,published
 Nanning,南宁,transport,中欧班列与铁路,published
 Hanoi,河内,transport,中欧班列与铁路,published
 Chengdu-Duisburg freight train,成都—杜伊斯堡班列,transport,中欧班列与铁路,published
@@ -18529,104 +18529,104 @@ Airway Bill Agent,运单制单员,roles,岗位与职务,published
 Security Screener,安检员,roles,岗位与职务,published
 X-ray Screening Operator,安检机操作员,roles,岗位与职务,published
 Dangerous Goods Acceptance Agent,危险品收运员,roles,岗位与职务,published
-Live Animals Handler,活体动物处理员,roles,岗位与职务,pending
-Perishables Handler,鲜活货处理员,roles,岗位与职务,pending
-Valuable Cargo Handler,贵重货物处理员,roles,岗位与职务,pending
-Air Cargo Transfer Agent,货物中转员,roles,岗位与职务,pending
-GSA Cargo Manager,总代理货运经理,roles,岗位与职务,pending
-Airline Cargo Coordinator,航空公司货运协调员,roles,岗位与职务,pending
-Warehouse Manager,仓库经理,roles,岗位与职务,pending
-Warehouse Supervisor,仓库主管,roles,岗位与职务,pending
-Warehouse Operator,仓管员,roles,岗位与职务,pending
-Inventory Clerk,库存管理员,roles,岗位与职务,pending
-Inventory Control Specialist,库存控制专员,roles,岗位与职务,pending
-Inventory Analyst,库存分析员,roles,岗位与职务,pending
-Receiving Clerk,收货员,roles,岗位与职务,pending
-Shipping and Receiving Clerk,收发货员,roles,岗位与职务,pending
-Outbound Clerk,出库员,roles,岗位与职务,pending
-Picking Operator,拣货员,roles,岗位与职务,pending
-Packing Operator,打包员,roles,岗位与职务,pending
-Palletizing Operator,码盘员,roles,岗位与职务,pending
-Put-away Operator,上架员,roles,岗位与职务,pending
-Cycle Counter,循环盘点员,roles,岗位与职务,pending
-Stocktake Supervisor,盘点主管,roles,岗位与职务,pending
-Forklift Operator,叉车司机,roles,岗位与职务,pending
-Warehouse Systems Specialist,WMS专员,roles,岗位与职务,pending
-Slotting Specialist,货位规划专员,roles,岗位与职务,pending
-Returns Processing Clerk,退货处理员,roles,岗位与职务,pending
-Value-added Services Specialist,增值服务专员,roles,岗位与职务,pending
-Distribution Center Manager,配送中心经理,roles,岗位与职务,pending
-Distribution Supervisor,配送主管,roles,岗位与职务,pending
-Cross-docking Coordinator,越库协调员,roles,岗位与职务,pending
-Cold Storage Manager,冷库经理,roles,岗位与职务,pending
-Cold Chain Specialist,冷链专员,roles,岗位与职务,pending
-Cold Chain Operator,冷链操作员,roles,岗位与职务,pending
-Bonded Warehouse Keeper,保税仓保管员,roles,岗位与职务,pending
-Warehouse Safety Officer,仓库安全员,roles,岗位与职务,pending
-Warehouse Operations Director,仓储运营总监,roles,岗位与职务,pending
-Fulfillment Center Manager,履约中心经理,roles,岗位与职务,pending
-Fulfillment Center Supervisor,履约中心主管,roles,岗位与职务,pending
-Customs Declarant,报关代理人,roles,岗位与职务,pending
-Customs Clearance Specialist,清关专员,roles,岗位与职务,pending
-Customs Supervisor,报关主管,roles,岗位与职务,pending
-Customs Manager,报关经理,roles,岗位与职务,pending
-Customs Entry Writer,报关单编制员,roles,岗位与职务,pending
-Declaration Clerk,申报员,roles,岗位与职务,pending
-Commodity Classification Specialist,商品归类专员,roles,岗位与职务,pending
-HS Code Classifier,税则归类员,roles,岗位与职务,pending
-Customs Valuation Specialist,关税估价专员,roles,岗位与职务,pending
-Duty Accounting Clerk,关税核算员,roles,岗位与职务,pending
-Inspection and Quarantine Declarant,报检员,roles,岗位与职务,pending
-Quarantine Declaration Officer,检疫申报员,roles,岗位与职务,pending
-CIQ Liaison Officer,检验检疫联络员,roles,岗位与职务,pending
-Commodity Inspector,商检员,roles,岗位与职务,pending
-Customs Inspector,海关查验员,roles,岗位与职务,pending
-Customs Officer,海关关员,roles,岗位与职务,pending
-Animal and Plant Quarantine Inspector,动植物检疫员,roles,岗位与职务,pending
-Supervised Area Custodian,海关监管仓管理员,roles,岗位与职务,pending
-Bonded Logistics Specialist,保税物流专员,roles,岗位与职务,pending
-Processing Trade Specialist,加工贸易专员,roles,岗位与职务,pending
-AEO Certification Specialist,AEO认证专员,roles,岗位与职务,pending
-Terminal Operations Manager,码头运营经理,roles,岗位与职务,pending
-Terminal Supervisor,码头主管,roles,岗位与职务,pending
-Terminal Operator,码头操作员,roles,岗位与职务,pending
-Terminal Planner,码头计划员,roles,岗位与职务,pending
-Berth Planner,泊位计划员,roles,岗位与职务,pending
-Yard Planner,堆场计划员,roles,岗位与职务,pending
-Gate Clerk,闸口员,roles,岗位与职务,pending
-Crane Operator,桥吊司机,roles,岗位与职务,pending
-RTG Operator,轮胎吊司机,roles,岗位与职务,pending
-RMG Operator,轨道吊司机,roles,岗位与职务,pending
-Reach Stacker Operator,正面吊司机,roles,岗位与职务,pending
-Empty Container Handler Operator,空箱堆高机司机,roles,岗位与职务,pending
-Yard Jockey,码头拖车司机,roles,岗位与职务,pending
-Hatch Foreman,舱口领班,roles,岗位与职务,pending
-Lashing Worker,绑扎工,roles,岗位与职务,pending
-Line Handler,带缆工,roles,岗位与职务,pending
-Container Repairman,集装箱修箱工,roles,岗位与职务,pending
-Container Washing Worker,洗箱工,roles,岗位与职务,pending
-CFS Supervisor,集装箱货运站主管,roles,岗位与职务,pending
-CFS Keeper,集装箱货运站保管员,roles,岗位与职务,pending
-Container Yard Supervisor,集装箱堆场主管,roles,岗位与职务,pending
-CY Keeper,集装箱堆场保管员,roles,岗位与职务,pending
-Transportation Manager,运输经理,roles,岗位与职务,pending
-Transportation Supervisor,运输主管,roles,岗位与职务,pending
-Transportation Coordinator,运输协调员,roles,岗位与职务,pending
-Fleet Dispatcher,车队调度员,roles,岗位与职务,pending
-Fleet Coordinator,车队协调员,roles,岗位与职务,pending
-Route Planner,线路规划员,roles,岗位与职务,pending
-Carrier Relations Manager,承运商关系经理,roles,岗位与职务,pending
-Truck Driver,卡车司机,roles,岗位与职务,pending
-Delivery Driver,配送司机,roles,岗位与职务,pending
-Drayage Driver,短驳司机,roles,岗位与职务,pending
-Heavy Haul Driver,大件运输司机,roles,岗位与职务,pending
-Escort Vehicle Driver,护送车司机,roles,岗位与职务,pending
-Fleet Maintenance Manager,车队维修经理,roles,岗位与职务,pending
-Vehicle Maintenance Technician,车辆维修技师,roles,岗位与职务,pending
-Fleet Safety Manager,车队安全经理,roles,岗位与职务,pending
-Locomotive Engineer,火车司机,roles,岗位与职务,pending
-Freight Train Conductor,货运列车车长,roles,岗位与职务,pending
-Shunting Worker,调车员,roles,岗位与职务,pending
+Live Animals Handler,活体动物处理员,roles,岗位与职务,published
+Perishables Handler,鲜活货处理员,roles,岗位与职务,published
+Valuable Cargo Handler,贵重货物处理员,roles,岗位与职务,published
+Air Cargo Transfer Agent,货物中转员,roles,岗位与职务,published
+GSA Cargo Manager,总代理货运经理,roles,岗位与职务,published
+Airline Cargo Coordinator,航空公司货运协调员,roles,岗位与职务,published
+Warehouse Manager,仓库经理,roles,岗位与职务,published
+Warehouse Supervisor,仓库主管,roles,岗位与职务,published
+Warehouse Operator,仓管员,roles,岗位与职务,published
+Inventory Clerk,库存管理员,roles,岗位与职务,published
+Inventory Control Specialist,库存控制专员,roles,岗位与职务,published
+Inventory Analyst,库存分析员,roles,岗位与职务,published
+Receiving Clerk,收货员,roles,岗位与职务,published
+Shipping and Receiving Clerk,收发货员,roles,岗位与职务,published
+Outbound Clerk,出库员,roles,岗位与职务,published
+Picking Operator,拣货员,roles,岗位与职务,published
+Packing Operator,打包员,roles,岗位与职务,published
+Palletizing Operator,码盘员,roles,岗位与职务,published
+Put-away Operator,上架员,roles,岗位与职务,published
+Cycle Counter,循环盘点员,roles,岗位与职务,published
+Stocktake Supervisor,盘点主管,roles,岗位与职务,published
+Forklift Operator,叉车司机,roles,岗位与职务,published
+Warehouse Systems Specialist,WMS专员,roles,岗位与职务,published
+Slotting Specialist,货位规划专员,roles,岗位与职务,published
+Returns Processing Clerk,退货处理员,roles,岗位与职务,published
+Value-added Services Specialist,增值服务专员,roles,岗位与职务,published
+Distribution Center Manager,配送中心经理,roles,岗位与职务,published
+Distribution Supervisor,配送主管,roles,岗位与职务,published
+Cross-docking Coordinator,越库协调员,roles,岗位与职务,published
+Cold Storage Manager,冷库经理,roles,岗位与职务,published
+Cold Chain Specialist,冷链专员,roles,岗位与职务,published
+Cold Chain Operator,冷链操作员,roles,岗位与职务,published
+Bonded Warehouse Keeper,保税仓保管员,roles,岗位与职务,published
+Warehouse Safety Officer,仓库安全员,roles,岗位与职务,published
+Warehouse Operations Director,仓储运营总监,roles,岗位与职务,published
+Fulfillment Center Manager,履约中心经理,roles,岗位与职务,published
+Fulfillment Center Supervisor,履约中心主管,roles,岗位与职务,published
+Customs Declarant,报关代理人,roles,岗位与职务,published
+Customs Clearance Specialist,清关专员,roles,岗位与职务,published
+Customs Supervisor,报关主管,roles,岗位与职务,published
+Customs Manager,报关经理,roles,岗位与职务,published
+Customs Entry Writer,报关单编制员,roles,岗位与职务,published
+Declaration Clerk,申报员,roles,岗位与职务,published
+Commodity Classification Specialist,商品归类专员,roles,岗位与职务,published
+HS Code Classifier,税则归类员,roles,岗位与职务,published
+Customs Valuation Specialist,关税估价专员,roles,岗位与职务,published
+Duty Accounting Clerk,关税核算员,roles,岗位与职务,published
+Inspection and Quarantine Declarant,报检员,roles,岗位与职务,published
+Quarantine Declaration Officer,检疫申报员,roles,岗位与职务,published
+CIQ Liaison Officer,检验检疫联络员,roles,岗位与职务,published
+Commodity Inspector,商检员,roles,岗位与职务,published
+Customs Inspector,海关查验员,roles,岗位与职务,published
+Customs Officer,海关关员,roles,岗位与职务,published
+Animal and Plant Quarantine Inspector,动植物检疫员,roles,岗位与职务,published
+Supervised Area Custodian,海关监管仓管理员,roles,岗位与职务,published
+Bonded Logistics Specialist,保税物流专员,roles,岗位与职务,published
+Processing Trade Specialist,加工贸易专员,roles,岗位与职务,published
+AEO Certification Specialist,AEO认证专员,roles,岗位与职务,published
+Terminal Operations Manager,码头运营经理,roles,岗位与职务,published
+Terminal Supervisor,码头主管,roles,岗位与职务,published
+Terminal Operator,码头操作员,roles,岗位与职务,published
+Terminal Planner,码头计划员,roles,岗位与职务,published
+Berth Planner,泊位计划员,roles,岗位与职务,published
+Yard Planner,堆场计划员,roles,岗位与职务,published
+Gate Clerk,闸口员,roles,岗位与职务,published
+Crane Operator,桥吊司机,roles,岗位与职务,published
+RTG Operator,轮胎吊司机,roles,岗位与职务,published
+RMG Operator,轨道吊司机,roles,岗位与职务,published
+Reach Stacker Operator,正面吊司机,roles,岗位与职务,published
+Empty Container Handler Operator,空箱堆高机司机,roles,岗位与职务,published
+Yard Jockey,码头拖车司机,roles,岗位与职务,published
+Hatch Foreman,舱口领班,roles,岗位与职务,published
+Lashing Worker,绑扎工,roles,岗位与职务,published
+Line Handler,带缆工,roles,岗位与职务,published
+Container Repairman,集装箱修箱工,roles,岗位与职务,published
+Container Washing Worker,洗箱工,roles,岗位与职务,published
+CFS Supervisor,集装箱货运站主管,roles,岗位与职务,published
+CFS Keeper,集装箱货运站保管员,roles,岗位与职务,published
+Container Yard Supervisor,集装箱堆场主管,roles,岗位与职务,published
+CY Keeper,集装箱堆场保管员,roles,岗位与职务,published
+Transportation Manager,运输经理,roles,岗位与职务,published
+Transportation Supervisor,运输主管,roles,岗位与职务,published
+Transportation Coordinator,运输协调员,roles,岗位与职务,published
+Fleet Dispatcher,车队调度员,roles,岗位与职务,published
+Fleet Coordinator,车队协调员,roles,岗位与职务,published
+Route Planner,线路规划员,roles,岗位与职务,published
+Carrier Relations Manager,承运商关系经理,roles,岗位与职务,published
+Truck Driver,卡车司机,roles,岗位与职务,published
+Delivery Driver,配送司机,roles,岗位与职务,published
+Drayage Driver,短驳司机,roles,岗位与职务,published
+Heavy Haul Driver,大件运输司机,roles,岗位与职务,published
+Escort Vehicle Driver,护送车司机,roles,岗位与职务,published
+Fleet Maintenance Manager,车队维修经理,roles,岗位与职务,published
+Vehicle Maintenance Technician,车辆维修技师,roles,岗位与职务,published
+Fleet Safety Manager,车队安全经理,roles,岗位与职务,published
+Locomotive Engineer,火车司机,roles,岗位与职务,published
+Freight Train Conductor,货运列车车长,roles,岗位与职务,published
+Shunting Worker,调车员,roles,岗位与职务,published
 Rail Freight Operator,铁路货运操作员,roles,岗位与职务,pending
 Rail Container Coordinator,铁路集装箱协调员,roles,岗位与职务,pending
 China Railway Express Operator,中欧班列操作员,roles,岗位与职务,pending
