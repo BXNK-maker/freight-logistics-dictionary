@@ -1,7 +1,7 @@
 ---
 title: "LCL Coordinator"
 linkTitle: "拼箱协调员"
-date: 2026-12-17
+date: 2026-12-18
 type: docs
 subcategory: "岗位与职务"
 ---
@@ -10,34 +10,35 @@ subcategory: "岗位与职务"
 
 ## 定义
 
-LCL Coordinator（拼箱协调员）是国际货运代理或无船承运人（NVOCC）企业中，专门负责拼箱（Less than Container Load）货物操作与流程衔接的核心岗位。该职位负责统筹协调拼箱货物的订舱、截单、仓库装箱、报关及目的港拆箱等全流程事务，是确保多票散货顺利拼入同一个集装箱的关键纽带。
+LCL Coordinator（拼箱协调员）是国际货运代理或无船承运人（NVOCC）中，专门负责拼箱（Less than Container Load）货物操作与跨部门衔接的关键岗位。该岗位主要统筹拼箱货物的订舱、截单、仓库拼装、报关及目的港拆箱分拨的全流程，确保多票不同发货人的散货顺利装入同一个集装箱。
 
 ## 详细说明
 
-- 使用场景：主要应用于海运拼箱出口业务，连接发货人、订舱代理、拼箱仓库、船公司以及目的港拼箱代理。
-- 关键规则或数字：需严格把控截关时间（Closing Time）和截单时间（SI Cut-off），拼箱货物的体积（CBM）与毛重（KGS）比例通常按1CBM = 1000KGS折算计费吨（W/M）。
-- 实务注意事项：必须仔细核对各票货物的品名、唛头和实际尺寸，防止因数据错误导致海关查验或目的港无法清关；同时需合理安排不同货物的舱内配载，避免危险品与普通货物混装或重货压轻货。
+- 使用场景：广泛应用于海运拼箱出口和进口业务中，当多票单重较轻、体积较小的货物需要合并装载到一个集装箱时，该岗位负责全盘调度。
+- 关键规则或数字：需严格把控仓库的拼箱截货时间（Closing Time / CY Cut-off）与 VGM（核实重量）截止时间；同时需仔细核对各票货物的 CBM（立方米）和毛重，确保配载积载（Stowage）符合安全及海关监管要求。
+- 实务注意事项：必须密切关注不同货物的性质是否冲突（如危险品与普货不得混装），并与拼箱仓库、车队、报关行及海外代理保持高效沟通，避免因某一方延误导致整个集装箱无法按时上船（Roll Over）。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 拼箱协调员 | LCL Coordinator |
-| 装箱单 | Stuffing Plan / Tally Sheet |
-| 拼箱货栈 / 监管仓库 | CFS (Container Freight Station) |
-| 拼箱集拼服务 | Consolidation Service |
+| 拼箱货 / 散货 | LCL Cargo / Loose Cargo |
+| 拼箱集散仓库 | CFS (Container Freight Station) |
+| 拼箱截单时间 | LCL SI Cut-off |
+| 拼箱拼装确认 | LCL Tally / Loading Confirmation |
 
 ## 相关术语
 
-- CFS / CFS (集装箱货运站)
-- Master Bill of Lading (主提单)
-- House Bill of Lading (分提单)
-- W/M (重量/尺码选择性收费)
+- `CFS (Container Freight Station)`
+- `FCL (Full Container Load)`
+- `Master Bill of Lading (MBL)`
+- `House Bill of Lading (HBL)`
+- `CBM (Cubic Meter)`
 
 ## 常见误区
 
-- 认为拼箱协调员只是简单的单证员，忽视了其在仓库装箱现场和船期统筹中的核心调度作用。
-- 混淆了拼箱（LCL）与整箱（FCL）的操作逻辑，误以为拼箱货不需要关注与其他货物的相容性配载。
+- 认为拼箱协调员只是简单的单证员：实际上该岗位不仅处理文件，还需协调物理仓库的装箱顺序和空间利用率，兼具操作与调度职
 
 ---
 

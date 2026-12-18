@@ -1,7 +1,7 @@
 ---
 title: "Operations Supervisor"
 linkTitle: "操作主管"
-date: 2026-12-17
+date: 2026-12-18
 type: docs
 subcategory: "岗位与职务"
 ---
@@ -9,12 +9,12 @@ subcategory: "岗位与职务"
 > 📖 分类：**企业与角色** / 岗位与职务　｜　Operations Supervisor = 操作主管
 
 ## 定义
-操作主管（Operations Supervisor）是货运代理和物流企业中负责监督日常货物运输与单证处理的核心基层管理岗位。该职位主要统筹调度海运、空运或陆运的操作流程，确保各环节紧密衔接并符合标准作业程序（SOP）。
+操作主管（Operations Supervisor）是指在货运代理或物流企业中，负责监督、指导和管理日常货运操作团队的中层管理人员。该岗位主要确保海、陆、空运及仓储等业务环节高效、准确地运转，是连接基层操作员与高层管理者的核心纽带。
 
 ## 详细说明
-- 使用场景：广泛应用于货代公司、第三方物流（3PL）企业以及跨境电商仓储物流中心，用于处理日常订舱、报关、提单确认及异常处理。
-- 关键规则或数字：通常需管理 5 至 15 人的操作团队；处理海运 FCL/LCL 或空运货件时，需确保舱位确认到货物离港的节点达成率达到 98% 以上。
-- 实务注意事项：须密切关注船公司/航空公司截单时间（SI Cut-off）和 VGM 截止时间，避免产生超期滞箱费（Demurrage & Detention）或舱位甩柜；同时需妥善处理客户投诉与突发异常。
+- 使用场景：广泛应用于传统货代公司、第三方物流（3PL）企业、船公司及跨境电商物流中心的日常运营管理中。
+- 关键规则或数字：通常需管理 5 至 15 人的操作团队；处理异常情况的响应时间一般要求在 30 分钟内；需确保单证准确率达到 99% 以上，以避免海关查验或目的港清关延误。
+- 实务注意事项：需密切关注航运市场班轮准班率、船期变动及目的港最新政策；要做好跨部门协作，协调操作部与销售、客服、财务及车队的关系；定期对团队进行系统培训，防范操作失误带来的财务风险。
 
 ## 中英对照
 
@@ -22,18 +22,19 @@ subcategory: "岗位与职务"
 | :--- | :--- |
 | 操作主管 | Operations Supervisor |
 | 订舱确认 | Booking Confirmation |
-| 标准作业程序 | Standard Operating Procedure (SOP) |
-| 异常处理 | Exception Handling |
+| 单证制作 | Documentation / Bill of Lading Processing |
+| 异常处理 | Exception Handling / Incident Management |
+| 操作流程 | Standard Operating Procedure (SOP) |
 
 ## 相关术语
-- `Operations Clerk（操作员）`
-- `Customer Service Supervisor（客服主管）`
-- `Documentation Manager（单证经理）`
-- `Freight Forwarder（货运代理）`
+- Operations Manager（操作经理）
+- Customer Service Representative（客服代表）
+- Standard Operating Procedure（标准作业程序）
+- Bill of Lading（提单）
 
 ## 常见误区
-- 认为操作主管只负责录入单据，忽视了其在团队调度、成本控制和风险预警中的管理职能。
-- 混淆了操作主管与销售人员（Sales）的职责边界，误以为操作主管需要直接参与客户开发与报价谈判。
+- 认为操作主管只是资深的操作员，主要工作仍是录单和订舱，忽视了团队管理、流程优化和风险管控的核心职责。
+- 遇到舱位紧张或货物滞留等突发情况时，习惯亲自替代员工处理所有细节，而缺乏建立标准化应对机制和授权员工解决问题的能力。
 
 ---
 

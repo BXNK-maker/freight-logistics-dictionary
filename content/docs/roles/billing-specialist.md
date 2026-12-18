@@ -1,7 +1,7 @@
 ---
 title: "Billing Specialist"
 linkTitle: "账单专员"
-date: 2026-12-17
+date: 2026-12-18
 type: docs
 subcategory: "岗位与职务"
 ---
@@ -9,32 +9,41 @@ subcategory: "岗位与职务"
 > 📖 分类：**企业与角色** / 岗位与职务　｜　Billing Specialist = 账单专员
 
 ## 定义
-Billing Specialist（账单专员）是国际货运代理和物流企业中负责财务结算与单证审核的核心岗位。该岗位主要依据操作记录、运价协议和实际费用账单，制作并向客户或海外代理发送结算账单，确保物流供应链各环节的费用准确无误。
+
+Billing Specialist（账单专员）是国际货运代理和物流企业中负责财务结算与单证核对的核心岗位。他们主要负责根据操作记录、运价协议和费用确认单，向客户或海外代理开具准确的账单，并处理相关的应收应付账务。
+
 
 ## 详细说明
-- 使用场景：广泛应用于货代公司、船公司、航空公司及第三方物流企业的财务或操作部门，通常在货物出运后、成本确认时及月度结账期频繁介入。
-- 关键规则与要求：需严格核对运费（Freight）、附加费（Surcharges）及当地杂费（Local Charges），确保账单金额与报价单（Quotation）及供应商成本一致；遵循账期管理规定，通常需在发票开具后 30 至 60 天内跟进回款。
-- 实务注意事项：账单制作必须及时且准确，避免因小数点错误、漏计杂费或开票延迟导致客户拒付或延误清关；同时需妥善处理客户对账单的异议，与操作和销售部门紧密沟通以快速核销差错。
+
+- 使用场景：广泛应用于海运、空运、陆运及仓储等各类货代公司的财务或商务部门，通常在货物装运、签发提单或费用发生后介入。
+- 关键规则与数字：账单准确率要求极高，通常KPI要求差错率低于1%；需严格遵循信用期（如账期30天）和授信额度（Credit Limit）管理；必须在财务系统（如ERP、SAP或专用货代软件）中完成过账。
+- 实务注意事项：必须做到“三单核对”（即Cost Sheet成本单、Charge Notice费用确认单与实际账单一致）；对于海运费、港杂费等杂项费用，要注意币种换算与汇率损耗；若涉及第三方代理，需仔细核对D/A（Debit Note）与C/M（Credit Note）。
+
 
 ## 中英对照
+
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 账单专员 | Billing Specialist |
-| 运费发票 | Freight Invoice |
-| 账目核对 | Statement Reconciliation |
+| 费用确认单 | Charge Confirmation / Fee Confirmation |
 | 应收账款 | Accounts Receivable (AR) |
-| 本地杂费 | Local Charges |
+| 借项通知单 | Debit Note (D/N) |
+| 贷项通知单 | Credit Note (C/N) |
+
 
 ## 相关术语
-- `Accounts Receivable Clerk（应收账款专员）`
-- `Debit Note（借项通知单）`
-- `Credit Note（贷项通知单）`
-- `Freight Forwarding Invoice（货代发票）`
-- `Cost and Revenue Recognition（成本与收入确认）`
+
+- Accounts Receivable (AR)（应收账款）
+- Debit Note (D/N)（借项通知单）
+- Credit Control (CC)（信用控制）
+- Freight Forwarding (FF)（货运代理）
+- Statement of Account (SOA)（对账单）
+
 
 ## 常见误区
-- 认为账单专员只是简单的“录入数据”，忽视了其需要具备极强的航运条款理解能力和风险把控意识。
-- 混淆发票（Invoice）与账单（Billing Statement），在实际操作中，账单通常用于对账确认，而发票具有严格的税务和法律效力。
+
+- 认为账单专员只是简单的“录入员”，忽视了其对运价协议和合同条款的审核责任。
+- 混淆Debit Note（借项通知单）与Invoice（正式发票）的法律及税务效力。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Sales Director"
 linkTitle: "销售总监"
-date: 2026-12-17
+date: 2026-12-18
 type: docs
 subcategory: "岗位与职务"
 ---
@@ -9,41 +9,30 @@ subcategory: "岗位与职务"
 > 📖 分类：**企业与角色** / 岗位与职务　｜　Sales Director = 销售总监
 
 ## 定义
-
-Sales Director（销售总监）是国际货运代理和物流企业中负责领导销售团队、制定并执行商业拓展战略的高级管理岗位。该职位的主要职责是通过获取新客户、维护大客户关系以及优化销售流程，来达成公司的整体营业额与利润目标。
-
+Sales Director（销售总监）是国际货运代理与物流企业中负责领导销售团队、制定并执行业务增长战略的高级管理人员。该岗位直接向总经理或CEO汇报，是连接公司运营与广大货主、外贸企业的重要桥梁。
 
 ## 详细说明
-
-- 使用场景：主要出现在国际货代公司、船公司、航空公司及第三方物流（3PL）企业中，通常向总经理或CEO汇报，统筹管理全公司或特定大区的销售与市场团队。
-- 关键规则或数字：在国际物流行业中，销售总监的核心考核指标（KPI）通常包括年度营业收入（Revenue）、毛利润（Gross Profit）、新客户开发数量以及客户留存率，部分企业的销售总监还需直接参与并把控年货运量达到数千TEU或数百吨的大型标标案（Tender）。
-- 实务注意事项：优秀的国际物流销售总监不仅需要精通海运、空运及供应链管理等专业知识，还要敏锐洞察全球贸易政策、运价波动及海外代理网络资源，以确保销售团队在复杂的市场竞争中制定出既有利润空间又具价格竞争力的方案。
-
+- 使用场景：主要出现在跨国货代公司、大型船公司、合同物流企业及综合供应链服务商中，负责开发维护大客户（KA）及拓展全球市场代理网络。
+- 关键规则与数字：通常需带领一个包含大客户经理（KAM）、销售代表（Sales Rep）及客服销售的团队，年销售指标（KPI）往往以千万甚至上亿美元计，重点考核毛利（GP）达成率、新客户转化率及应收账款（AR）回款周期。
+- 实务注意事项：在国际物流市场剧烈波动（如海运费暴涨暴跌、舱位紧张）时，销售总监需跨部门协调运力资源，平衡客户签约长期价与即期市场（Spot）价格，防范长期欠款和信用风险。
 
 ## 中英对照
-
-| 中文表达 | 英文表达 |
+| 英文表达 | 中文翻译 |
 | :--- | :--- |
-| 销售总监 | Sales Director |
-| 商务副总裁 | VP of Commercial |
-| 业务拓展经理 | Business Development Manager (BDM) |
-| 大客户经理 | Key Account Manager (KAM) |
-| 销售总监办公室 | Sales Director's Office |
-
+| Global Key Account | 全球重点客户 |
+| Gross Profit Target | 毛利目标 |
+| Sales Pipeline | 销售漏斗/销售线索储备 |
+| Customer Retention Rate | 客户留存率 |
 
 ## 相关术语
-
-- `Business Development Manager (BDM)（业务发展经理）`
-- `Key Account Manager (KAM)（大客户经理）`
-- `Freight Forwarding (国际货运代理）`
-- `Tender / Request for Quotation (RFQ)（招投标 / 报价请求）`
-- `Gross Profit (毛利润）`
-
+- `Key Account Manager（大客户经理）`
+- `Business Development Manager（业务拓展经理）`
+- `Commercial Manager（商务经理）`
+- `Freight Forwarding Agent（货运代理）`
 
 ## 常见误区
-
-- 误区一：认为销售总监只是“超级大销售”，不需要懂操作和客服。实际上，国际物流涉及复杂的航线、目的港清关及供应链条款，销售总监必须具备深厚的行业专业知识，才能为客户量身定制可行性方案。
-- 误区二：将销售总监等同于商务副总裁（VP of Commercial）。在大型跨国物流企业中，VP通常统管市场、销售、产品等多
+- 认为销售总监只管拉客户：实际上，现代物流销售总监更侧重于供应链方案设计、投标管理（RFP/RFQ）及利润率把控，而非单纯的跑业务。
+- 混淆 Sales Director 与 Commercial Director：后者（商务总监）的职责范围通常更广，除销售外，还涵盖定价（Pricing）、产品开发和市场营销等职能。
 
 ---
 

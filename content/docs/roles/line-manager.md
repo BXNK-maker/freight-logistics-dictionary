@@ -1,7 +1,7 @@
 ---
 title: "Line Manager"
 linkTitle: "航线经理"
-date: 2026-12-17
+date: 2026-12-18
 type: docs
 subcategory: "岗位与职务"
 ---
@@ -9,6 +9,8 @@ subcategory: "岗位与职务"
 > 📖 分类：**企业与角色** / 岗位与职务　｜　Line Manager = 航线经理
 
 ## 定义
+
+航线经理（Line Manager）是指在船公司或大型货代企业中，负责特定航线（如远东至欧洲、跨太平洋航线等）整体运营、运价策略、舱位规划及利润指标的核心管理人员。该岗位连接着船
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "B/L Issuing Clerk"
 linkTitle: "提单签发员"
-date: 2026-12-17
+date: 2026-12-18
 type: docs
 subcategory: "岗位与职务"
 ---
@@ -9,33 +9,31 @@ subcategory: "岗位与职务"
 > 📖 分类：**企业与角色** / 岗位与职务　｜　B/L Issuing Clerk = 提单签发员
 
 ## 定义
-提单签发员（英文：B/L Issuing Clerk）是指在货运代理或船公司中，负责审核、制作并签发提单（Bill of Lading, B/L）的专业操作人员。该岗位是连接货主、海关与承运人的关键枢纽，直接影响货物的物权控制与后续清关。
+提单签发员（B/L Issuing Clerk）是货运代理或船公司中负责审核、制作和签发提单（Bill of Lading）的专业操作人员。该岗位是连接前台业务、船公司与客户的关键桥梁，直接关系到货物的所有权转移和货款结算安全。
 
 ## 详细说明
-- 使用场景：主要出现在货运代理公司（Forwarder）的客服或操作部门，以及船公司（Carrier）的单证中心，通常在船舶开航（Sailing）后至目的港提货前的单证流转阶段。
-- 关键规则与数字：签发提单必须严格依据托运人的托运单（Shipping Instruction, S/I）及船长或大副签收的场站收据（D/R）；通常要求在开航后 3-5 个工作日内完成正本提单的签发；涉及电放（Telegraphic Release）或区块链提单时，需严格遵循公司财务与风控审核流程。
-- 实务注意事项：必须核对货描、件毛体、目的港等关键信息与实际装运情况完全一致；严格把控“正本提单（Original B/L）”的发放对象，防止无单放货风险；注意掌握不同船公司的单证截单时间（SI Cut-off）。
+- 使用场景：主要在货物装船完毕、数据核对无误后，由该岗位根据补料（SI）和船公司批复出具正本或电放提单。
+- 关键规则或数字：提单签发必须遵循“货物已装船”或“已收货待运”的事实，且内容须与信用证（L/C）条款或买卖合同严格一致，通常需在船开后3-5个工作日内完成签发。
+- 实务注意事项：签发前必须仔细核对托运人（Shipper）、收货人（Consignee）、品名、件毛体等核心要素；严格控制放货风险，未经财务或客服确认，不得擅自签发正本或办理电放。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
 | 提单签发员 | B/L Issuing Clerk |
-| 提单草稿 | B/L Draft |
-| 正本提单 | Original B/L |
-| 电放提单 | Telex Release B/L |
-| 批注提单 | Claused B/L |
+| 提单确认件 | Draft B/L / B/L Copy |
+| 船公司签发 | Carrier's Issuance |
+| 电放保函 | Letter of Indemnity for Telex Release (LOI) |
 
 ## 相关术语
-- Bill of Lading（提单）
-- Shipping Instruction（托运单）
-- Telex Release（电放）
-- Freight Collect（运费到付）
-- Letter of Indemnity（保函）
+- `Bill of Lading (B/L)（提单）`
+- `Shipping Instructions (SI)（托运单/补料）`
+- `Telex Release（电放）`
+- `Sea Waybill（海运单）`
 
 ## 常见误区
-- 误区一：认为签发员只是负责打印文件的文员，忽略了其需要承担的物权审核和法律风险把控责任。
-- 误区二：认为只要船开就能随意修改提单内容，忽视了修改提单可能带来的高额改单费及海关违规风险。
+- 认为提单签发只是简单的打印工作，忽略了其作为物权凭证的法律风险。
+- 习惯性直接照搬客户提供的补料制作提单，未与舱单（Manifest）和实际装箱单进行交叉核对。
 
 ---
 
