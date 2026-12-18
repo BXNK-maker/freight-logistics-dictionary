@@ -18627,106 +18627,106 @@ Fleet Safety Manager,车队安全经理,roles,岗位与职务,published
 Locomotive Engineer,火车司机,roles,岗位与职务,published
 Freight Train Conductor,货运列车车长,roles,岗位与职务,published
 Shunting Worker,调车员,roles,岗位与职务,published
-Rail Freight Operator,铁路货运操作员,roles,岗位与职务,pending
-Rail Container Coordinator,铁路集装箱协调员,roles,岗位与职务,pending
-China Railway Express Operator,中欧班列操作员,roles,岗位与职务,pending
-Freight Yard Master,货场调度长,roles,岗位与职务,pending
-Logistics Director,物流总监,roles,岗位与职务,pending
-Logistics Manager,物流经理,roles,岗位与职务,pending
-Logistics Supervisor,物流主管,roles,岗位与职务,pending
-Logistics Coordinator,物流协调员,roles,岗位与职务,pending
-Logistics Specialist,物流专员,roles,岗位与职务,pending
-Logistics Engineer,物流工程师,roles,岗位与职务,pending
-Logistics Analyst,物流分析师,roles,岗位与职务,pending
-Supply Chain Director,供应链总监,roles,岗位与职务,pending
-Supply Chain Manager,供应链经理,roles,岗位与职务,pending
-Supply Chain Analyst,供应链分析员,roles,岗位与职务,pending
-Supply Chain Planner,供应链计划员,roles,岗位与职务,pending
-Demand Planner,需求计划员,roles,岗位与职务,pending
-Material Planner,物料计划员,roles,岗位与职务,pending
-Production Planner,生产计划员,roles,岗位与职务,pending
-Procurement Specialist,采购专员,roles,岗位与职务,pending
-Procurement Manager,采购经理,roles,岗位与职务,pending
-Freight Procurement Manager,运力采购经理,roles,岗位与职务,pending
-Distribution Manager,配送经理,roles,岗位与职务,pending
-Last-mile Delivery Manager,末端配送经理,roles,岗位与职务,pending
-Intermodal Coordinator,多式联运协调员,roles,岗位与职务,pending
-Intermodal Operations Specialist,多式联运操作专员,roles,岗位与职务,pending
-Project Cargo Manager,项目货经理,roles,岗位与职务,pending
-Project Logistics Specialist,项目物流专员,roles,岗位与职务,pending
-Breakbulk Coordinator,件杂货协调员,roles,岗位与职务,pending
-Bulk Cargo Operator,散货操作员,roles,岗位与职务,pending
-Tank Container Operator,罐箱操作员,roles,岗位与职务,pending
-ISO Tank Coordinator,罐箱协调员,roles,岗位与职务,pending
-Contract Logistics Manager,合同物流经理,roles,岗位与职务,pending
-Freight Cost Analyst,运费成本分析员,roles,岗位与职务,pending
-Warehouse Network Planner,仓网规划师,roles,岗位与职务,pending
-Officer of the Watch,值班驾驶员,roles,岗位与职务,pending
-Deck Cadet,驾驶实习生,roles,岗位与职务,pending
-Helmsman,舵手,roles,岗位与职务,pending
-Carpenter,木匠,roles,岗位与职务,pending
-Oiler,机舱加油工,roles,岗位与职务,pending
-Wiper,机舱清洁工,roles,岗位与职务,pending
-Fitter,机舱钳工,roles,岗位与职务,pending
-Pumpman,泵工,roles,岗位与职务,pending
-Refrigeration Engineer,冷藏工程师,roles,岗位与职务,pending
-Radio Officer,报务员,roles,岗位与职务,pending
-GMDSS Operator,GMDSS操作员,roles,岗位与职务,pending
-Purser,事务长,roles,岗位与职务,pending
-Chief Steward,大管事,roles,岗位与职务,pending
-Chief Cook,大厨,roles,岗位与职务,pending
-Second Cook,二厨,roles,岗位与职务,pending
-Messman,船上服务员,roles,岗位与职务,pending
-Ship Safety Officer,船舶安全员,roles,岗位与职务,pending
-Pilot,引航员,roles,岗位与职务,pending
-Tugboat Engineer,拖轮轮机员,roles,岗位与职务,pending
-Ferry Captain,渡轮船长,roles,岗位与职务,pending
-Barge Master,驳船船长,roles,岗位与职务,pending
-Dredge Master,挖泥船船长,roles,岗位与职务,pending
-Tanker Master,油轮船长,roles,岗位与职务,pending
-LNG Carrier Master,LNG船船长,roles,岗位与职务,pending
-Container Ship Master,集装箱船船长,roles,岗位与职务,pending
-Bulk Carrier Master,散货船船长,roles,岗位与职务,pending
-Cruise Ship Master,邮轮船长,roles,岗位与职务,pending
-Seafarer's Certificate of Competency,船员适任证书,roles,岗位与职务,pending
-Master's Certificate of Competency,船长适任证书,roles,岗位与职务,pending
-Chief Engineer Certificate of Competency,轮机长适任证书,roles,岗位与职务,pending
-Pilot Certificate of Competency,引航员适任证书,roles,岗位与职务,pending
-Customs Declarant Qualification Certificate,报关员资格证书,roles,岗位与职务,pending
-Customs Proficiency Test Certificate,报关水平测试证书,roles,岗位与职务,pending
-Inspection and Quarantine Declarant Certificate,报检员资格证书,roles,岗位与职务,pending
-International Freight Forwarder Certificate,国际货运代理从业资格证书,roles,岗位与职务,pending
-FIATA Diploma,菲亚塔货运代理文凭,roles,岗位与职务,pending
-IATA Cargo Introductory Course Certificate,IATA货运入门课程证书,roles,岗位与职务,pending
-IATA DGR Certificate,IATA危险品运输证书,roles,岗位与职务,pending
-S&OP Maturity Model,S&OP成熟度模型,supply-chain,供应链管理与可持续,pending
-IBP,集成业务计划,supply-chain,供应链管理与可持续,pending
-Demand Planning Process,需求计划流程,supply-chain,供应链管理与可持续,pending
-Forecast Error,预测误差,supply-chain,供应链管理与可持续,pending
-MAD,平均绝对偏差,supply-chain,供应链管理与可持续,pending
-Forecast Horizon,预测期间,supply-chain,供应链管理与可持续,pending
-Demand Management,需求管理,supply-chain,供应链管理与可持续,pending
-Demand Planning Software,需求计划软件,supply-chain,供应链管理与可持续,pending
-Unconstrained Forecast,无约束预测,supply-chain,供应链管理与可持续,pending
-Constrained Forecast,有约束预测,supply-chain,供应链管理与可持续,pending
-Moving Average,移动平均法,supply-chain,供应链管理与可持续,pending
-Weighted Moving Average,加权移动平均法,supply-chain,供应链管理与可持续,pending
-Intermittent Demand,间歇性需求,supply-chain,供应链管理与可持续,pending
-Trend Analysis,趋势分析,supply-chain,供应链管理与可持续,pending
-Base Demand,基础需求,supply-chain,供应链管理与可持续,pending
-Lead Time Demand,提前期需求,supply-chain,供应链管理与可持续,pending
-Planning Time Fence,计划时间栏,supply-chain,供应链管理与可持续,pending
-Demand Time Fence,需求时间栏,supply-chain,供应链管理与可持续,pending
+Rail Freight Operator,铁路货运操作员,roles,岗位与职务,published
+Rail Container Coordinator,铁路集装箱协调员,roles,岗位与职务,published
+China Railway Express Operator,中欧班列操作员,roles,岗位与职务,published
+Freight Yard Master,货场调度长,roles,岗位与职务,published
+Logistics Director,物流总监,roles,岗位与职务,published
+Logistics Manager,物流经理,roles,岗位与职务,published
+Logistics Supervisor,物流主管,roles,岗位与职务,published
+Logistics Coordinator,物流协调员,roles,岗位与职务,published
+Logistics Specialist,物流专员,roles,岗位与职务,published
+Logistics Engineer,物流工程师,roles,岗位与职务,published
+Logistics Analyst,物流分析师,roles,岗位与职务,published
+Supply Chain Director,供应链总监,roles,岗位与职务,published
+Supply Chain Manager,供应链经理,roles,岗位与职务,published
+Supply Chain Analyst,供应链分析员,roles,岗位与职务,published
+Supply Chain Planner,供应链计划员,roles,岗位与职务,published
+Demand Planner,需求计划员,roles,岗位与职务,published
+Material Planner,物料计划员,roles,岗位与职务,published
+Production Planner,生产计划员,roles,岗位与职务,published
+Procurement Specialist,采购专员,roles,岗位与职务,published
+Procurement Manager,采购经理,roles,岗位与职务,published
+Freight Procurement Manager,运力采购经理,roles,岗位与职务,published
+Distribution Manager,配送经理,roles,岗位与职务,published
+Last-mile Delivery Manager,末端配送经理,roles,岗位与职务,published
+Intermodal Coordinator,多式联运协调员,roles,岗位与职务,published
+Intermodal Operations Specialist,多式联运操作专员,roles,岗位与职务,published
+Project Cargo Manager,项目货经理,roles,岗位与职务,published
+Project Logistics Specialist,项目物流专员,roles,岗位与职务,published
+Breakbulk Coordinator,件杂货协调员,roles,岗位与职务,published
+Bulk Cargo Operator,散货操作员,roles,岗位与职务,published
+Tank Container Operator,罐箱操作员,roles,岗位与职务,published
+ISO Tank Coordinator,罐箱协调员,roles,岗位与职务,published
+Contract Logistics Manager,合同物流经理,roles,岗位与职务,published
+Freight Cost Analyst,运费成本分析员,roles,岗位与职务,published
+Warehouse Network Planner,仓网规划师,roles,岗位与职务,published
+Officer of the Watch,值班驾驶员,roles,岗位与职务,published
+Deck Cadet,驾驶实习生,roles,岗位与职务,published
+Helmsman,舵手,roles,岗位与职务,published
+Carpenter,木匠,roles,岗位与职务,published
+Oiler,机舱加油工,roles,岗位与职务,published
+Wiper,机舱清洁工,roles,岗位与职务,published
+Fitter,机舱钳工,roles,岗位与职务,published
+Pumpman,泵工,roles,岗位与职务,published
+Refrigeration Engineer,冷藏工程师,roles,岗位与职务,published
+Radio Officer,报务员,roles,岗位与职务,published
+GMDSS Operator,GMDSS操作员,roles,岗位与职务,published
+Purser,事务长,roles,岗位与职务,published
+Chief Steward,大管事,roles,岗位与职务,published
+Chief Cook,大厨,roles,岗位与职务,published
+Second Cook,二厨,roles,岗位与职务,published
+Messman,船上服务员,roles,岗位与职务,published
+Ship Safety Officer,船舶安全员,roles,岗位与职务,published
+Pilot,引航员,roles,岗位与职务,published
+Tugboat Engineer,拖轮轮机员,roles,岗位与职务,published
+Ferry Captain,渡轮船长,roles,岗位与职务,published
+Barge Master,驳船船长,roles,岗位与职务,published
+Dredge Master,挖泥船船长,roles,岗位与职务,published
+Tanker Master,油轮船长,roles,岗位与职务,published
+LNG Carrier Master,LNG船船长,roles,岗位与职务,published
+Container Ship Master,集装箱船船长,roles,岗位与职务,published
+Bulk Carrier Master,散货船船长,roles,岗位与职务,published
+Cruise Ship Master,邮轮船长,roles,岗位与职务,published
+Seafarer's Certificate of Competency,船员适任证书,roles,岗位与职务,published
+Master's Certificate of Competency,船长适任证书,roles,岗位与职务,published
+Chief Engineer Certificate of Competency,轮机长适任证书,roles,岗位与职务,published
+Pilot Certificate of Competency,引航员适任证书,roles,岗位与职务,published
+Customs Declarant Qualification Certificate,报关员资格证书,roles,岗位与职务,published
+Customs Proficiency Test Certificate,报关水平测试证书,roles,岗位与职务,published
+Inspection and Quarantine Declarant Certificate,报检员资格证书,roles,岗位与职务,published
+International Freight Forwarder Certificate,国际货运代理从业资格证书,roles,岗位与职务,published
+FIATA Diploma,菲亚塔货运代理文凭,roles,岗位与职务,published
+IATA Cargo Introductory Course Certificate,IATA货运入门课程证书,roles,岗位与职务,published
+IATA DGR Certificate,IATA危险品运输证书,roles,岗位与职务,published
+S&OP Maturity Model,S&OP成熟度模型,supply-chain,供应链管理与可持续,published
+IBP,集成业务计划,supply-chain,供应链管理与可持续,published
+Demand Planning Process,需求计划流程,supply-chain,供应链管理与可持续,published
+Forecast Error,预测误差,supply-chain,供应链管理与可持续,published
+MAD,平均绝对偏差,supply-chain,供应链管理与可持续,published
+Forecast Horizon,预测期间,supply-chain,供应链管理与可持续,published
+Demand Management,需求管理,supply-chain,供应链管理与可持续,published
+Demand Planning Software,需求计划软件,supply-chain,供应链管理与可持续,published
+Unconstrained Forecast,无约束预测,supply-chain,供应链管理与可持续,published
+Constrained Forecast,有约束预测,supply-chain,供应链管理与可持续,published
+Moving Average,移动平均法,supply-chain,供应链管理与可持续,published
+Weighted Moving Average,加权移动平均法,supply-chain,供应链管理与可持续,published
+Intermittent Demand,间歇性需求,supply-chain,供应链管理与可持续,published
+Trend Analysis,趋势分析,supply-chain,供应链管理与可持续,published
+Base Demand,基础需求,supply-chain,供应链管理与可持续,published
+Lead Time Demand,提前期需求,supply-chain,供应链管理与可持续,published
+Planning Time Fence,计划时间栏,supply-chain,供应链管理与可持续,published
+Demand Time Fence,需求时间栏,supply-chain,供应链管理与可持续,published
 Pre-S&OP Meeting,S&OP预备会议,supply-chain,供应链管理与可持续,pending
-Executive S&OP Meeting,S&OP高层会议,supply-chain,供应链管理与可持续,pending
-S&OP Calendar,S&OP日历,supply-chain,供应链管理与可持续,pending
-Phase-In Product,导入期产品,supply-chain,供应链管理与可持续,pending
-Phase-Out Product,退出期产品,supply-chain,供应链管理与可持续,pending
-POS Data,销售终端数据,supply-chain,供应链管理与可持续,pending
-Master Data,主数据,supply-chain,供应链管理与可持续,pending
-New Product Introduction,新产品导入,supply-chain,供应链管理与可持续,pending
-MRO Inventory,MRO库存,supply-chain,供应链管理与可持续,pending
-Holding Cost,持有成本,supply-chain,供应链管理与可持续,pending
+Executive S&OP Meeting,S&OP高层会议,supply-chain,供应链管理与可持续,published
+S&OP Calendar,S&OP日历,supply-chain,供应链管理与可持续,published
+Phase-In Product,导入期产品,supply-chain,供应链管理与可持续,published
+Phase-Out Product,退出期产品,supply-chain,供应链管理与可持续,published
+POS Data,销售终端数据,supply-chain,供应链管理与可持续,published
+Master Data,主数据,supply-chain,供应链管理与可持续,published
+New Product Introduction,新产品导入,supply-chain,供应链管理与可持续,published
+MRO Inventory,MRO库存,supply-chain,供应链管理与可持续,published
+Holding Cost,持有成本,supply-chain,供应链管理与可持续,published
 Periodic Inventory,定期盘存,supply-chain,供应链管理与可持续,pending
 Inventory Policy,库存策略,supply-chain,供应链管理与可持续,pending
 JIC,按需冗余库存策略,supply-chain,供应链管理与可持续,pending
