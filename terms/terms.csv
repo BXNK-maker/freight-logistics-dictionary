@@ -18717,7 +18717,7 @@ Base Demand,基础需求,supply-chain,供应链管理与可持续,published
 Lead Time Demand,提前期需求,supply-chain,供应链管理与可持续,published
 Planning Time Fence,计划时间栏,supply-chain,供应链管理与可持续,published
 Demand Time Fence,需求时间栏,supply-chain,供应链管理与可持续,published
-Pre-S&OP Meeting,S&OP预备会议,supply-chain,供应链管理与可持续,pending
+Pre-S&OP Meeting,S&OP预备会议,supply-chain,供应链管理与可持续,published
 Executive S&OP Meeting,S&OP高层会议,supply-chain,供应链管理与可持续,published
 S&OP Calendar,S&OP日历,supply-chain,供应链管理与可持续,published
 Phase-In Product,导入期产品,supply-chain,供应链管理与可持续,published
@@ -18727,105 +18727,105 @@ Master Data,主数据,supply-chain,供应链管理与可持续,published
 New Product Introduction,新产品导入,supply-chain,供应链管理与可持续,published
 MRO Inventory,MRO库存,supply-chain,供应链管理与可持续,published
 Holding Cost,持有成本,supply-chain,供应链管理与可持续,published
-Periodic Inventory,定期盘存,supply-chain,供应链管理与可持续,pending
-Inventory Policy,库存策略,supply-chain,供应链管理与可持续,pending
-JIC,按需冗余库存策略,supply-chain,供应链管理与可持续,pending
-Kanban,看板,supply-chain,供应链管理与可持续,pending
-Stock-Keeping Policy,库存保有策略,supply-chain,供应链管理与可持续,pending
-Capable-to-Promise,可产能承诺,supply-chain,供应链管理与可持续,pending
-Z-Value,标准分数值,supply-chain,供应链管理与可持续,pending
-Normal Distribution,正态分布,supply-chain,供应链管理与可持续,pending
-Spend Under Management,受控支出占比,supply-chain,供应链管理与可持续,pending
-Addressable Spend,可管理支出,supply-chain,供应链管理与可持续,pending
-Tail Spend,长尾支出,supply-chain,供应链管理与可持续,pending
-Maverick Spend,违规采购支出,supply-chain,供应链管理与可持续,pending
-Savings,采购节约额,supply-chain,供应链管理与可持续,pending
-Cost Avoidance,成本规避,supply-chain,供应链管理与可持续,pending
-RFI,信息征询,supply-chain,供应链管理与可持续,pending
-RFQ,报价征询,supply-chain,供应链管理与可持续,pending
-RFP,方案征询,supply-chain,供应链管理与可持续,pending
-BATNA,最佳替代方案,supply-chain,供应链管理与可持续,pending
-Contract Management,合同管理,supply-chain,供应链管理与可持续,pending
-Price Agreement,价格协议,supply-chain,供应链管理与可持续,pending
-Value Analysis,价值分析,supply-chain,供应链管理与可持续,pending
-Cost Reduction,降本,supply-chain,供应链管理与可持续,pending
-Supplier Management,供应商管理,supply-chain,供应链管理与可持续,pending
-Supplier Lifecycle Management,供应商全生命周期管理,supply-chain,供应链管理与可持续,pending
-Supplier Qualification,供应商资质认证,supply-chain,供应链管理与可持续,pending
-Supplier Performance,供应商绩效,supply-chain,供应链管理与可持续,pending
-Global Sourcing,全球采购,supply-chain,供应链管理与可持续,pending
-Local Sourcing,本地采购,supply-chain,供应链管理与可持续,pending
-Tier 1 Supplier,一级供应商,supply-chain,供应链管理与可持续,pending
-Supplier Risk Management,供应商风险管理,supply-chain,供应链管理与可持续,pending
-Supplier Financial Health,供应商财务健康度,supply-chain,供应链管理与可持续,pending
-Dun & Bradstreet Rating,邓白氏评级,supply-chain,供应链管理与可持续,pending
-Responsible Sourcing,负责任采购,supply-chain,供应链管理与可持续,pending
-Ethical Sourcing,道德采购,supply-chain,供应链管理与可持续,pending
-Sustainable Logistics,可持续物流,supply-chain,供应链管理与可持续,pending
-Green Supply Chain,绿色供应链,supply-chain,供应链管理与可持续,pending
-Green Supply Chain Management,绿色供应链管理,supply-chain,供应链管理与可持续,pending
-Sustainable Supply Chain,可持续供应链,supply-chain,供应链管理与可持续,pending
-Carbon Emissions,碳排放,supply-chain,供应链管理与可持续,pending
-Product Carbon Footprint,产品碳足迹,supply-chain,供应链管理与可持续,pending
-Corporate Carbon Footprint,企业碳足迹,supply-chain,供应链管理与可持续,pending
-Carbon Audit,碳盘查,supply-chain,供应链管理与可持续,pending
-Carbon Allowance,碳配额,supply-chain,供应链管理与可持续,pending
-Carbon Market,碳市场,supply-chain,供应链管理与可持续,pending
-Carbon Trading,碳交易,supply-chain,供应链管理与可持续,pending
-Carbon Pricing,碳定价,supply-chain,供应链管理与可持续,pending
-Carbon Tax,碳税,supply-chain,供应链管理与可持续,pending
-Emissions Trading,排放权交易,supply-chain,供应链管理与可持续,pending
-Voluntary Carbon Market,自愿碳市场,supply-chain,供应链管理与可持续,pending
-Carbon Removal,碳移除,supply-chain,供应链管理与可持续,pending
-Carbon Capture,碳捕集,supply-chain,供应链管理与可持续,pending
-GHG,温室气体,supply-chain,供应链管理与可持续,pending
-Upstream Emissions,上游排放,supply-chain,供应链管理与可持续,pending
-Downstream Emissions,下游排放,supply-chain,供应链管理与可持续,pending
-Category 1 Emissions,外购商品和服务排放,supply-chain,供应链管理与可持续,pending
-Activity Data,活动数据,supply-chain,供应链管理与可持续,pending
-Fuel Consumption Data,燃料消耗数据,supply-chain,供应链管理与可持续,pending
-Emission Intensity,排放强度,supply-chain,供应链管理与可持续,pending
-Well-to-Wheel,井到轮,supply-chain,供应链管理与可持续,pending
-Cradle-to-Gate,摇篮到大门,supply-chain,供应链管理与可持续,pending
-LCA,生命周期评估,supply-chain,供应链管理与可持续,pending
-EPD,环境产品声明,supply-chain,供应链管理与可持续,pending
-ISO 14064,ISO 14064温室气体核算标准,supply-chain,供应链管理与可持续,pending
-ISO 14067,ISO 14067产品碳足迹标准,supply-chain,供应链管理与可持续,pending
-ISO 50001,ISO 50001能源管理体系,supply-chain,供应链管理与可持续,pending
-PAS 2050,PAS 2050碳足迹规范,supply-chain,供应链管理与可持续,pending
-GHG Emission Report,温室气体排放报告,supply-chain,供应链管理与可持续,pending
-Euro 7,欧七排放标准,supply-chain,供应链管理与可持续,pending
-Low-Carbon Logistics,低碳物流,supply-chain,供应链管理与可持续,pending
-Zero-Emission Vehicle,零排放车辆,supply-chain,供应链管理与可持续,pending
-Alternative Fuel Vehicle,替代燃料车辆,supply-chain,供应链管理与可持续,pending
-Carbon Label,碳标签,supply-chain,供应链管理与可持续,pending
-Emission Calculation Methodology,排放计算方法学,supply-chain,供应链管理与可持续,pending
-IMO GHG Strategy,国际海事组织温室气体减排战略,supply-chain,供应链管理与可持续,pending
-IMO DCS,国际海事组织燃油数据收集系统,supply-chain,供应链管理与可持续,pending
-EU MRV,欧盟船舶碳排放监测报告核查条例,supply-chain,供应链管理与可持续,pending
-CORSIA,国际航空碳抵消与减排机制,supply-chain,供应链管理与可持续,pending
-Embedded Emissions,内含碳排放,supply-chain,供应链管理与可持续,pending
-CBAM Certificate,碳边境调节证书,supply-chain,供应链管理与可持续,pending
-CDP,碳信息披露项目,supply-chain,供应链管理与可持续,pending
-TCFD,气候相关财务信息披露工作组,supply-chain,供应链管理与可持续,pending
-SASB,可持续会计准则委员会,supply-chain,供应链管理与可持续,pending
-SDG,可持续发展目标,supply-chain,供应链管理与可持续,pending
-SBTi,科学碳目标倡议,supply-chain,供应链管理与可持续,pending
-1.5°C Pathway,1.5摄氏度路径,supply-chain,供应链管理与可持续,pending
-Paris Agreement,巴黎协定,supply-chain,供应链管理与可持续,pending
-ESG,环境社会治理,supply-chain,供应链管理与可持续,pending
-ESG Disclosure,ESG披露,supply-chain,供应链管理与可持续,pending
-Sustainability Report,可持续发展报告,supply-chain,供应链管理与可持续,pending
-Double Materiality,双重重要性,supply-chain,供应链管理与可持续,pending
-Materiality Assessment,重要性评估,supply-chain,供应链管理与可持续,pending
-Climate Risk,气候风险,supply-chain,供应链管理与可持续,pending
-Scope 3 Screening,范围三排放筛查,supply-chain,供应链管理与可持续,pending
-Decarbonization Roadmap,脱碳路线图,supply-chain,供应链管理与可持续,pending
-Climate Transition Plan,气候转型计划,supply-chain,供应链管理与可持续,pending
-Diesel,柴油,supply-chain,供应链管理与可持续,pending
-LNG,液化天然气,supply-chain,供应链管理与可持续,pending
-Methanol,甲醇,supply-chain,供应链管理与可持续,pending
-Ammonia,氨,supply-chain,供应链管理与可持续,pending
+Periodic Inventory,定期盘存,supply-chain,供应链管理与可持续,published
+Inventory Policy,库存策略,supply-chain,供应链管理与可持续,published
+JIC,按需冗余库存策略,supply-chain,供应链管理与可持续,published
+Kanban,看板,supply-chain,供应链管理与可持续,published
+Stock-Keeping Policy,库存保有策略,supply-chain,供应链管理与可持续,published
+Capable-to-Promise,可产能承诺,supply-chain,供应链管理与可持续,published
+Z-Value,标准分数值,supply-chain,供应链管理与可持续,published
+Normal Distribution,正态分布,supply-chain,供应链管理与可持续,published
+Spend Under Management,受控支出占比,supply-chain,供应链管理与可持续,published
+Addressable Spend,可管理支出,supply-chain,供应链管理与可持续,published
+Tail Spend,长尾支出,supply-chain,供应链管理与可持续,published
+Maverick Spend,违规采购支出,supply-chain,供应链管理与可持续,published
+Savings,采购节约额,supply-chain,供应链管理与可持续,published
+Cost Avoidance,成本规避,supply-chain,供应链管理与可持续,published
+RFI,信息征询,supply-chain,供应链管理与可持续,published
+RFQ,报价征询,supply-chain,供应链管理与可持续,published
+RFP,方案征询,supply-chain,供应链管理与可持续,published
+BATNA,最佳替代方案,supply-chain,供应链管理与可持续,published
+Contract Management,合同管理,supply-chain,供应链管理与可持续,published
+Price Agreement,价格协议,supply-chain,供应链管理与可持续,published
+Value Analysis,价值分析,supply-chain,供应链管理与可持续,published
+Cost Reduction,降本,supply-chain,供应链管理与可持续,published
+Supplier Management,供应商管理,supply-chain,供应链管理与可持续,published
+Supplier Lifecycle Management,供应商全生命周期管理,supply-chain,供应链管理与可持续,published
+Supplier Qualification,供应商资质认证,supply-chain,供应链管理与可持续,published
+Supplier Performance,供应商绩效,supply-chain,供应链管理与可持续,published
+Global Sourcing,全球采购,supply-chain,供应链管理与可持续,published
+Local Sourcing,本地采购,supply-chain,供应链管理与可持续,published
+Tier 1 Supplier,一级供应商,supply-chain,供应链管理与可持续,published
+Supplier Risk Management,供应商风险管理,supply-chain,供应链管理与可持续,published
+Supplier Financial Health,供应商财务健康度,supply-chain,供应链管理与可持续,published
+Dun & Bradstreet Rating,邓白氏评级,supply-chain,供应链管理与可持续,published
+Responsible Sourcing,负责任采购,supply-chain,供应链管理与可持续,published
+Ethical Sourcing,道德采购,supply-chain,供应链管理与可持续,published
+Sustainable Logistics,可持续物流,supply-chain,供应链管理与可持续,published
+Green Supply Chain,绿色供应链,supply-chain,供应链管理与可持续,published
+Green Supply Chain Management,绿色供应链管理,supply-chain,供应链管理与可持续,published
+Sustainable Supply Chain,可持续供应链,supply-chain,供应链管理与可持续,published
+Carbon Emissions,碳排放,supply-chain,供应链管理与可持续,published
+Product Carbon Footprint,产品碳足迹,supply-chain,供应链管理与可持续,published
+Corporate Carbon Footprint,企业碳足迹,supply-chain,供应链管理与可持续,published
+Carbon Audit,碳盘查,supply-chain,供应链管理与可持续,published
+Carbon Allowance,碳配额,supply-chain,供应链管理与可持续,published
+Carbon Market,碳市场,supply-chain,供应链管理与可持续,published
+Carbon Trading,碳交易,supply-chain,供应链管理与可持续,published
+Carbon Pricing,碳定价,supply-chain,供应链管理与可持续,published
+Carbon Tax,碳税,supply-chain,供应链管理与可持续,published
+Emissions Trading,排放权交易,supply-chain,供应链管理与可持续,published
+Voluntary Carbon Market,自愿碳市场,supply-chain,供应链管理与可持续,published
+Carbon Removal,碳移除,supply-chain,供应链管理与可持续,published
+Carbon Capture,碳捕集,supply-chain,供应链管理与可持续,published
+GHG,温室气体,supply-chain,供应链管理与可持续,published
+Upstream Emissions,上游排放,supply-chain,供应链管理与可持续,published
+Downstream Emissions,下游排放,supply-chain,供应链管理与可持续,published
+Category 1 Emissions,外购商品和服务排放,supply-chain,供应链管理与可持续,published
+Activity Data,活动数据,supply-chain,供应链管理与可持续,published
+Fuel Consumption Data,燃料消耗数据,supply-chain,供应链管理与可持续,published
+Emission Intensity,排放强度,supply-chain,供应链管理与可持续,published
+Well-to-Wheel,井到轮,supply-chain,供应链管理与可持续,published
+Cradle-to-Gate,摇篮到大门,supply-chain,供应链管理与可持续,published
+LCA,生命周期评估,supply-chain,供应链管理与可持续,published
+EPD,环境产品声明,supply-chain,供应链管理与可持续,published
+ISO 14064,ISO 14064温室气体核算标准,supply-chain,供应链管理与可持续,published
+ISO 14067,ISO 14067产品碳足迹标准,supply-chain,供应链管理与可持续,published
+ISO 50001,ISO 50001能源管理体系,supply-chain,供应链管理与可持续,published
+PAS 2050,PAS 2050碳足迹规范,supply-chain,供应链管理与可持续,published
+GHG Emission Report,温室气体排放报告,supply-chain,供应链管理与可持续,published
+Euro 7,欧七排放标准,supply-chain,供应链管理与可持续,published
+Low-Carbon Logistics,低碳物流,supply-chain,供应链管理与可持续,published
+Zero-Emission Vehicle,零排放车辆,supply-chain,供应链管理与可持续,published
+Alternative Fuel Vehicle,替代燃料车辆,supply-chain,供应链管理与可持续,published
+Carbon Label,碳标签,supply-chain,供应链管理与可持续,published
+Emission Calculation Methodology,排放计算方法学,supply-chain,供应链管理与可持续,published
+IMO GHG Strategy,国际海事组织温室气体减排战略,supply-chain,供应链管理与可持续,published
+IMO DCS,国际海事组织燃油数据收集系统,supply-chain,供应链管理与可持续,published
+EU MRV,欧盟船舶碳排放监测报告核查条例,supply-chain,供应链管理与可持续,published
+CORSIA,国际航空碳抵消与减排机制,supply-chain,供应链管理与可持续,published
+Embedded Emissions,内含碳排放,supply-chain,供应链管理与可持续,published
+CBAM Certificate,碳边境调节证书,supply-chain,供应链管理与可持续,published
+CDP,碳信息披露项目,supply-chain,供应链管理与可持续,published
+TCFD,气候相关财务信息披露工作组,supply-chain,供应链管理与可持续,published
+SASB,可持续会计准则委员会,supply-chain,供应链管理与可持续,published
+SDG,可持续发展目标,supply-chain,供应链管理与可持续,published
+SBTi,科学碳目标倡议,supply-chain,供应链管理与可持续,published
+1.5°C Pathway,1.5摄氏度路径,supply-chain,供应链管理与可持续,published
+Paris Agreement,巴黎协定,supply-chain,供应链管理与可持续,published
+ESG,环境社会治理,supply-chain,供应链管理与可持续,published
+ESG Disclosure,ESG披露,supply-chain,供应链管理与可持续,published
+Sustainability Report,可持续发展报告,supply-chain,供应链管理与可持续,published
+Double Materiality,双重重要性,supply-chain,供应链管理与可持续,published
+Materiality Assessment,重要性评估,supply-chain,供应链管理与可持续,published
+Climate Risk,气候风险,supply-chain,供应链管理与可持续,published
+Scope 3 Screening,范围三排放筛查,supply-chain,供应链管理与可持续,published
+Decarbonization Roadmap,脱碳路线图,supply-chain,供应链管理与可持续,published
+Climate Transition Plan,气候转型计划,supply-chain,供应链管理与可持续,published
+Diesel,柴油,supply-chain,供应链管理与可持续,published
+LNG,液化天然气,supply-chain,供应链管理与可持续,published
+Methanol,甲醇,supply-chain,供应链管理与可持续,published
+Ammonia,氨,supply-chain,供应链管理与可持续,published
 Green Ammonia,绿氨,supply-chain,供应链管理与可持续,pending
 Hydrogen,氢能,supply-chain,供应链管理与可持续,pending
 Green Hydrogen,绿氢,supply-chain,供应链管理与可持续,pending
