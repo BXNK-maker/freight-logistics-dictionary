@@ -19426,106 +19426,106 @@ ro-ro passenger terminal,滚装客运码头,special-cargo,汽车与化工物流,
 vehicle deck,车辆甲板,special-cargo,汽车与化工物流,published
 hoistable car deck,升降式车辆甲板,special-cargo,汽车与化工物流,published
 quarter ramp,舷角跳板,special-cargo,汽车与化工物流,published
-rampway,坡道通道,special-cargo,汽车与化工物流,pending
-lashing manual,系固手册,special-cargo,汽车与化工物流,pending
-wooden chock,木制轮挡,special-cargo,汽车与化工物流,pending
-tire strap,轮胎绑带,special-cargo,汽车与化工物流,pending
-deck height,甲板净高,special-cargo,汽车与化工物流,pending
-deck clear height,甲板有效高度,special-cargo,汽车与化工物流,pending
-hybrid ro-ro vessel,混合式滚装船,special-cargo,汽车与化工物流,pending
-ro-ro terminal,滚装码头,special-cargo,汽车与化工物流,pending
-vehicle terminal,汽车码头,special-cargo,汽车与化工物流,pending
-vehicle storage yard,整车堆场,special-cargo,汽车与化工物流,pending
-vehicle compound,车辆围场,special-cargo,汽车与化工物流,pending
-parking stall,车位,special-cargo,汽车与化工物流,pending
-driving-on operation,自行驶上船作业,special-cargo,汽车与化工物流,pending
-driving-off operation,自行驶下船作业,special-cargo,汽车与化工物流,pending
-final tally report,最终理货报告,special-cargo,汽车与化工物流,pending
-pre-carriage damage check,装运前残损检查,special-cargo,汽车与化工物流,pending
-ship-side damage survey,船边残损检验,special-cargo,汽车与化工物流,pending
-vehicle inspection report,车辆检验报告,special-cargo,汽车与化工物流,pending
-PDI center,交车前检验中心,special-cargo,汽车与化工物流,pending
-body protection film,车身保护膜,special-cargo,汽车与化工物流,pending
-paint protection film,漆面保护膜,special-cargo,汽车与化工物流,pending
-vehicle wrapping,车辆包覆,special-cargo,汽车与化工物流,pending
-wheel net,轮胎网套,special-cargo,汽车与化工物流,pending
-factory-fitted options,出厂选装件,special-cargo,汽车与化工物流,pending
-port-fitted options,港口加装件,special-cargo,汽车与化工物流,pending
-vehicle homologation,车辆型式认证,special-cargo,汽车与化工物流,pending
-WVTA certification,欧盟整车型式认证,special-cargo,汽车与化工物流,pending
-type approval,型式批准,special-cargo,汽车与化工物流,pending
-customs bond for vehicles,车辆海关担保,special-cargo,汽车与化工物流,pending
-temporary admission of vehicles,车辆暂时进口,special-cargo,汽车与化工物流,pending
-trade plate,商用试车牌,special-cargo,汽车与化工物流,pending
-drive-away service,自驾交付服务,special-cargo,汽车与化工物流,pending
-drive-away claim,自驾事故索赔,special-cargo,汽车与化工物流,pending
-depreciation claim for damaged vehicles,受损车辆折旧索赔,special-cargo,汽车与化工物流,pending
-EV vehicle logistics,电动汽车物流,special-cargo,汽车与化工物流,pending
-EV ro-ro transport,电动汽车滚装运输,special-cargo,汽车与化工物流,pending
-inland vehicle transport,内陆整车运输,special-cargo,汽车与化工物流,pending
-compound transport,堆场间短驳运输,special-cargo,汽车与化工物流,pending
-dealer delivery,经销商交付,special-cargo,汽车与化工物流,pending
-last-mile vehicle delivery,整车末端交付,special-cargo,汽车与化工物流,pending
-customer handover,客户交车,special-cargo,汽车与化工物流,pending
-vehicle order management,车辆订单管理,special-cargo,汽车与化工物流,pending
-automatic vehicle location (AVL),车辆自动定位,special-cargo,汽车与化工物流,pending
-vehicle identification number (VIN),车辆识别代号,special-cargo,汽车与化工物流,pending
-VIN decoding,车架号解析,special-cargo,汽车与化工物流,pending
-vehicle master data,车辆主数据,special-cargo,汽车与化工物流,pending
-lead logistics provider (LLP),牵头物流服务商,special-cargo,汽车与化工物流,pending
-inbound logistics,入厂物流,special-cargo,汽车与化工物流,pending
-outbound logistics,出厂物流,special-cargo,汽车与化工物流,pending
-parts logistics,零部件物流,special-cargo,汽车与化工物流,pending
-service parts logistics,维修件物流,special-cargo,汽车与化工物流,pending
-knock-down kit (KD),散件组装套装,special-cargo,汽车与化工物流,pending
-KD parts packing,散件包装,special-cargo,汽车与化工物流,pending
-KD container stuffing,散件装箱,special-cargo,汽车与化工物流,pending
-component logistics,部件物流,special-cargo,汽车与化工物流,pending
-subassembly logistics,分总成物流,special-cargo,汽车与化工物流,pending
-module supply,模块化供货,special-cargo,汽车与化工物流,pending
-module supplier,模块供应商,special-cargo,汽车与化工物流,pending
-system supplier,系统供应商,special-cargo,汽车与化工物流,pending
-supplier park,供应商园区,special-cargo,汽车与化工物流,pending
-supplier industrial cluster,供应商产业集群,special-cargo,汽车与化工物流,pending
-plant-adjacent warehouse,毗邻工厂仓库,special-cargo,汽车与化工物流,pending
-parts bank,零部件缓冲库,special-cargo,汽车与化工物流,pending
-in-plant logistics,厂内物流,special-cargo,汽车与化工物流,pending
-in-plant milkrun,厂内循环取货,special-cargo,汽车与化工物流,pending
-trailer yard,挂车堆场,special-cargo,汽车与化工物流,pending
-trailer swap,挂车交换,special-cargo,汽车与化工物流,pending
-drop trailer unloading,甩箱卸货,special-cargo,汽车与化工物流,pending
-just-in-sequence (JIS),准时化排序供货,special-cargo,汽车与化工物流,pending
-sequenced part supply,排序供货,special-cargo,汽车与化工物流,pending
-sequence center,排序中心,special-cargo,汽车与化工物流,pending
-in-line vehicle sequencing,生产线车辆排序,special-cargo,汽车与化工物流,pending
-JIS delivery,准时化排序交付,special-cargo,汽车与化工物流,pending
-broadcast order,广播式订单,special-cargo,汽车与化工物流,pending
-milkrun truck,循环取货车,special-cargo,汽车与化工物流,pending
-milkrun route,循环取货路线,special-cargo,汽车与化工物流,pending
-milkrun network,循环取货网络,special-cargo,汽车与化工物流,pending
-fixed route shuttle,定点班车,special-cargo,汽车与化工物流,pending
-line-side delivery,线边供货,special-cargo,汽车与化工物流,pending
-line feeding,产线供料,special-cargo,汽车与化工物流,pending
-line-side buffer,线边缓冲区,special-cargo,汽车与化工物流,pending
-supermarket area (in-plant),厂内超市区,special-cargo,汽车与化工物流,pending
-water spider,物料配送员（水蜘蛛）,special-cargo,汽车与化工物流,pending
-tugger train logistics,牵引列车配送,special-cargo,汽车与化工物流,pending
-small lot transport,小批量运输,special-cargo,汽车与化工物流,pending
-small box shipping,小件箱运输,special-cargo,汽车与化工物流,pending
-returnable container pool,周转箱共享池,special-cargo,汽车与化工物流,pending
-container pooling,容器共享,special-cargo,汽车与化工物流,pending
-foldable container,折叠式周转箱,special-cargo,汽车与化工物流,pending
-packaging loop,包装闭环,special-cargo,汽车与化工物流,pending
-pallet pool,托盘池,special-cargo,汽车与化工物流,pending
-stillage,金属料架,special-cargo,汽车与化工物流,pending
-custom dunnage,定制衬垫,special-cargo,汽车与化工物流,pending
-nestable stillage,可嵌套料架,special-cargo,汽车与化工物流,pending
-folding stillage,折叠料架,special-cargo,汽车与化工物流,pending
-small load carrier (KLT),小载具箱,special-cargo,汽车与化工物流,pending
-large load carrier (GLT),大载具箱,special-cargo,汽车与化工物流,pending
-one-way packaging,一次性包装,special-cargo,汽车与化工物流,pending
-export packaging,出口包装,special-cargo,汽车与化工物流,pending
-honeycomb packaging,蜂窝包装,special-cargo,汽车与化工物流,pending
+rampway,坡道通道,special-cargo,汽车与化工物流,published
+lashing manual,系固手册,special-cargo,汽车与化工物流,published
+wooden chock,木制轮挡,special-cargo,汽车与化工物流,published
+tire strap,轮胎绑带,special-cargo,汽车与化工物流,published
+deck height,甲板净高,special-cargo,汽车与化工物流,published
+deck clear height,甲板有效高度,special-cargo,汽车与化工物流,published
+hybrid ro-ro vessel,混合式滚装船,special-cargo,汽车与化工物流,published
+ro-ro terminal,滚装码头,special-cargo,汽车与化工物流,published
+vehicle terminal,汽车码头,special-cargo,汽车与化工物流,published
+vehicle storage yard,整车堆场,special-cargo,汽车与化工物流,published
+vehicle compound,车辆围场,special-cargo,汽车与化工物流,published
+parking stall,车位,special-cargo,汽车与化工物流,published
+driving-on operation,自行驶上船作业,special-cargo,汽车与化工物流,published
+driving-off operation,自行驶下船作业,special-cargo,汽车与化工物流,published
+final tally report,最终理货报告,special-cargo,汽车与化工物流,published
+pre-carriage damage check,装运前残损检查,special-cargo,汽车与化工物流,published
+ship-side damage survey,船边残损检验,special-cargo,汽车与化工物流,published
+vehicle inspection report,车辆检验报告,special-cargo,汽车与化工物流,published
+PDI center,交车前检验中心,special-cargo,汽车与化工物流,published
+body protection film,车身保护膜,special-cargo,汽车与化工物流,published
+paint protection film,漆面保护膜,special-cargo,汽车与化工物流,published
+vehicle wrapping,车辆包覆,special-cargo,汽车与化工物流,published
+wheel net,轮胎网套,special-cargo,汽车与化工物流,published
+factory-fitted options,出厂选装件,special-cargo,汽车与化工物流,published
+port-fitted options,港口加装件,special-cargo,汽车与化工物流,published
+vehicle homologation,车辆型式认证,special-cargo,汽车与化工物流,published
+WVTA certification,欧盟整车型式认证,special-cargo,汽车与化工物流,published
+type approval,型式批准,special-cargo,汽车与化工物流,published
+customs bond for vehicles,车辆海关担保,special-cargo,汽车与化工物流,published
+temporary admission of vehicles,车辆暂时进口,special-cargo,汽车与化工物流,published
+trade plate,商用试车牌,special-cargo,汽车与化工物流,published
+drive-away service,自驾交付服务,special-cargo,汽车与化工物流,published
+drive-away claim,自驾事故索赔,special-cargo,汽车与化工物流,published
+depreciation claim for damaged vehicles,受损车辆折旧索赔,special-cargo,汽车与化工物流,published
+EV vehicle logistics,电动汽车物流,special-cargo,汽车与化工物流,published
+EV ro-ro transport,电动汽车滚装运输,special-cargo,汽车与化工物流,published
+inland vehicle transport,内陆整车运输,special-cargo,汽车与化工物流,published
+compound transport,堆场间短驳运输,special-cargo,汽车与化工物流,published
+dealer delivery,经销商交付,special-cargo,汽车与化工物流,published
+last-mile vehicle delivery,整车末端交付,special-cargo,汽车与化工物流,published
+customer handover,客户交车,special-cargo,汽车与化工物流,published
+vehicle order management,车辆订单管理,special-cargo,汽车与化工物流,published
+automatic vehicle location (AVL),车辆自动定位,special-cargo,汽车与化工物流,published
+vehicle identification number (VIN),车辆识别代号,special-cargo,汽车与化工物流,published
+VIN decoding,车架号解析,special-cargo,汽车与化工物流,published
+vehicle master data,车辆主数据,special-cargo,汽车与化工物流,published
+lead logistics provider (LLP),牵头物流服务商,special-cargo,汽车与化工物流,published
+inbound logistics,入厂物流,special-cargo,汽车与化工物流,published
+outbound logistics,出厂物流,special-cargo,汽车与化工物流,published
+parts logistics,零部件物流,special-cargo,汽车与化工物流,published
+service parts logistics,维修件物流,special-cargo,汽车与化工物流,published
+knock-down kit (KD),散件组装套装,special-cargo,汽车与化工物流,published
+KD parts packing,散件包装,special-cargo,汽车与化工物流,published
+KD container stuffing,散件装箱,special-cargo,汽车与化工物流,published
+component logistics,部件物流,special-cargo,汽车与化工物流,published
+subassembly logistics,分总成物流,special-cargo,汽车与化工物流,published
+module supply,模块化供货,special-cargo,汽车与化工物流,published
+module supplier,模块供应商,special-cargo,汽车与化工物流,published
+system supplier,系统供应商,special-cargo,汽车与化工物流,published
+supplier park,供应商园区,special-cargo,汽车与化工物流,published
+supplier industrial cluster,供应商产业集群,special-cargo,汽车与化工物流,published
+plant-adjacent warehouse,毗邻工厂仓库,special-cargo,汽车与化工物流,published
+parts bank,零部件缓冲库,special-cargo,汽车与化工物流,published
+in-plant logistics,厂内物流,special-cargo,汽车与化工物流,published
+in-plant milkrun,厂内循环取货,special-cargo,汽车与化工物流,published
+trailer yard,挂车堆场,special-cargo,汽车与化工物流,published
+trailer swap,挂车交换,special-cargo,汽车与化工物流,published
+drop trailer unloading,甩箱卸货,special-cargo,汽车与化工物流,published
+just-in-sequence (JIS),准时化排序供货,special-cargo,汽车与化工物流,published
+sequenced part supply,排序供货,special-cargo,汽车与化工物流,published
+sequence center,排序中心,special-cargo,汽车与化工物流,published
+in-line vehicle sequencing,生产线车辆排序,special-cargo,汽车与化工物流,published
+JIS delivery,准时化排序交付,special-cargo,汽车与化工物流,published
+broadcast order,广播式订单,special-cargo,汽车与化工物流,published
+milkrun truck,循环取货车,special-cargo,汽车与化工物流,published
+milkrun route,循环取货路线,special-cargo,汽车与化工物流,published
+milkrun network,循环取货网络,special-cargo,汽车与化工物流,published
+fixed route shuttle,定点班车,special-cargo,汽车与化工物流,published
+line-side delivery,线边供货,special-cargo,汽车与化工物流,published
+line feeding,产线供料,special-cargo,汽车与化工物流,published
+line-side buffer,线边缓冲区,special-cargo,汽车与化工物流,published
+supermarket area (in-plant),厂内超市区,special-cargo,汽车与化工物流,published
+water spider,物料配送员（水蜘蛛）,special-cargo,汽车与化工物流,published
+tugger train logistics,牵引列车配送,special-cargo,汽车与化工物流,published
+small lot transport,小批量运输,special-cargo,汽车与化工物流,published
+small box shipping,小件箱运输,special-cargo,汽车与化工物流,published
+returnable container pool,周转箱共享池,special-cargo,汽车与化工物流,published
+container pooling,容器共享,special-cargo,汽车与化工物流,published
+foldable container,折叠式周转箱,special-cargo,汽车与化工物流,published
+packaging loop,包装闭环,special-cargo,汽车与化工物流,published
+pallet pool,托盘池,special-cargo,汽车与化工物流,published
+stillage,金属料架,special-cargo,汽车与化工物流,published
+custom dunnage,定制衬垫,special-cargo,汽车与化工物流,published
+nestable stillage,可嵌套料架,special-cargo,汽车与化工物流,published
+folding stillage,折叠料架,special-cargo,汽车与化工物流,published
+small load carrier (KLT),小载具箱,special-cargo,汽车与化工物流,published
+large load carrier (GLT),大载具箱,special-cargo,汽车与化工物流,published
+one-way packaging,一次性包装,special-cargo,汽车与化工物流,published
+export packaging,出口包装,special-cargo,汽车与化工物流,published
+honeycomb packaging,蜂窝包装,special-cargo,汽车与化工物流,published
 small parts storage,小件存储,special-cargo,汽车与化工物流,pending
 miniload,小型自动存取系统,special-cargo,汽车与化工物流,pending
 automated small parts warehouse,自动化小件仓库,special-cargo,汽车与化工物流,pending
