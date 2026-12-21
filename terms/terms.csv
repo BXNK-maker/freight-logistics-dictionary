@@ -19748,7 +19748,7 @@ UN 3536,UN 3536（安装在货物运输组件内的锂电池）,special-cargo,�
 lithium battery test summary,锂电池试验摘要,special-cargo,汽车与化工物流,published
 UN Manual of Tests and Criteria,联合国试验和标准手册,special-cargo,汽车与化工物流,published
 UN 38.3 test,UN 38.3 项试验,special-cargo,汽车与化工物流,published
-state of charge (SoC) limit,荷电状态限制,special-cargo,汽车与化工物流,pending
+state of charge (SoC) limit,荷电状态限制,special-cargo,汽车与化工物流,published
 battery management system (BMS),电池管理系统,special-cargo,汽车与化工物流,published
 battery pack,电池包,special-cargo,汽车与化工物流,published
 battery module,电池模组,special-cargo,汽车与化工物流,published
@@ -19824,105 +19824,105 @@ Light Duty Shelving,轻量级货架,warehousing,仓储设备与自动化,publish
 Heavy Duty Racking,重量级货架,warehousing,仓储设备与自动化,published
 Industrial Shelving,工业货架,warehousing,仓储设备与自动化,published
 Wire Shelving,线网货架,warehousing,仓储设备与自动化,published
-Compact Shelving,密集架,warehousing,仓储设备与自动化,pending
-Work Platform,钢平台,warehousing,仓储设备与自动化,pending
-Rack-Supported Warehouse,货架支撑式仓库,warehousing,仓储设备与自动化,pending
-Multi-Deep Racking,多深位货架,warehousing,仓储设备与自动化,pending
-Rack Beam,横梁,warehousing,仓储设备与自动化,pending
-Wire Decking,钢网层板,warehousing,仓储设备与自动化,pending
-Chipboard Decking,刨花板层板,warehousing,仓储设备与自动化,pending
-Beam Pallet Stop,横梁挡块,warehousing,仓储设备与自动化,pending
-Rack Guard,货架防撞栏,warehousing,仓储设备与自动化,pending
-Load Capacity Label,载重标识,warehousing,仓储设备与自动化,pending
-Aisle Sign,巷道标识,warehousing,仓储设备与自动化,pending
-Aisle Width,巷道宽度,warehousing,仓储设备与自动化,pending
-Pallet Overhang,托盘外伸,warehousing,仓储设备与自动化,pending
-Modular Belt Conveyor,模块网带输送机,warehousing,仓储设备与自动化,pending
-Expandable Roller Conveyor,可伸缩辊筒输送机,warehousing,仓储设备与自动化,pending
-Decline Conveyor,下坡输送机,warehousing,仓储设备与自动化,pending
-Sortation Conveyor,分拣输送机,warehousing,仓储设备与自动化,pending
-Pop-Up Wheel Sorter,顶升轮分拣机,warehousing,仓储设备与自动化,pending
-Parcel Sorter,包裹分拣机,warehousing,仓储设备与自动化,pending
-Line Shaft Conveyor,线轴式输送机,warehousing,仓储设备与自动化,pending
-Belt-Driven Live Roller,皮带驱动辊筒输送机,warehousing,仓储设备与自动化,pending
-Chain-Driven Live Roller,链条驱动辊筒输送机,warehousing,仓储设备与自动化,pending
-Minimum Pressure Accumulation,最小压力积放,warehousing,仓储设备与自动化,pending
-Merge Module,合流模块,warehousing,仓储设备与自动化,pending
-Pop-Up Transfer Unit,顶升移载单元,warehousing,仓储设备与自动化,pending
-Chain Transfer,链条移载机,warehousing,仓储设备与自动化,pending
-Conveyor Turntable,输送转向台,warehousing,仓储设备与自动化,pending
-Rotary Accumulation Table,旋转积放台,warehousing,仓储设备与自动化,pending
-Pneumatic Conveyor,气力输送机,warehousing,仓储设备与自动化,pending
-Vibrating Conveyor,振动输送机,warehousing,仓储设备与自动化,pending
-Bucket Elevator,斗式提升机,warehousing,仓储设备与自动化,pending
-Cleated Belt Conveyor,挡边带输送机,warehousing,仓储设备与自动化,pending
-Skate Wheel Conveyor,滚轮输送机,warehousing,仓储设备与自动化,pending
-Ball Transfer Table,万向球台,warehousing,仓储设备与自动化,pending
-Gravity Chute,重力滑槽,warehousing,仓储设备与自动化,pending
-Spiral Chute,螺旋滑槽,warehousing,仓储设备与自动化,pending
-Photoelectric Sensor,光电传感器,warehousing,仓储设备与自动化,pending
-Proximity Sensor,接近传感器,warehousing,仓储设备与自动化,pending
-Scanner Tunnel,扫描隧道,warehousing,仓储设备与自动化,pending
-DWS (Dimension-Weight-Scan),体积称重扫描一体机,warehousing,仓储设备与自动化,pending
-PLC (Programmable Logic Controller),可编程逻辑控制器,warehousing,仓储设备与自动化,pending
-VFD (Variable Frequency Drive),变频器,warehousing,仓储设备与自动化,pending
-Palletizer,码垛机,warehousing,仓储设备与自动化,pending
-Layer Palletizer,层码式码垛机,warehousing,仓储设备与自动化,pending
-High-Level Palletizer,高位码垛机,warehousing,仓储设备与自动化,pending
-Low-Level Palletizer,低位码垛机,warehousing,仓储设备与自动化,pending
-Depalletizer,拆垛机,warehousing,仓储设备与自动化,pending
-Palletizing Robot,码垛机器人,warehousing,仓储设备与自动化,pending
-Cartesian Robot,直角坐标机器人,warehousing,仓储设备与自动化,pending
-Vacuum Gripper,真空吸盘夹具,warehousing,仓储设备与自动化,pending
-Layer Gripper,整层夹具,warehousing,仓储设备与自动化,pending
-Vacuum Tube Lifter,真空管吊,warehousing,仓储设备与自动化,pending
-Jib Crane,悬臂起重机,warehousing,仓储设备与自动化,pending
-Chain Hoist,环链葫芦,warehousing,仓储设备与自动化,pending
-Rotary Arm Stretch Wrapper,悬臂式缠绕机,warehousing,仓储设备与自动化,pending
-Ring Stretch Wrapper,环体缠绕机,warehousing,仓储设备与自动化,pending
-Shrink Tunnel,热收缩炉,warehousing,仓储设备与自动化,pending
-Label Applicator,贴标机,warehousing,仓储设备与自动化,pending
-Vacuum Packing Machine,真空包装机,warehousing,仓储设备与自动化,pending
-Sealing Machine,封口机,warehousing,仓储设备与自动化,pending
-PET Strapping,PET打包带,warehousing,仓储设备与自动化,pending
-Layer Pad,层垫板,warehousing,仓储设备与自动化,pending
-Layer Pattern,码垛样式,warehousing,仓储设备与自动化,pending
-Pallet Dispenser,托盘分配器,warehousing,仓储设备与自动化,pending
-Pallet Magazine,托盘仓,warehousing,仓储设备与自动化,pending
-ASRS (Automated Storage and Retrieval System),自动化立体库,warehousing,仓储设备与自动化,pending
-Multi-Tier Shuttle,多层穿梭车,warehousing,仓储设备与自动化,pending
-Mother-Child Shuttle,母子车,warehousing,仓储设备与自动化,pending
-RGV (Rail Guided Vehicle),有轨穿梭车,warehousing,仓储设备与自动化,pending
-Picking Robot,拣选机器人,warehousing,仓储设备与自动化,pending
-ERP (Enterprise Resource Planning),企业资源计划,warehousing,仓储设备与自动化,pending
-SKU (Stock Keeping Unit),库存单位,warehousing,仓储设备与自动化,pending
-Shipping Station,发货工位,warehousing,仓储设备与自动化,pending
-Lot Tracking,批次追踪,warehousing,仓储设备与自动化,pending
-ASN (Advance Shipping Notice),预到货通知,warehousing,仓储设备与自动化,pending
-1D Barcode,一维条码,warehousing,仓储设备与自动化,pending
-2D Barcode,二维条码,warehousing,仓储设备与自动化,pending
-Check Digit,校验位,warehousing,仓储设备与自动化,pending
-Code 39,Code 39码,warehousing,仓储设备与自动化,pending
-EAN-8,EAN-8码,warehousing,仓储设备与自动化,pending
-UPC-A,UPC-A码,warehousing,仓储设备与自动化,pending
-UPC-E,UPC-E码,warehousing,仓储设备与自动化,pending
-Interleaved 2 of 5,交插二五码,warehousing,仓储设备与自动化,pending
-Human Readable,人工可读字符,warehousing,仓储设备与自动化,pending
-Thermal Printer,热敏打印机,warehousing,仓储设备与自动化,pending
-Thermal Transfer Printer,热转印打印机,warehousing,仓储设备与自动化,pending
-Direct Thermal Printer,直热式打印机,warehousing,仓储设备与自动化,pending
-Barcode Ribbon,条码碳带,warehousing,仓储设备与自动化,pending
-Handheld Barcode Scanner,手持条码扫描器,warehousing,仓储设备与自动化,pending
-Wireless Scanner,无线扫描枪,warehousing,仓储设备与自动化,pending
-2D Imager,二维影像扫描器,warehousing,仓储设备与自动化,pending
-Fixed-Mount Scanner,固定式扫描器,warehousing,仓储设备与自动化,pending
-Omnidirectional Scanner,全向扫描平台,warehousing,仓储设备与自动化,pending
-Ring Scanner,指环扫描器,warehousing,仓储设备与自动化,pending
-Mobile Computer,移动数据终端,warehousing,仓储设备与自动化,pending
-Barcode Verifier,条码检测仪,warehousing,仓储设备与自动化,pending
-RFID Inlay,RFID嵌体,warehousing,仓储设备与自动化,pending
-Fixed RFID Reader,固定式RFID读写器,warehousing,仓储设备与自动化,pending
-Handheld RFID Reader,手持RFID读写器,warehousing,仓储设备与自动化,pending
+Compact Shelving,密集架,warehousing,仓储设备与自动化,published
+Work Platform,钢平台,warehousing,仓储设备与自动化,published
+Rack-Supported Warehouse,货架支撑式仓库,warehousing,仓储设备与自动化,published
+Multi-Deep Racking,多深位货架,warehousing,仓储设备与自动化,published
+Rack Beam,横梁,warehousing,仓储设备与自动化,published
+Wire Decking,钢网层板,warehousing,仓储设备与自动化,published
+Chipboard Decking,刨花板层板,warehousing,仓储设备与自动化,published
+Beam Pallet Stop,横梁挡块,warehousing,仓储设备与自动化,published
+Rack Guard,货架防撞栏,warehousing,仓储设备与自动化,published
+Load Capacity Label,载重标识,warehousing,仓储设备与自动化,published
+Aisle Sign,巷道标识,warehousing,仓储设备与自动化,published
+Aisle Width,巷道宽度,warehousing,仓储设备与自动化,published
+Pallet Overhang,托盘外伸,warehousing,仓储设备与自动化,published
+Modular Belt Conveyor,模块网带输送机,warehousing,仓储设备与自动化,published
+Expandable Roller Conveyor,可伸缩辊筒输送机,warehousing,仓储设备与自动化,published
+Decline Conveyor,下坡输送机,warehousing,仓储设备与自动化,published
+Sortation Conveyor,分拣输送机,warehousing,仓储设备与自动化,published
+Pop-Up Wheel Sorter,顶升轮分拣机,warehousing,仓储设备与自动化,published
+Parcel Sorter,包裹分拣机,warehousing,仓储设备与自动化,published
+Line Shaft Conveyor,线轴式输送机,warehousing,仓储设备与自动化,published
+Belt-Driven Live Roller,皮带驱动辊筒输送机,warehousing,仓储设备与自动化,published
+Chain-Driven Live Roller,链条驱动辊筒输送机,warehousing,仓储设备与自动化,published
+Minimum Pressure Accumulation,最小压力积放,warehousing,仓储设备与自动化,published
+Merge Module,合流模块,warehousing,仓储设备与自动化,published
+Pop-Up Transfer Unit,顶升移载单元,warehousing,仓储设备与自动化,published
+Chain Transfer,链条移载机,warehousing,仓储设备与自动化,published
+Conveyor Turntable,输送转向台,warehousing,仓储设备与自动化,published
+Rotary Accumulation Table,旋转积放台,warehousing,仓储设备与自动化,published
+Pneumatic Conveyor,气力输送机,warehousing,仓储设备与自动化,published
+Vibrating Conveyor,振动输送机,warehousing,仓储设备与自动化,published
+Bucket Elevator,斗式提升机,warehousing,仓储设备与自动化,published
+Cleated Belt Conveyor,挡边带输送机,warehousing,仓储设备与自动化,published
+Skate Wheel Conveyor,滚轮输送机,warehousing,仓储设备与自动化,published
+Ball Transfer Table,万向球台,warehousing,仓储设备与自动化,published
+Gravity Chute,重力滑槽,warehousing,仓储设备与自动化,published
+Spiral Chute,螺旋滑槽,warehousing,仓储设备与自动化,published
+Photoelectric Sensor,光电传感器,warehousing,仓储设备与自动化,published
+Proximity Sensor,接近传感器,warehousing,仓储设备与自动化,published
+Scanner Tunnel,扫描隧道,warehousing,仓储设备与自动化,published
+DWS (Dimension-Weight-Scan),体积称重扫描一体机,warehousing,仓储设备与自动化,published
+PLC (Programmable Logic Controller),可编程逻辑控制器,warehousing,仓储设备与自动化,published
+VFD (Variable Frequency Drive),变频器,warehousing,仓储设备与自动化,published
+Palletizer,码垛机,warehousing,仓储设备与自动化,published
+Layer Palletizer,层码式码垛机,warehousing,仓储设备与自动化,published
+High-Level Palletizer,高位码垛机,warehousing,仓储设备与自动化,published
+Low-Level Palletizer,低位码垛机,warehousing,仓储设备与自动化,published
+Depalletizer,拆垛机,warehousing,仓储设备与自动化,published
+Palletizing Robot,码垛机器人,warehousing,仓储设备与自动化,published
+Cartesian Robot,直角坐标机器人,warehousing,仓储设备与自动化,published
+Vacuum Gripper,真空吸盘夹具,warehousing,仓储设备与自动化,published
+Layer Gripper,整层夹具,warehousing,仓储设备与自动化,published
+Vacuum Tube Lifter,真空管吊,warehousing,仓储设备与自动化,published
+Jib Crane,悬臂起重机,warehousing,仓储设备与自动化,published
+Chain Hoist,环链葫芦,warehousing,仓储设备与自动化,published
+Rotary Arm Stretch Wrapper,悬臂式缠绕机,warehousing,仓储设备与自动化,published
+Ring Stretch Wrapper,环体缠绕机,warehousing,仓储设备与自动化,published
+Shrink Tunnel,热收缩炉,warehousing,仓储设备与自动化,published
+Label Applicator,贴标机,warehousing,仓储设备与自动化,published
+Vacuum Packing Machine,真空包装机,warehousing,仓储设备与自动化,published
+Sealing Machine,封口机,warehousing,仓储设备与自动化,published
+PET Strapping,PET打包带,warehousing,仓储设备与自动化,published
+Layer Pad,层垫板,warehousing,仓储设备与自动化,published
+Layer Pattern,码垛样式,warehousing,仓储设备与自动化,published
+Pallet Dispenser,托盘分配器,warehousing,仓储设备与自动化,published
+Pallet Magazine,托盘仓,warehousing,仓储设备与自动化,published
+ASRS (Automated Storage and Retrieval System),自动化立体库,warehousing,仓储设备与自动化,published
+Multi-Tier Shuttle,多层穿梭车,warehousing,仓储设备与自动化,published
+Mother-Child Shuttle,母子车,warehousing,仓储设备与自动化,published
+RGV (Rail Guided Vehicle),有轨穿梭车,warehousing,仓储设备与自动化,published
+Picking Robot,拣选机器人,warehousing,仓储设备与自动化,published
+ERP (Enterprise Resource Planning),企业资源计划,warehousing,仓储设备与自动化,published
+SKU (Stock Keeping Unit),库存单位,warehousing,仓储设备与自动化,published
+Shipping Station,发货工位,warehousing,仓储设备与自动化,published
+Lot Tracking,批次追踪,warehousing,仓储设备与自动化,published
+ASN (Advance Shipping Notice),预到货通知,warehousing,仓储设备与自动化,published
+1D Barcode,一维条码,warehousing,仓储设备与自动化,published
+2D Barcode,二维条码,warehousing,仓储设备与自动化,published
+Check Digit,校验位,warehousing,仓储设备与自动化,published
+Code 39,Code 39码,warehousing,仓储设备与自动化,published
+EAN-8,EAN-8码,warehousing,仓储设备与自动化,published
+UPC-A,UPC-A码,warehousing,仓储设备与自动化,published
+UPC-E,UPC-E码,warehousing,仓储设备与自动化,published
+Interleaved 2 of 5,交插二五码,warehousing,仓储设备与自动化,published
+Human Readable,人工可读字符,warehousing,仓储设备与自动化,published
+Thermal Printer,热敏打印机,warehousing,仓储设备与自动化,published
+Thermal Transfer Printer,热转印打印机,warehousing,仓储设备与自动化,published
+Direct Thermal Printer,直热式打印机,warehousing,仓储设备与自动化,published
+Barcode Ribbon,条码碳带,warehousing,仓储设备与自动化,published
+Handheld Barcode Scanner,手持条码扫描器,warehousing,仓储设备与自动化,published
+Wireless Scanner,无线扫描枪,warehousing,仓储设备与自动化,published
+2D Imager,二维影像扫描器,warehousing,仓储设备与自动化,published
+Fixed-Mount Scanner,固定式扫描器,warehousing,仓储设备与自动化,published
+Omnidirectional Scanner,全向扫描平台,warehousing,仓储设备与自动化,published
+Ring Scanner,指环扫描器,warehousing,仓储设备与自动化,published
+Mobile Computer,移动数据终端,warehousing,仓储设备与自动化,published
+Barcode Verifier,条码检测仪,warehousing,仓储设备与自动化,published
+RFID Inlay,RFID嵌体,warehousing,仓储设备与自动化,published
+Fixed RFID Reader,固定式RFID读写器,warehousing,仓储设备与自动化,published
+Handheld RFID Reader,手持RFID读写器,warehousing,仓储设备与自动化,published
 RFID Antenna,RFID天线,warehousing,仓储设备与自动化,pending
 RFID Printer,RFID打印机,warehousing,仓储设备与自动化,pending
 RFID Middleware,RFID中间件,warehousing,仓储设备与自动化,pending
