@@ -19923,12 +19923,12 @@ Barcode Verifier,条码检测仪,warehousing,仓储设备与自动化,published
 RFID Inlay,RFID嵌体,warehousing,仓储设备与自动化,published
 Fixed RFID Reader,固定式RFID读写器,warehousing,仓储设备与自动化,published
 Handheld RFID Reader,手持RFID读写器,warehousing,仓储设备与自动化,published
-RFID Antenna,RFID天线,warehousing,仓储设备与自动化,pending
-RFID Printer,RFID打印机,warehousing,仓储设备与自动化,pending
-RFID Middleware,RFID中间件,warehousing,仓储设备与自动化,pending
-HF RFID,高频RFID,warehousing,仓储设备与自动化,pending
-NFC (Near Field Communication),近场通信,warehousing,仓储设备与自动化,pending
-EPC Gen2,EPC Gen2标准,warehousing,仓储设备与自动化,pending
-Read Rate,识读率,warehousing,仓储设备与自动化,pending
+RFID Antenna,RFID天线,warehousing,仓储设备与自动化,published
+RFID Printer,RFID打印机,warehousing,仓储设备与自动化,published
+RFID Middleware,RFID中间件,warehousing,仓储设备与自动化,published
+HF RFID,高频RFID,warehousing,仓储设备与自动化,published
+NFC (Near Field Communication),近场通信,warehousing,仓储设备与自动化,published
+EPC Gen2,EPC Gen2标准,warehousing,仓储设备与自动化,published
+Read Rate,识读率,warehousing,仓储设备与自动化,published
 BLE Beacon,蓝牙信标,warehousing,仓储设备与自动化,pending
 UWB Tracking,UWB定位,warehousing,仓储设备与自动化,pending
