@@ -19528,8 +19528,8 @@ export packaging,出口包装,special-cargo,汽车与化工物流,published
 honeycomb packaging,蜂窝包装,special-cargo,汽车与化工物流,published
 small parts storage,小件存储,special-cargo,汽车与化工物流,published
 miniload,小型自动存取系统,special-cargo,汽车与化工物流,published
-automated small parts warehouse,自动化小件仓库,special-cargo,汽车与化工物流,pending
-high-bay warehouse,高位立体仓库,special-cargo,汽车与化工物流,pending
+automated small parts warehouse,自动化小件仓库,special-cargo,汽车与化工物流,published
+high-bay warehouse,高位立体仓库,special-cargo,汽车与化工物流,published
 sub-assembly,分装作业,special-cargo,汽车与化工物流,published
 supervisor system (SV),监督调度系统,special-cargo,汽车与化工物流,published
 plant logistics control system,工厂物流控制系统,special-cargo,汽车与化工物流,published
@@ -19626,104 +19626,104 @@ composite drum,复合桶,special-cargo,汽车与化工物流,published
 remanufactured drum,再造桶,special-cargo,汽车与化工物流,published
 hazardous materials (HAZMAT),危险物料,special-cargo,汽车与化工物流,published
 self-reactive substance,自反应物质,special-cargo,汽车与化工物流,published
-toxicity,毒性,special-cargo,汽车与化工物流,pending
-placard,危险性公告牌,special-cargo,汽车与化工物流,pending
-environmentally hazardous substance,环境有害物质,special-cargo,汽车与化工物流,pending
-generic entry,通用条目,special-cargo,汽车与化工物流,pending
-dangerous goods list,危险货物一览表,special-cargo,汽车与化工物流,pending
-separation distances,分隔距离,special-cargo,汽车与化工物流,pending
-dangerous goods packer,危险货物包装人,special-cargo,汽车与化工物流,pending
-DG declaration signatory,危险品申报签字人,special-cargo,汽车与化工物流,pending
-Dangerous Goods Safety Adviser (DGSA),危险货物安全顾问,special-cargo,汽车与化工物流,pending
-ADR (European Agreement on the International Carriage of Dangerous Goods by Road),国际公路危险货物运输协定,special-cargo,汽车与化工物流,pending
-ADR instructions in writing,ADR 书面指示,special-cargo,汽车与化工物流,pending
-tunnel category,隧道类别,special-cargo,汽车与化工物流,pending
-vehicle for dangerous goods,危险货物运输车辆,special-cargo,汽车与化工物流,pending
-orange plate,橙色标志牌,special-cargo,汽车与化工物流,pending
-ADR safety adviser certificate,ADR 安全顾问证书,special-cargo,汽车与化工物流,pending
-RID (Regulations Concerning the International Carriage of Dangerous Goods by Rail),国际铁路危险货物运输规则,special-cargo,汽车与化工物流,pending
-ADN,欧洲内河航运危险货物协定,special-cargo,汽车与化工物流,pending
-IMDG Code supplement,IMDG 规则补充本,special-cargo,汽车与化工物流,pending
-IMDG amendments,IMDG 修正案,special-cargo,汽车与化工物流,pending
-IMDG stowage categories,IMDG 积载类别,special-cargo,汽车与化工物流,pending
-IMDG segregation groups,IMDG 隔离组,special-cargo,汽车与化工物流,pending
-multimodal dangerous goods form (MDGF),多式联运危险货物申报表,special-cargo,汽车与化工物流,pending
-IMDG limited quantities,IMDG 限量危险货物,special-cargo,汽车与化工物流,pending
-IMDG excepted quantities,IMDG 豁免数量,special-cargo,汽车与化工物流,pending
-IMDG control temperature,IMDG 控制温度,special-cargo,汽车与化工物流,pending
-IMDG emergency temperature,IMDG 应急温度,special-cargo,汽车与化工物流,pending
-self-accelerating polymerization temperature (SAPT),自加速聚合温度,special-cargo,汽车与化工物流,pending
-cargo transport unit (CTU),货物运输组件,special-cargo,汽车与化工物流,pending
-IMDG placarding,IMDG 公告牌加贴,special-cargo,汽车与化工物流,pending
-IMDG fumigated cargo transport unit,IMDG 熏蒸货物运输组件,special-cargo,汽车与化工物流,pending
-IMDG transport document,IMDG 运输文件,special-cargo,汽车与化工物流,pending
-IMDG consignment procedures,IMDG 托运程序,special-cargo,汽车与化工物流,pending
-IMDG training requirements,IMDG 培训要求,special-cargo,汽车与化工物流,pending
-IMDG security provisions,IMDG 保安条款,special-cargo,汽车与化工物流,pending
-temperature control label,温控标签,special-cargo,汽车与化工物流,pending
-self-reactive label,自反应物质标签,special-cargo,汽车与化工物流,pending
-organic peroxide label,有机过氧化物标签,special-cargo,汽车与化工物流,pending
-severe marine pollutant,严重海洋污染物,special-cargo,汽车与化工物流,pending
-EmS fire schedule,火灾应急措施表,special-cargo,汽车与化工物流,pending
-EmS spillage schedule,泄漏应急措施表,special-cargo,汽车与化工物流,pending
-IMDG Annex 3,IMDG 附录 3,special-cargo,汽车与化工物流,pending
-cargo transport unit marking,货物运输组件标记,special-cargo,汽车与化工物流,pending
-placard placement,公告牌张贴位置,special-cargo,汽车与化工物流,pending
-packaged dangerous goods consignment,包装危险货物托运,special-cargo,汽车与化工物流,pending
-IMDG Annex 1,IMDG 第 1 附录,special-cargo,汽车与化工物流,pending
-IMDG Annex 2,IMDG 第 2 附录,special-cargo,汽车与化工物流,pending
-IMDG annual amendments,IMDG 年度修正,special-cargo,汽车与化工物流,pending
-packaging conformity assessment,包装符合性评定,special-cargo,汽车与化工物流,pending
-stowage code,积载代码,special-cargo,汽车与化工物流,pending
-segregation code,隔离代码,special-cargo,汽车与化工物流,pending
-container packing requirements,集装箱装箱要求,special-cargo,汽车与化工物流,pending
-UN Model Regulations (Orange Book),联合国危险货物运输规章范本（橘皮书）,special-cargo,汽车与化工物流,pending
-IBC Code (International Code for the Construction and Equipment of Ships Carrying Dangerous Chemicals in Bulk),国际散装运输危险化学品船舶构造与设备规范,special-cargo,汽车与化工物流,pending
-IGC Code (International Code for the Construction and Equipment of Ships Carrying Liquefied Gases in Bulk),国际散装运输液化气体船舶构造与设备规范,special-cargo,汽车与化工物流,pending
-liquefied gas carrier,液化气体船,special-cargo,汽车与化工物流,pending
-bulk liquid chemicals,散装液体化学品,special-cargo,汽车与化工物流,pending
-cargo hose,货物软管,special-cargo,汽车与化工物流,pending
-cargo tank,货物液舱,special-cargo,汽车与化工物流,pending
-cargo pump room,货物泵舱,special-cargo,汽车与化工物流,pending
-cargo compatibility,货物相容性,special-cargo,汽车与化工物流,pending
-cargo transfer procedures,货物转移程序,special-cargo,汽车与化工物流,pending
-IMO field manual,IMO 现场手册,special-cargo,汽车与化工物流,pending
-MARPOL Annex III harmful substances,防止海运包装形式有害物质污染规则,special-cargo,汽车与化工物流,pending
-hazardous and noxious substances (HNS),危险和有害物质,special-cargo,汽车与化工物流,pending
-chemical logistics,化学品物流,special-cargo,汽车与化工物流,pending
-chemical supply chain,化学品供应链,special-cargo,汽车与化工物流,pending
-chemical distribution,化学品分销,special-cargo,汽车与化工物流,pending
-palletized liquid cargo,托盘化液体货物,special-cargo,汽车与化工物流,pending
-flexibag,液体集装袋,special-cargo,汽车与化工物流,pending
-drumming service,灌桶服务,special-cargo,汽车与化工物流,pending
-decanting,分装,special-cargo,汽车与化工物流,pending
-blending service,掺混服务,special-cargo,汽车与化工物流,pending
-chemical blending,化学品掺混,special-cargo,汽车与化工物流,pending
-bonded chemical warehouse,保税化学品仓库,special-cargo,汽车与化工物流,pending
-chemical warehouse,化学品仓库,special-cargo,汽车与化工物流,pending
-segregated storage,分区储存,special-cargo,汽车与化工物流,pending
-temperature-controlled chemical storage,控温化学品储存,special-cargo,汽车与化工物流,pending
-chemical handling,化学品搬运,special-cargo,汽车与化工物流,pending
-cleaning certificate,清洗证书,special-cargo,汽车与化工物流,pending
-pre-shipment tank inspection,装运前罐体检验,special-cargo,汽车与化工物流,pending
-tank container suitability inspection,罐箱适载性检验,special-cargo,汽车与化工物流,pending
-chemical discharge,化学品卸货,special-cargo,汽车与化工物流,pending
-hazard and operability study (HAZOP),危险与可操作性分析,special-cargo,汽车与化工物流,pending
-process safety management,过程安全管理,special-cargo,汽车与化工物流,pending
-responsible care,责任关怀,special-cargo,汽车与化工物流,pending
-safety data sheet (SDS),安全数据单,special-cargo,汽车与化工物流,pending
-GHS label,GHS 标签,special-cargo,汽车与化工物流,pending
-flammable liquid,易燃液体,special-cargo,汽车与化工物流,pending
-flammable solid,易燃固体,special-cargo,汽车与化工物流,pending
-oxidizing substance,氧化性物质,special-cargo,汽车与化工物流,pending
-toxic substance,毒性物质,special-cargo,汽车与化工物流,pending
-corrosive substance,腐蚀性物质,special-cargo,汽车与化工物流,pending
-inhalation toxicity,吸入毒性,special-cargo,汽车与化工物流,pending
-chronic aquatic toxicity,慢性水生毒性,special-cargo,汽车与化工物流,pending
-acute aquatic toxicity,急性水生毒性,special-cargo,汽车与化工物流,pending
-GHS (Globally Harmonized System of Classification and Labelling of Chemicals),全球化学品统一分类和标签制度,special-cargo,汽车与化工物流,pending
-GHS hazard statement,危险性说明,special-cargo,汽车与化工物流,pending
-GHS precautionary statement,防范说明,special-cargo,汽车与化工物流,pending
+toxicity,毒性,special-cargo,汽车与化工物流,published
+placard,危险性公告牌,special-cargo,汽车与化工物流,published
+environmentally hazardous substance,环境有害物质,special-cargo,汽车与化工物流,published
+generic entry,通用条目,special-cargo,汽车与化工物流,published
+dangerous goods list,危险货物一览表,special-cargo,汽车与化工物流,published
+separation distances,分隔距离,special-cargo,汽车与化工物流,published
+dangerous goods packer,危险货物包装人,special-cargo,汽车与化工物流,published
+DG declaration signatory,危险品申报签字人,special-cargo,汽车与化工物流,published
+Dangerous Goods Safety Adviser (DGSA),危险货物安全顾问,special-cargo,汽车与化工物流,published
+ADR (European Agreement on the International Carriage of Dangerous Goods by Road),国际公路危险货物运输协定,special-cargo,汽车与化工物流,published
+ADR instructions in writing,ADR 书面指示,special-cargo,汽车与化工物流,published
+tunnel category,隧道类别,special-cargo,汽车与化工物流,published
+vehicle for dangerous goods,危险货物运输车辆,special-cargo,汽车与化工物流,published
+orange plate,橙色标志牌,special-cargo,汽车与化工物流,published
+ADR safety adviser certificate,ADR 安全顾问证书,special-cargo,汽车与化工物流,published
+RID (Regulations Concerning the International Carriage of Dangerous Goods by Rail),国际铁路危险货物运输规则,special-cargo,汽车与化工物流,published
+ADN,欧洲内河航运危险货物协定,special-cargo,汽车与化工物流,published
+IMDG Code supplement,IMDG 规则补充本,special-cargo,汽车与化工物流,published
+IMDG amendments,IMDG 修正案,special-cargo,汽车与化工物流,published
+IMDG stowage categories,IMDG 积载类别,special-cargo,汽车与化工物流,published
+IMDG segregation groups,IMDG 隔离组,special-cargo,汽车与化工物流,published
+multimodal dangerous goods form (MDGF),多式联运危险货物申报表,special-cargo,汽车与化工物流,published
+IMDG limited quantities,IMDG 限量危险货物,special-cargo,汽车与化工物流,published
+IMDG excepted quantities,IMDG 豁免数量,special-cargo,汽车与化工物流,published
+IMDG control temperature,IMDG 控制温度,special-cargo,汽车与化工物流,published
+IMDG emergency temperature,IMDG 应急温度,special-cargo,汽车与化工物流,published
+self-accelerating polymerization temperature (SAPT),自加速聚合温度,special-cargo,汽车与化工物流,published
+cargo transport unit (CTU),货物运输组件,special-cargo,汽车与化工物流,published
+IMDG placarding,IMDG 公告牌加贴,special-cargo,汽车与化工物流,published
+IMDG fumigated cargo transport unit,IMDG 熏蒸货物运输组件,special-cargo,汽车与化工物流,published
+IMDG transport document,IMDG 运输文件,special-cargo,汽车与化工物流,published
+IMDG consignment procedures,IMDG 托运程序,special-cargo,汽车与化工物流,published
+IMDG training requirements,IMDG 培训要求,special-cargo,汽车与化工物流,published
+IMDG security provisions,IMDG 保安条款,special-cargo,汽车与化工物流,published
+temperature control label,温控标签,special-cargo,汽车与化工物流,published
+self-reactive label,自反应物质标签,special-cargo,汽车与化工物流,published
+organic peroxide label,有机过氧化物标签,special-cargo,汽车与化工物流,published
+severe marine pollutant,严重海洋污染物,special-cargo,汽车与化工物流,published
+EmS fire schedule,火灾应急措施表,special-cargo,汽车与化工物流,published
+EmS spillage schedule,泄漏应急措施表,special-cargo,汽车与化工物流,published
+IMDG Annex 3,IMDG 附录 3,special-cargo,汽车与化工物流,published
+cargo transport unit marking,货物运输组件标记,special-cargo,汽车与化工物流,published
+placard placement,公告牌张贴位置,special-cargo,汽车与化工物流,published
+packaged dangerous goods consignment,包装危险货物托运,special-cargo,汽车与化工物流,published
+IMDG Annex 1,IMDG 第 1 附录,special-cargo,汽车与化工物流,published
+IMDG Annex 2,IMDG 第 2 附录,special-cargo,汽车与化工物流,published
+IMDG annual amendments,IMDG 年度修正,special-cargo,汽车与化工物流,published
+packaging conformity assessment,包装符合性评定,special-cargo,汽车与化工物流,published
+stowage code,积载代码,special-cargo,汽车与化工物流,published
+segregation code,隔离代码,special-cargo,汽车与化工物流,published
+container packing requirements,集装箱装箱要求,special-cargo,汽车与化工物流,published
+UN Model Regulations (Orange Book),联合国危险货物运输规章范本（橘皮书）,special-cargo,汽车与化工物流,published
+IBC Code (International Code for the Construction and Equipment of Ships Carrying Dangerous Chemicals in Bulk),国际散装运输危险化学品船舶构造与设备规范,special-cargo,汽车与化工物流,published
+IGC Code (International Code for the Construction and Equipment of Ships Carrying Liquefied Gases in Bulk),国际散装运输液化气体船舶构造与设备规范,special-cargo,汽车与化工物流,published
+liquefied gas carrier,液化气体船,special-cargo,汽车与化工物流,published
+bulk liquid chemicals,散装液体化学品,special-cargo,汽车与化工物流,published
+cargo hose,货物软管,special-cargo,汽车与化工物流,published
+cargo tank,货物液舱,special-cargo,汽车与化工物流,published
+cargo pump room,货物泵舱,special-cargo,汽车与化工物流,published
+cargo compatibility,货物相容性,special-cargo,汽车与化工物流,published
+cargo transfer procedures,货物转移程序,special-cargo,汽车与化工物流,published
+IMO field manual,IMO 现场手册,special-cargo,汽车与化工物流,published
+MARPOL Annex III harmful substances,防止海运包装形式有害物质污染规则,special-cargo,汽车与化工物流,published
+hazardous and noxious substances (HNS),危险和有害物质,special-cargo,汽车与化工物流,published
+chemical logistics,化学品物流,special-cargo,汽车与化工物流,published
+chemical supply chain,化学品供应链,special-cargo,汽车与化工物流,published
+chemical distribution,化学品分销,special-cargo,汽车与化工物流,published
+palletized liquid cargo,托盘化液体货物,special-cargo,汽车与化工物流,published
+flexibag,液体集装袋,special-cargo,汽车与化工物流,published
+drumming service,灌桶服务,special-cargo,汽车与化工物流,published
+decanting,分装,special-cargo,汽车与化工物流,published
+blending service,掺混服务,special-cargo,汽车与化工物流,published
+chemical blending,化学品掺混,special-cargo,汽车与化工物流,published
+bonded chemical warehouse,保税化学品仓库,special-cargo,汽车与化工物流,published
+chemical warehouse,化学品仓库,special-cargo,汽车与化工物流,published
+segregated storage,分区储存,special-cargo,汽车与化工物流,published
+temperature-controlled chemical storage,控温化学品储存,special-cargo,汽车与化工物流,published
+chemical handling,化学品搬运,special-cargo,汽车与化工物流,published
+cleaning certificate,清洗证书,special-cargo,汽车与化工物流,published
+pre-shipment tank inspection,装运前罐体检验,special-cargo,汽车与化工物流,published
+tank container suitability inspection,罐箱适载性检验,special-cargo,汽车与化工物流,published
+chemical discharge,化学品卸货,special-cargo,汽车与化工物流,published
+hazard and operability study (HAZOP),危险与可操作性分析,special-cargo,汽车与化工物流,published
+process safety management,过程安全管理,special-cargo,汽车与化工物流,published
+responsible care,责任关怀,special-cargo,汽车与化工物流,published
+safety data sheet (SDS),安全数据单,special-cargo,汽车与化工物流,published
+GHS label,GHS 标签,special-cargo,汽车与化工物流,published
+flammable liquid,易燃液体,special-cargo,汽车与化工物流,published
+flammable solid,易燃固体,special-cargo,汽车与化工物流,published
+oxidizing substance,氧化性物质,special-cargo,汽车与化工物流,published
+toxic substance,毒性物质,special-cargo,汽车与化工物流,published
+corrosive substance,腐蚀性物质,special-cargo,汽车与化工物流,published
+inhalation toxicity,吸入毒性,special-cargo,汽车与化工物流,published
+chronic aquatic toxicity,慢性水生毒性,special-cargo,汽车与化工物流,published
+acute aquatic toxicity,急性水生毒性,special-cargo,汽车与化工物流,published
+GHS (Globally Harmonized System of Classification and Labelling of Chemicals),全球化学品统一分类和标签制度,special-cargo,汽车与化工物流,published
+GHS hazard statement,危险性说明,special-cargo,汽车与化工物流,published
+GHS precautionary statement,防范说明,special-cargo,汽车与化工物流,published
 GHS signal word,信号词,special-cargo,汽车与化工物流,pending
 GHS pictogram,象形图,special-cargo,汽车与化工物流,pending
 GHS hazard class,危险性类别,special-cargo,汽车与化工物流,pending
