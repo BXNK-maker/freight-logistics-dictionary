@@ -1,7 +1,7 @@
 ---
 title: "automotive export logistics"
 linkTitle: "汽车出口物流"
-date: 2026-12-20
+date: 2026-12-21
 type: docs
 subcategory: "汽车与化工物流"
 ---
@@ -9,31 +9,31 @@ subcategory: "汽车与化工物流"
 > 📖 分类：**特殊货物** / 汽车与化工物流　｜　automotive export logistics = 汽车出口物流
 
 ## 定义
-汽车出口物流是指将整车或汽车零部件从生产国通过海运、铁运、空运或公路等综合运输方式安全、高效地运送至目的国市场的专业物流服务。该领域涵盖从工厂提货、港口集港、海关申报到最终交付的全链条供应链管理。
+汽车出口物流是指将整车或零部件从生产国通过海运、铁运、空运及公路运输等方式，安全高效地运送至目的国市场的专业供应链服务。它是国际物流中对时效、防损和特种设备要求极高的细分领域。
 
 ## 详细说明
-- 使用场景：主要服务于新能源汽车（EV）及传统燃油车的主机厂、外贸公司及海外经销商，满足大批量海外发运和售后备件全球调配的需求。
-- 关键规则或数字：整车出海通常采用滚装船（RORO）、集装箱（Container）或框架箱（Flat Rack）运输；对于新能源汽车，由于其搭载锂电池，在国际海运中被严格归类为第9类危险品（Class 9 Dangerous Goods），需提供严格的危包证、MSDS及UN38.3测试报告。
-- 实务注意事项：操作时必须重点关注目的国的准入标准、防腐蚀处理（如喷蜡或贴膜）、船期与滚装船舱位的提前锁定，以及严格遵循危险品电池的装箱与绑扎规范。
+- 使用场景：主要服务于中国及全球汽车主机厂（OEM）的海外整车出口、CKD（全散件）及零部件全球调拨。
+- 关键规则或数字：目前中国汽车出口主要采用滚装船（Ro-Ro）和集装箱（Container）两种模式；其中滚装船舱位长期紧张，而集装箱运输需严格遵守IMO关于新能源汽车电池的危险品运输规则（如UN3480/UN3481）。
+- 实务注意事项：必须关注目的国复杂的准入标准（如环保法规、左/右舵要求）、海关原产地证明（如RCEP原产地证），以及港口堆场的防腐蚀和防剐蹭管理。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 汽车滚装船 | Pure Car and Truck Carrier (PCTC) / Ro-Ro Vessel |
-| 危险品申报 | Dangerous Goods Declaration (DGD) |
-| 框架箱运输 | Flat Rack Container Transportation |
-| 绑定与加固 | Lashing and Securing |
+| 汽车滚装船 | Pure Car and Truck Carrier (PCTC) |
+| 全散件组装 | Completely Knocked Down (CKD) |
+| 框架箱装车 | Cradle-lashing (Containerized) |
+| 远洋运输 | Ocean Freight |
 
 ## 相关术语
-- - Roll-on/Roll-off (滚装运输)
-- - Dangerous Goods Declaration (危险品申报)
-- - Flat Rack Container (框架箱)
-- - Port of Loading (装运港)
+- Roll-on/Roll-off（滚装滚卸）
+- Dangerous Goods Declaration（危险品申报）
+- Master Bill of Lading（海运提单）
+- Custom Clearance（海关清关）
 
 ## 常见误区
-- 误认为新能源汽车可以按照普通普货车进行常规集装箱出口，忽略了其属于危险品需特殊申报和符合IMO国际海运标准的要求。
-- 忽视了目的国针对进口汽车的环保与环保防污要求，未做底盘清洁或防腐处理导致在目的港清关受阻。
+- 认为新能源汽车可以按照普通普货直接装箱出口，忽视了其属于锂电池危险品必须合规申报的法规。
+- 混淆了CKD（全散件）和CBU（整车）在报关和包装上的巨大差异，导致运费成本核算错误。
 
 ---
 

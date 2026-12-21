@@ -1,7 +1,7 @@
 ---
 title: "containerized vehicle shipment"
 linkTitle: "整车集装箱运输"
-date: 2026-12-20
+date: 2026-12-21
 type: docs
 subcategory: "汽车与化工物流"
 ---
@@ -9,36 +9,31 @@ subcategory: "汽车与化工物流"
 > 📖 分类：**特殊货物** / 汽车与化工物流　｜　containerized vehicle shipment = 整车集装箱运输
 
 ## 定义
-
-Containerized vehicle shipment（整车集装箱运输）是指将整辆汽车装入标准的国际航运集装箱内，并通过海运、铁路或公路进行跨区域运输的物流模式。这种方式能够为车辆提供全封闭的物理保护，广泛应用于高档汽车、特种车辆及成车出口的国际物流中。
+Containerized vehicle shipment（整车集装箱运输）是指将整辆汽车装入标准的干货集装箱（通常为40英尺高柜）内，通过海运、铁运或公路进行跨区域运输的物流模式。这种方式常用于高价值汽车、新能源汽车及大批量商品车的国际物流。
 
 ## 详细说明
-
-- 使用场景：主要适用于高价值轿车、新能源汽车、古董车以及不适合传统滚装运输（Ro-Ro）的批量商品车出口。
-- 关键规则与操作：通常使用 40 英尺高柜（40HQ），通过专业的车轮固定器（Wheel Chocks）、绑扎带（Lashing Straps）和垫木将车辆牢固固定在箱底，防止在运输途中发生移位或碰撞。
-- 实务注意事项：装箱前必须严格按照船公司要求进行电瓶断电、排空燃油至安全标准（通常要求油量低于 1/4 或排空），并提供非危险品保函。同时，需注意目的地国家对于木质包装的熏蒸检疫要求。
+- 使用场景：主要适用于豪车、老爷车、未上市的新车型，以及对防尘、防雨、防盗有极高要求的长距离跨国汽车运输。
+- 关键规则与操作：通常一个40尺高柜（40'HC）可装载2-4辆普通轿车，具体取决于车辆尺寸。车辆装箱后必须在集装箱内使用专业的轮毂绑扎带和底盘固定装置（Lashing & Chocking），防止运输途中发生晃动碰撞。
+- 实务注意事项：在海运出口前，必须确认目的港海关对二手车或新能源车电池（危险品属性）的申报要求。同时，装箱时通常需要将车身油箱燃油抽至安全液位（一般不超过1/4或排空），新能源车需确保电量符合航运安全标准（通常建议SOC在30%-50%之间）。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 整车集装箱运输 | Containerized vehicle shipment |
-| 车辆绑扎与固定 | Vehicle lashing and securing |
-| 滚装船运输 | Roll-on/Roll-off (Ro-Ro) shipment |
-| 集装箱内装箱 | Container stuffing / Container loading |
-| 危险品申报 | Dangerous goods declaration (DG declaration) |
+| 整车集装箱运输 | Containerized vehicle shipment / Car in container |
+| 集装箱绑扎与固定 | Container lashing and securing |
+| 汽车专用装箱支架 | Car racking system / Car rack |
+| 危险品电池申报 | Dangerous goods battery declaration |
 
 ## 相关术语
-
-- Roll-on/Roll-off (Ro-Ro)（滚装船运输）
-- Flat Rack Container (FR)（框架集装箱）
-- Container Freight Station (CFS)（集装箱货运站）
-- Bill of Lading (B/L)（提单）
+- Ro-Ro shipping（滚装船运输）
+- Flat rack container（框架集装箱）
+- Lashing and securing（绑扎与加固）
+- Dangerous goods declaration（危险品申报）
 
 ## 常见误区
-
-- 误区一：认为所有类型的汽车都可以直接装进普通集装箱。实际上，超长、超宽的特种车辆或大型SUV可能无法进入标准 40 尺集装箱，需使用框架箱或选择滚装船。
-- 误区二：认为汽车装箱后不需要额外购买海运一切险。虽然集装箱防护较好，但在装卸箱（Stuffing/Unstripping）和海上颠簸过程中仍存在划伤、碰撞风险，建议购买涵盖装卸风险的运输险。
+- 误区一：认为整车集装箱运输的运费一定比滚装船运输贵。实际上，在某些航线上，当几辆车拼箱或利用回程集装箱时，集装箱运输的综合成本可能更具优势。
+- 误区二：认为车辆开进集装箱后就可以直接锁门走人。集装箱内的固定（Lashing）要求极其严格，若未做专业加固，轻则导致车辆报废，重则危及船舶航行安全。
 
 ---
 

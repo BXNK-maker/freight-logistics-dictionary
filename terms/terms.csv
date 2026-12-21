@@ -19526,106 +19526,106 @@ large load carrier (GLT),大载具箱,special-cargo,汽车与化工物流,publis
 one-way packaging,一次性包装,special-cargo,汽车与化工物流,published
 export packaging,出口包装,special-cargo,汽车与化工物流,published
 honeycomb packaging,蜂窝包装,special-cargo,汽车与化工物流,published
-small parts storage,小件存储,special-cargo,汽车与化工物流,pending
-miniload,小型自动存取系统,special-cargo,汽车与化工物流,pending
+small parts storage,小件存储,special-cargo,汽车与化工物流,published
+miniload,小型自动存取系统,special-cargo,汽车与化工物流,published
 automated small parts warehouse,自动化小件仓库,special-cargo,汽车与化工物流,pending
 high-bay warehouse,高位立体仓库,special-cargo,汽车与化工物流,pending
-sub-assembly,分装作业,special-cargo,汽车与化工物流,pending
-supervisor system (SV),监督调度系统,special-cargo,汽车与化工物流,pending
-plant logistics control system,工厂物流控制系统,special-cargo,汽车与化工物流,pending
-material flow system,物料流系统,special-cargo,汽车与化工物流,pending
-order release management,订单释放管理,special-cargo,汽车与化工物流,pending
-delivery schedule,交付日程,special-cargo,汽车与化工物流,pending
-call-off schedule,呼叫计划,special-cargo,汽车与化工物流,pending
-weekly call-off,周呼叫,special-cargo,汽车与化工物流,pending
-daily call-off,日呼叫,special-cargo,汽车与化工物流,pending
-shipping window,发运时间窗,special-cargo,汽车与化工物流,pending
-delivery time window,交付时间窗,special-cargo,汽车与化工物流,pending
-line stoppage,产线停线,special-cargo,汽车与化工物流,pending
-line downtime,产线停机时间,special-cargo,汽车与化工物流,pending
-line downtime penalty,停线违约金,special-cargo,汽车与化工物流,pending
-expedited freight,紧急运输,special-cargo,汽车与化工物流,pending
-airfreight escalation,空运升级,special-cargo,汽车与化工物流,pending
-emergency parts supply,紧急件供应,special-cargo,汽车与化工物流,pending
-shortage list,缺件清单,special-cargo,汽车与化工物流,pending
-days of supply,供应天数,special-cargo,汽车与化工物流,pending
-inventory turns,库存周转次数,special-cargo,汽车与化工物流,pending
-throughput time,通过时间,special-cargo,汽车与化工物流,pending
-dock-to-line time,卸货到上线时间,special-cargo,汽车与化工物流,pending
-edging stock,边缘备料,special-cargo,汽车与化工物流,pending
-sequencing buffer,排序缓冲,special-cargo,汽车与化工物流,pending
-deconsolidation point,拆载点,special-cargo,汽车与化工物流,pending
-break-bulk deconsolidation,散货拆分,special-cargo,汽车与化工物流,pending
-order-to-delivery lead time,订单到交付周期,special-cargo,汽车与化工物流,pending
-supplier manual,供应商手册,special-cargo,汽车与化工物流,pending
-MMOG/LE assessment,全球物料管理运营指南评估,special-cargo,汽车与化工物流,pending
-VDA 6.3 process audit,VDA 6.3 过程审核,special-cargo,汽车与化工物流,pending
-VDA KLV standard,德国汽车工业循环包装标准,special-cargo,汽车与化工物流,pending
-VDA 5080 standard,德国小载具标准,special-cargo,汽车与化工物流,pending
-Odette standard,欧洲汽车物流 Odette 标准,special-cargo,汽车与化工物流,pending
-VDA 4915,德国汽车 EDI 发运通知标准,special-cargo,汽车与化工物流,pending
-VDA 4995,德国汽车 EDI 装箱单标准,special-cargo,汽车与化工物流,pending
-labelling standard,标签标准,special-cargo,汽车与化工物流,pending
-barcode label,条码标签,special-cargo,汽车与化工物流,pending
-2D data matrix code,二维矩阵码,special-cargo,汽车与化工物流,pending
-RFID tag,射频识别标签,special-cargo,汽车与化工物流,pending
-automotive export logistics,汽车出口物流,special-cargo,汽车与化工物流,pending
-vehicle export documentation,整车出口单证,special-cargo,汽车与化工物流,pending
-export vehicle customs clearance,整车出口报关,special-cargo,汽车与化工物流,pending
-bill of lading for ro-ro cargo,滚装货物提单,special-cargo,汽车与化工物流,pending
-containerized vehicle shipment,整车集装箱运输,special-cargo,汽车与化工物流,pending
-vehicle rack for container,集装箱内车辆托架,special-cargo,汽车与化工物流,pending
-40-foot HC container,40 英尺高柜集装箱,special-cargo,汽车与化工物流,pending
-car loading frame,装车框架,special-cargo,汽车与化工物流,pending
-vehicle lashing inside container,箱内车辆绑扎,special-cargo,汽车与化工物流,pending
-ro-ro cargo manifest,滚装货物舱单,special-cargo,汽车与化工物流,pending
-tank container leasing,罐箱租赁,special-cargo,汽车与化工物流,pending
-20-foot tank container,20 英尺罐箱,special-cargo,汽车与化工物流,pending
-tank lining,罐体内衬,special-cargo,汽车与化工物流,pending
-PTFE-lined tank,聚四氟乙烯内衬罐,special-cargo,汽车与化工物流,pending
-tank capacity,罐箱容积,special-cargo,汽车与化工物流,pending
-filling ratio,充装率,special-cargo,汽车与化工物流,pending
-filling density,充装密度,special-cargo,汽车与化工物流,pending
-testing of tank containers,罐箱检验,special-cargo,汽车与化工物流,pending
-2.5-year intermediate examination,罐箱 2.5 年中间检验,special-cargo,汽车与化工物流,pending
-5-year periodic examination,罐箱 5 年定期检验,special-cargo,汽车与化工物流,pending
-tank container frame,罐箱框架,special-cargo,汽车与化工物流,pending
-top discharge,上卸料,special-cargo,汽车与化工物流,pending
-bottom discharge,下卸料,special-cargo,汽车与化工物流,pending
-sight glass,视镜,special-cargo,汽车与化工物流,pending
-butterfly valve,蝶阀,special-cargo,汽车与化工物流,pending
-foot valve,底阀,special-cargo,汽车与化工物流,pending
-air relief valve,泄压阀,special-cargo,汽车与化工物流,pending
-rupture disc,爆破片,special-cargo,汽车与化工物流,pending
-safety valve,安全阀,special-cargo,汽车与化工物流,pending
-spill containment,泄漏围控,special-cargo,汽车与化工物流,pending
-steam heating,蒸汽加热,special-cargo,汽车与化工物流,pending
-electric heating,电加热,special-cargo,汽车与化工物流,pending
-thermal oil heating,导热油加热,special-cargo,汽车与化工物流,pending
-heating jacket,加热夹套,special-cargo,汽车与化工物流,pending
-insulated tank,保温罐,special-cargo,汽车与化工物流,pending
-tank cladding,罐体包覆层,special-cargo,汽车与化工物流,pending
-vacuum insulated tank,真空绝热罐,special-cargo,汽车与化工物流,pending
-cryogenic liquefied gas,低温液化气体,special-cargo,汽车与化工物流,pending
-ethylene,乙烯,special-cargo,汽车与化工物流,pending
-ethylene transport,乙烯运输,special-cargo,汽车与化工物流,pending
-pressure tank,压力罐,special-cargo,汽车与化工物流,pending
-multi-layer insulation,多层绝热,special-cargo,汽车与化工物流,pending
-boil-off gas,蒸发气体,special-cargo,汽车与化工物流,pending
-composite IBC,复合式中型散装容器,special-cargo,汽车与化工物流,pending
-wooden IBC,木制中型散装容器,special-cargo,汽车与化工物流,pending
-steel IBC,钢制中型散装容器,special-cargo,汽车与化工物流,pending
-flexible IBC,柔性中型散装容器,special-cargo,汽车与化工物流,pending
-UN performance packaging,联合国性能包装,special-cargo,汽车与化工物流,pending
-UN specification mark,联合国规格标记,special-cargo,汽车与化工物流,pending
-packaging code,包装代码,special-cargo,汽车与化工物流,pending
-quality assurance for packaging,包装质量保证,special-cargo,汽车与化工物流,pending
-packaging certification,包装认证,special-cargo,汽车与化工物流,pending
-steel drum,钢桶,special-cargo,汽车与化工物流,pending
-composite drum,复合桶,special-cargo,汽车与化工物流,pending
-remanufactured drum,再造桶,special-cargo,汽车与化工物流,pending
-hazardous materials (HAZMAT),危险物料,special-cargo,汽车与化工物流,pending
-self-reactive substance,自反应物质,special-cargo,汽车与化工物流,pending
+sub-assembly,分装作业,special-cargo,汽车与化工物流,published
+supervisor system (SV),监督调度系统,special-cargo,汽车与化工物流,published
+plant logistics control system,工厂物流控制系统,special-cargo,汽车与化工物流,published
+material flow system,物料流系统,special-cargo,汽车与化工物流,published
+order release management,订单释放管理,special-cargo,汽车与化工物流,published
+delivery schedule,交付日程,special-cargo,汽车与化工物流,published
+call-off schedule,呼叫计划,special-cargo,汽车与化工物流,published
+weekly call-off,周呼叫,special-cargo,汽车与化工物流,published
+daily call-off,日呼叫,special-cargo,汽车与化工物流,published
+shipping window,发运时间窗,special-cargo,汽车与化工物流,published
+delivery time window,交付时间窗,special-cargo,汽车与化工物流,published
+line stoppage,产线停线,special-cargo,汽车与化工物流,published
+line downtime,产线停机时间,special-cargo,汽车与化工物流,published
+line downtime penalty,停线违约金,special-cargo,汽车与化工物流,published
+expedited freight,紧急运输,special-cargo,汽车与化工物流,published
+airfreight escalation,空运升级,special-cargo,汽车与化工物流,published
+emergency parts supply,紧急件供应,special-cargo,汽车与化工物流,published
+shortage list,缺件清单,special-cargo,汽车与化工物流,published
+days of supply,供应天数,special-cargo,汽车与化工物流,published
+inventory turns,库存周转次数,special-cargo,汽车与化工物流,published
+throughput time,通过时间,special-cargo,汽车与化工物流,published
+dock-to-line time,卸货到上线时间,special-cargo,汽车与化工物流,published
+edging stock,边缘备料,special-cargo,汽车与化工物流,published
+sequencing buffer,排序缓冲,special-cargo,汽车与化工物流,published
+deconsolidation point,拆载点,special-cargo,汽车与化工物流,published
+break-bulk deconsolidation,散货拆分,special-cargo,汽车与化工物流,published
+order-to-delivery lead time,订单到交付周期,special-cargo,汽车与化工物流,published
+supplier manual,供应商手册,special-cargo,汽车与化工物流,published
+MMOG/LE assessment,全球物料管理运营指南评估,special-cargo,汽车与化工物流,published
+VDA 6.3 process audit,VDA 6.3 过程审核,special-cargo,汽车与化工物流,published
+VDA KLV standard,德国汽车工业循环包装标准,special-cargo,汽车与化工物流,published
+VDA 5080 standard,德国小载具标准,special-cargo,汽车与化工物流,published
+Odette standard,欧洲汽车物流 Odette 标准,special-cargo,汽车与化工物流,published
+VDA 4915,德国汽车 EDI 发运通知标准,special-cargo,汽车与化工物流,published
+VDA 4995,德国汽车 EDI 装箱单标准,special-cargo,汽车与化工物流,published
+labelling standard,标签标准,special-cargo,汽车与化工物流,published
+barcode label,条码标签,special-cargo,汽车与化工物流,published
+2D data matrix code,二维矩阵码,special-cargo,汽车与化工物流,published
+RFID tag,射频识别标签,special-cargo,汽车与化工物流,published
+automotive export logistics,汽车出口物流,special-cargo,汽车与化工物流,published
+vehicle export documentation,整车出口单证,special-cargo,汽车与化工物流,published
+export vehicle customs clearance,整车出口报关,special-cargo,汽车与化工物流,published
+bill of lading for ro-ro cargo,滚装货物提单,special-cargo,汽车与化工物流,published
+containerized vehicle shipment,整车集装箱运输,special-cargo,汽车与化工物流,published
+vehicle rack for container,集装箱内车辆托架,special-cargo,汽车与化工物流,published
+40-foot HC container,40 英尺高柜集装箱,special-cargo,汽车与化工物流,published
+car loading frame,装车框架,special-cargo,汽车与化工物流,published
+vehicle lashing inside container,箱内车辆绑扎,special-cargo,汽车与化工物流,published
+ro-ro cargo manifest,滚装货物舱单,special-cargo,汽车与化工物流,published
+tank container leasing,罐箱租赁,special-cargo,汽车与化工物流,published
+20-foot tank container,20 英尺罐箱,special-cargo,汽车与化工物流,published
+tank lining,罐体内衬,special-cargo,汽车与化工物流,published
+PTFE-lined tank,聚四氟乙烯内衬罐,special-cargo,汽车与化工物流,published
+tank capacity,罐箱容积,special-cargo,汽车与化工物流,published
+filling ratio,充装率,special-cargo,汽车与化工物流,published
+filling density,充装密度,special-cargo,汽车与化工物流,published
+testing of tank containers,罐箱检验,special-cargo,汽车与化工物流,published
+2.5-year intermediate examination,罐箱 2.5 年中间检验,special-cargo,汽车与化工物流,published
+5-year periodic examination,罐箱 5 年定期检验,special-cargo,汽车与化工物流,published
+tank container frame,罐箱框架,special-cargo,汽车与化工物流,published
+top discharge,上卸料,special-cargo,汽车与化工物流,published
+bottom discharge,下卸料,special-cargo,汽车与化工物流,published
+sight glass,视镜,special-cargo,汽车与化工物流,published
+butterfly valve,蝶阀,special-cargo,汽车与化工物流,published
+foot valve,底阀,special-cargo,汽车与化工物流,published
+air relief valve,泄压阀,special-cargo,汽车与化工物流,published
+rupture disc,爆破片,special-cargo,汽车与化工物流,published
+safety valve,安全阀,special-cargo,汽车与化工物流,published
+spill containment,泄漏围控,special-cargo,汽车与化工物流,published
+steam heating,蒸汽加热,special-cargo,汽车与化工物流,published
+electric heating,电加热,special-cargo,汽车与化工物流,published
+thermal oil heating,导热油加热,special-cargo,汽车与化工物流,published
+heating jacket,加热夹套,special-cargo,汽车与化工物流,published
+insulated tank,保温罐,special-cargo,汽车与化工物流,published
+tank cladding,罐体包覆层,special-cargo,汽车与化工物流,published
+vacuum insulated tank,真空绝热罐,special-cargo,汽车与化工物流,published
+cryogenic liquefied gas,低温液化气体,special-cargo,汽车与化工物流,published
+ethylene,乙烯,special-cargo,汽车与化工物流,published
+ethylene transport,乙烯运输,special-cargo,汽车与化工物流,published
+pressure tank,压力罐,special-cargo,汽车与化工物流,published
+multi-layer insulation,多层绝热,special-cargo,汽车与化工物流,published
+boil-off gas,蒸发气体,special-cargo,汽车与化工物流,published
+composite IBC,复合式中型散装容器,special-cargo,汽车与化工物流,published
+wooden IBC,木制中型散装容器,special-cargo,汽车与化工物流,published
+steel IBC,钢制中型散装容器,special-cargo,汽车与化工物流,published
+flexible IBC,柔性中型散装容器,special-cargo,汽车与化工物流,published
+UN performance packaging,联合国性能包装,special-cargo,汽车与化工物流,published
+UN specification mark,联合国规格标记,special-cargo,汽车与化工物流,published
+packaging code,包装代码,special-cargo,汽车与化工物流,published
+quality assurance for packaging,包装质量保证,special-cargo,汽车与化工物流,published
+packaging certification,包装认证,special-cargo,汽车与化工物流,published
+steel drum,钢桶,special-cargo,汽车与化工物流,published
+composite drum,复合桶,special-cargo,汽车与化工物流,published
+remanufactured drum,再造桶,special-cargo,汽车与化工物流,published
+hazardous materials (HAZMAT),危险物料,special-cargo,汽车与化工物流,published
+self-reactive substance,自反应物质,special-cargo,汽车与化工物流,published
 toxicity,毒性,special-cargo,汽车与化工物流,pending
 placard,危险性公告牌,special-cargo,汽车与化工物流,pending
 environmentally hazardous substance,环境有害物质,special-cargo,汽车与化工物流,pending

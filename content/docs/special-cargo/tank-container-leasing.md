@@ -1,7 +1,7 @@
 ---
 title: "tank container leasing"
 linkTitle: "罐箱租赁"
-date: 2026-12-20
+date: 2026-12-21
 type: docs
 subcategory: "汽车与化工物流"
 ---
@@ -10,35 +10,36 @@ subcategory: "汽车与化工物流"
 
 ## 定义
 
-罐箱租赁（英文全称：Tank Container Leasing）是指承租人向租赁公司（Lessor）租用国际标准罐式集装箱，用于装载和运输液体、气体及粉末状化学品、食品级液体的商业模式。该模式为化工及物流企业提供了灵活的运力补充，避免了高昂的设备购置成本。
+罐箱租赁（英文全称：Tank Container Leasing）是指客户向专业租赁公司（Lessor）短期或长期租用国际标准ISO液体罐式集装箱，用于装运危险品、化工品、食品级液体等货物的商业行为。这种模式为货主和物流企业提供了灵活的资产配置方案，避免了动用大量资金购买重资产。
 
 ## 详细说明
 
-- 使用场景：适用于中小化工企业临时订单激增、特定航线非标准液体货物运输、或者企业为避免重资产投入而采取的轻资产运营模式。
-- 关键规则或数字：国际罐箱租赁通常分为长租（Master Lease，通常1-5年）和短租（Trip Lease，按单航次计费）。租箱合同中通常包含免费用箱期（Downtime）、异地还箱费（Drop-off Charge）以及严格的清洁标准要求。
-- 实务注意事项：退租前必须提供前一载货物的MSDS（化学品安全说明书）并完成专业清洗，取得清洁证明（Cleaning Certificate）；同时需核对罐箱的Periodic Test（定期检验日期，如2.5年或5年检）是否过期，以免影响目的港清关与提货。
+- 使用场景：广泛应用于跨国化工运输、食品及医药原料出口、临时产能激增或无自有罐箱的中小外贸企业。
+- 关键规则或数字：租赁模式通常分为长租（Master Lease，数月至数年）和短租（Trip Lease，单程或数周）；租金一般按天计算（Per Diem），且租赁期间的日常维护保养责任通常由承租人（Lessee）承担。
+- 实务注意事项：退租时必须提供符合国际标准的清洁证明（Cleaning Certificate）；交还前需彻底清除前序货物的残渣，并通过严格的残损检验（Inspection），否则将产生高额的清洗费和维修费。
 
 ## 中英对照
 
 | 中文表达 | 英文表达 |
 | :--- | :--- |
-| 罐箱租赁公司 | Tank Container Lessor |
-| 免费用箱期 | Free Time / Downtime |
-| 异地还箱费 | Drop-off Fee / Drop-off Charge |
+| 罐箱租赁 | Tank Container Leasing |
+| 单程租赁 | Trip Lease |
 | 清洁证明 | Cleaning Certificate |
 | 承租人 | Lessee |
+| 罐箱残损检验 | Tank Container Survey |
 
 ## 相关术语
 
-- `Off-hire（退租/还箱）`
-- `On-hire（提箱/起租）`
-- `MSDS (Material Safety Data Sheet)（化学品安全技术说明书）`
-- `ISO Tank（国际标准罐箱）`
+- ISO Tank（国际标准罐箱）
+- Master Lease Agreement（长期租赁协议）
+- Off-hire（退租/还箱）
+- On-hire（提箱/起租）
+- Per Diem Rate（日租金费率）
 
 ## 常见误区
 
-- 误区一：认为罐箱租赁价格只包含租金。实际上，还箱时的清洗费、残损维修费（Repair Cost）以及可能的异地还箱费占总成本比重较高，需在签约时仔细确认。
-- 误区二：认为任何液体都可以用租来的罐箱随意装载。承租人必须严格遵守“配货记录（Cargo History）”原则，前一载货物若与拟装货物发生化学反应可能导致严重污染，租赁公司对此有严格的禁运名单限制。
+- 认为租金包含了所有的清洗和维修费用：实际上，日常运营中的清洗、定期检验（如2.5年/5年检）及意外损坏修复通常由承租方额外付费。
+- 忽略了退租地点的限制：异地还箱（Drop-off）往往会产生高额的单程运力调拨费（Drop-off Charge），租赁前必须明确合同约定。
 
 ---
 
